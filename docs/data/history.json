@@ -285,7 +285,9 @@
      "odds": 1.57,
      "src": "unibet",
      "p": 0.5663,
-     "ev": -0.1109
+     "ev": -0.1109,
+     "score": "0-0",
+     "won": false
     },
     {
      "match_id": "e9c2b74ecaafd494e3b2d8521b52216a",
@@ -303,7 +305,9 @@
      "odds": 1.46,
      "src": "unibet",
      "p": 0.6062,
-     "ev": -0.1149
+     "ev": -0.1149,
+     "score": "0-1",
+     "won": false
     }
    ],
    "odds": 2.29,
@@ -311,9 +315,10 @@
    "cost": 0.2131,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-11-28T06:30:56.331112+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-11-29T16:01:10.677968+00:00"
   },
   {
    "id": "2026-11-29|1ab9541320cecbe9f043565fd4a141e0:12|a370db12aaff183a94f8e9a6acb6d4c9:2",
@@ -336,7 +341,9 @@
      "odds": 1.78,
      "src": "unibet",
      "p": 0.5019,
-     "ev": -0.1066
+     "ev": -0.1066,
+     "score": "0-2",
+     "won": true
     },
     {
      "match_id": "1ab9541320cecbe9f043565fd4a141e0",
@@ -394,7 +401,9 @@
      "p": 0.4981,
      "ev": -0.0885,
      "raw_odds": 1.8,
-     "adj": 1.014
+     "adj": 1.014,
+     "score": "0-2",
+     "won": false
     },
     {
      "match_id": "e9c2b74ecaafd494e3b2d8521b52216a",
@@ -412,7 +421,9 @@
      "odds": 1.45,
      "src": "unibet",
      "p": 0.6076,
-     "ev": -0.119
+     "ev": -0.119,
+     "score": "0-1",
+     "won": false
     }
    ],
    "odds": 2.65,
@@ -420,9 +431,10 @@
    "cost": 0.197,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-11-28T15:31:04.512296+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-11-29T16:01:10.677968+00:00"
   },
   {
    "id": "2026-11-29|a370db12aaff183a94f8e9a6acb6d4c9:2|ca8aa566e27e1d05b47e8151b2066f9a:12",
@@ -445,7 +457,9 @@
      "odds": 1.8,
      "src": "unibet",
      "p": 0.5076,
-     "ev": -0.0863
+     "ev": -0.0863,
+     "score": "0-2",
+     "won": true
     },
     {
      "match_id": "ca8aa566e27e1d05b47e8151b2066f9a",
@@ -657,7 +671,9 @@
      "p": 0.7411,
      "ev": -0.0662,
      "raw_odds": 1.24,
-     "adj": 1.014
+     "adj": 1.014,
+     "score": "0-2",
+     "won": true
     },
     {
      "match_id": "3876ad367184af2f8fc04a544fc894aa",
@@ -13543,5 +13559,5 @@
   "bilan_mise_suggeree": -62.54,
   "mise_suggeree_totale": 223
  },
- "updated": "2026-11-29T15:31:07.280398+00:00"
+ "updated": "2026-11-29T16:01:10.677968+00:00"
 }

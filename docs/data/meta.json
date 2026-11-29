@@ -795,6 +795,82 @@
     "alt": true,
     "settled_at": "2026-11-28T21:45:49.183195+00:00"
    }
+  },
+  "2026-11-29|ca8aa566e27e1d05b47e8151b2066f9a:1N|nba-401910051:2|nba-401910053:2": {
+   "mise": 3,
+   "odds": 2.81,
+   "t": 1795952643,
+   "snap": {
+    "id": "2026-11-29|ca8aa566e27e1d05b47e8151b2066f9a:1N|nba-401910051:2|nba-401910053:2",
+    "day": "2026-11-29",
+    "kind": "x3",
+    "legs": [
+     {
+      "match_id": "nba-401910053",
+      "league": "NBA",
+      "kickoff": "2026-11-29T22:00:00Z",
+      "home": "Utah Jazz",
+      "away": "Phoenix Suns",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3399249/uta-jazz-vs-phx-suns",
+      "market": "2",
+      "label": "Victoire Phoenix Suns",
+      "odds": 1.42,
+      "src": "unibet",
+      "p": 0.6456,
+      "ev": -0.0833
+     },
+     {
+      "match_id": "nba-401910051",
+      "league": "NBA",
+      "kickoff": "2026-11-29T21:00:00Z",
+      "home": "Memphis Grizzlies",
+      "away": "Los Angeles Lakers",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3399247/mem-grizzlies-vs-la-lakers",
+      "market": "2",
+      "label": "Victoire Los Angeles Lakers",
+      "odds": 1.49,
+      "src": "unibet",
+      "p": 0.6097,
+      "ev": -0.0915
+     },
+     {
+      "match_id": "ca8aa566e27e1d05b47e8151b2066f9a",
+      "league": "Ligue 1",
+      "kickoff": "2026-11-29T19:45:00Z",
+      "home": "Lyon",
+      "away": "AS Monaco",
+      "fd_home": "Lyon",
+      "fd_away": "Monaco",
+      "div": "F1",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3397880/lyon-vs-monaco",
+      "market": "1N",
+      "label": "Lyon ou nul",
+      "odds": 1.33,
+      "src": "estimee",
+      "p": 0.6954,
+      "ev": -0.0751,
+      "raw_odds": 1.31,
+      "adj": 1.014
+     }
+    ],
+    "odds": 2.81,
+    "p": 0.2737,
+    "cost": 0.2297,
+    "stars": 3,
+    "stake": 2,
+    "status": "en attente",
+    "mix": true,
+    "alt": true
+   }
   }
  },
  "kick_sent": {

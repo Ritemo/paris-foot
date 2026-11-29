@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-11-29T22:01:12.710340+00:00",
+ "last_results_run": "2026-11-29T23:31:06.044670+00:00",
  "last_odds_run": "2026-11-29T18:31:05.316054+00:00",
  "played": {
   "2026-11-21|ca93df81e976fbe345a6175bb24e3f19:-3.5|nba-401909305:1|nba-401909308:1": {
@@ -758,7 +758,9 @@
       "odds": 1.49,
       "src": "unibet",
       "p": 0.6097,
-      "ev": -0.0915
+      "ev": -0.0915,
+      "score": "95-103",
+      "won": true
      },
      {
       "match_id": "ca8aa566e27e1d05b47e8151b2066f9a",

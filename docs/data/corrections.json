@@ -279,6 +279,41 @@
    "key": "foot|btts|estimee",
    "est": 1.76,
    "real": 1.52
+  },
+  {
+   "id": "pKn8DQEi5bif",
+   "t": 1795952290,
+   "key": "foot|dc|estimee",
+   "est": 1.24,
+   "real": 1.22
+  },
+  {
+   "id": "XM0LG5NXeo2v",
+   "t": 1795952310,
+   "key": "foot|dc|estimee",
+   "est": 1.31,
+   "real": 1.32
+  },
+  {
+   "id": "l6ZIwzBFA8Mu",
+   "t": 1795952359,
+   "key": "foot|dc|estimee",
+   "est": 1.83,
+   "real": 1.73
+  },
+  {
+   "id": "DYub8yDeiMXE",
+   "t": 1795952382,
+   "key": "foot|dc|estimee",
+   "est": 1.21,
+   "real": 1.22
+  },
+  {
+   "id": "mMDRQhweU6nq",
+   "t": 1795952579,
+   "key": "foot|dc|estimee",
+   "est": 1.24,
+   "real": 1.26
   }
  ],
  "adj": {
@@ -286,7 +321,7 @@
   "foot|total|pmu": 0.958,
   "foot|total|estimee": 0.996,
   "foot|btts|estimee": 0.955,
-  "foot|dc|estimee": 1.014
+  "foot|dc|estimee": 1.008
  },
  "counts": {
   "basket|1n2|estimee": 1,
@@ -297,6 +332,6 @@
   "foot|total|estimee": 6,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
-  "foot|dc|estimee": 5
+  "foot|dc|estimee": 10
  }
 }

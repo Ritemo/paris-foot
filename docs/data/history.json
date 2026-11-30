@@ -458,7 +458,9 @@
      "p": 0.7107,
      "ev": -0.0974,
      "raw_odds": 1.25,
-     "adj": 1.014
+     "adj": 1.014,
+     "score": "0-0",
+     "won": false
     }
    ],
    "odds": 2.2,
@@ -466,9 +468,10 @@
    "cost": 0.197,
    "stars": 2,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-11-29T06:30:58.535539+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-11-30T22:01:10.142309+00:00"
   },
   {
    "id": "2026-11-30|nba-401910058:HR2:+11|nba-401910060:2",
@@ -568,7 +571,9 @@
      "p": 0.7141,
      "ev": -0.0788,
      "raw_odds": 1.28,
-     "adj": 1.008
+     "adj": 1.008,
+     "score": "0-0",
+     "won": false
     }
    ],
    "odds": 2.06,
@@ -576,8 +581,9 @@
    "cost": 0.1655,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-11-29T18:31:05.316054+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-11-29T18:31:05.316054+00:00",
+   "settled_at": "2026-11-30T22:01:10.142309+00:00"
   },
   {
    "id": "2026-11-30|3d57da6bdb20b65145bc2479ee5f2ae7:-3.5|b648a7246af1d3a839b0fcd212849a7c:1",
@@ -600,7 +606,9 @@
      "odds": 1.87,
      "src": "unibet",
      "p": 0.4869,
-     "ev": -0.0895
+     "ev": -0.0895,
+     "score": "0-0",
+     "won": false
     },
     {
      "match_id": "3d57da6bdb20b65145bc2479ee5f2ae7",
@@ -630,8 +638,9 @@
    "cost": 0.178,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-11-29T18:31:05.316054+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-11-29T18:31:05.316054+00:00",
+   "settled_at": "2026-11-30T22:01:10.142309+00:00"
   },
   {
    "id": "2026-11-30|b648a7246af1d3a839b0fcd212849a7c:+1.5|f1d2a6064d1452074570bbc656d36a20:2",
@@ -676,7 +685,9 @@
      "p": 0.6782,
      "ev": -0.098,
      "raw_odds": 1.34,
-     "adj": 0.996
+     "adj": 0.996,
+     "score": "0-0",
+     "won": false
     }
    ],
    "odds": 2.31,
@@ -684,8 +695,9 @@
    "cost": 0.1989,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-11-30T06:31:12.252613+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-11-30T06:31:12.252613+00:00",
+   "settled_at": "2026-11-30T22:01:10.142309+00:00"
   },
   {
    "id": "2026-11-29|98415e21c147d701bd81e70b1af0f3a7:1N|f45e9062c2f755b977c98d496c22697b:2",
@@ -14085,13 +14097,13 @@
   }
  ],
  "bilan": {
-  "n": 93,
+  "n": 96,
   "gagnes": 31,
   "x2": {
-   "n": 80,
+   "n": 83,
    "gagnes": 28,
    "reussite_annoncee": 0.357,
-   "bilan": -41.52
+   "bilan": -48.52
   },
   "x3": {
    "n": 13,
@@ -14105,12 +14117,12 @@
    "reussite_annoncee": 0.035,
    "bilan": -17
   },
-  "reussite_reelle": 0.333,
+  "reussite_reelle": 0.323,
   "reussite_annoncee": 0.35,
-  "bilan_2eur": -41.4,
-  "mise_2eur": 186,
-  "bilan_mise_suggeree": -54.32,
-  "mise_suggeree_totale": 235
+  "bilan_2eur": -47.4,
+  "mise_2eur": 192,
+  "bilan_mise_suggeree": -61.32,
+  "mise_suggeree_totale": 242
  },
- "updated": "2026-11-30T21:45:50.034269+00:00"
+ "updated": "2026-11-30T22:01:10.142309+00:00"
 }

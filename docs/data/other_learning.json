@@ -1366,7 +1366,8 @@
    "home": "Charlotte Hornets",
    "away": "Washington Wizards",
    "p": 0.584,
-   "odds": 1.54
+   "odds": 1.54,
+   "won": true
   },
   "nba-401910062": {
    "sport": "basket",
@@ -1375,7 +1376,8 @@
    "home": "Detroit Pistons",
    "away": "Denver Nuggets",
    "p": 0.523,
-   "odds": 1.68
+   "odds": 1.68,
+   "won": true
   },
   "nba-401910063": {
    "sport": "basket",
@@ -1425,9 +1427,9 @@
  },
  "summary": {
   "basket": {
-   "n": 116,
-   "brier": 0.2218,
-   "fav": 0.655,
+   "n": 118,
+   "brier": 0.2214,
+   "fav": 0.661,
    "bins": [
     {
      "p": 0.159,
@@ -1440,9 +1442,9 @@
      "n": 28
     },
     {
-     "p": 0.502,
-     "f": 0.441,
-     "n": 34
+     "p": 0.505,
+     "f": 0.472,
+     "n": 36
     },
     {
      "p": 0.708,
@@ -1484,5 +1486,5 @@
    ]
   }
  },
- "updated": "2026-12-01T02:15:51.996948+00:00"
+ "updated": "2026-12-01T02:31:03.157299+00:00"
 }

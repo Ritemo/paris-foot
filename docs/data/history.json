@@ -66,7 +66,8 @@
    "stars": 3,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-01T06:31:04.513555+00:00"
+   "proposed_at": "2026-12-01T06:31:04.513555+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-02|5f5235df01a384e23ff224101ff175e1:12|b8a455b28ca30fd95640228161c7c5c5:1|dc10f5ff4125d724e0fbfe7efe6d86aa:2",
@@ -136,7 +137,8 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-01T15:31:07.798152+00:00"
+   "proposed_at": "2026-12-01T15:31:07.798152+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-02|nba-401910068:1|nba-401910069:1",
@@ -186,7 +188,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-01T06:31:04.513555+00:00"
+   "proposed_at": "2026-12-01T06:31:04.513555+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-02|28546d4aefd5efb320c2d2ceee11b66d:N2|b8a455b28ca30fd95640228161c7c5c5:1",
@@ -240,6 +243,156 @@
    "status": "en attente",
    "proposed_at": "2026-12-01T06:31:04.513555+00:00",
    "replaced": true
+  },
+  {
+   "id": "2026-12-02|nba-401910070:1|nba-401910072:1",
+   "day": "2026-12-02",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910070",
+     "league": "NBA",
+     "kickoff": "2026-12-02T00:30:00Z",
+     "home": "Miami Heat",
+     "away": "Atlanta Hawks",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401956/mia-heat-vs-atl-hawks",
+     "market": "1",
+     "label": "Victoire Miami Heat",
+     "odds": 1.63,
+     "src": "unibet",
+     "p": 0.5934,
+     "ev": -0.0328
+    },
+    {
+     "match_id": "nba-401910072",
+     "league": "NBA",
+     "kickoff": "2026-12-02T01:30:00Z",
+     "home": "Houston Rockets",
+     "away": "Toronto Raptors",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401958/hou-rockets-vs-tor-raptors",
+     "market": "1",
+     "label": "Victoire Houston Rockets",
+     "odds": 1.35,
+     "src": "unibet",
+     "p": 0.6571,
+     "ev": -0.1128
+    }
+   ],
+   "odds": 2.2,
+   "p": 0.3899,
+   "cost": 0.1419,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-01T18:31:15.270246+00:00"
+  },
+  {
+   "id": "2026-12-02|nba-401910068:1|nba-401910073:1",
+   "day": "2026-12-02",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910068",
+     "league": "NBA",
+     "kickoff": "2026-12-02T00:00:00Z",
+     "home": "Cleveland Cavaliers",
+     "away": "Indiana Pacers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401973/cle-cavaliers-vs-ind-pacers",
+     "market": "1",
+     "label": "Victoire Cleveland Cavaliers",
+     "odds": 1.56,
+     "src": "unibet",
+     "p": 0.584,
+     "ev": -0.0889
+    },
+    {
+     "match_id": "nba-401910073",
+     "league": "NBA",
+     "kickoff": "2026-12-02T02:00:00Z",
+     "home": "Phoenix Suns",
+     "away": "LA Clippers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": null,
+     "market": "1",
+     "label": "Victoire Phoenix Suns",
+     "odds": 1.35,
+     "src": "estimee",
+     "p": 0.6859,
+     "ev": -0.0741
+    }
+   ],
+   "odds": 2.11,
+   "p": 0.4006,
+   "cost": 0.1564,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-01T18:31:15.270246+00:00"
+  },
+  {
+   "id": "2026-12-02|nba-401910071:2|nba-401910075:HR2:+5",
+   "day": "2026-12-02",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910071",
+     "league": "NBA",
+     "kickoff": "2026-12-02T01:00:00Z",
+     "home": "Chicago Bulls",
+     "away": "New York Knicks",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401957/chi-bulls-vs-ny-knicks",
+     "market": "2",
+     "label": "Victoire New York Knicks",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.7339,
+     "ev": -0.0606
+    },
+    {
+     "match_id": "nba-401910075",
+     "league": "NBA",
+     "kickoff": "2026-12-02T03:00:00Z",
+     "home": "Golden State Warriors",
+     "away": "Utah Jazz",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401963/gs-warriors-vs-uta-jazz",
+     "market": "HR2:+5",
+     "label": "Jazz handicap +5 (1N2 Handicap, temps réglementaire)",
+     "odds": 1.69,
+     "src": "estimee",
+     "p": 0.522,
+     "ev": -0.1178
+    }
+   ],
+   "odds": 2.16,
+   "p": 0.3831,
+   "cost": 0.1713,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-01T18:31:15.270246+00:00"
   },
   {
    "id": "2026-12-01|nba-401910064:1|nba-401910065:2",
@@ -14395,5 +14548,5 @@
   "bilan_mise_suggeree": -51.62,
   "mise_suggeree_totale": 249
  },
- "updated": "2026-12-01T15:31:07.798152+00:00"
+ "updated": "2026-12-01T18:31:15.270246+00:00"
 }

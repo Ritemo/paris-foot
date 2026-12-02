@@ -21,7 +21,9 @@
      "odds": 1.28,
      "src": "unibet",
      "p": 0.7232,
-     "ev": -0.0743
+     "ev": -0.0743,
+     "score": "123-117",
+     "won": false
     },
     {
      "match_id": "nba-401910072",
@@ -65,9 +67,10 @@
    "cost": 0.2059,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-01T06:31:04.513555+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-02T03:31:05.334867+00:00"
   },
   {
    "id": "2026-12-02|5f5235df01a384e23ff224101ff175e1:12|b8a455b28ca30fd95640228161c7c5c5:1|dc10f5ff4125d724e0fbfe7efe6d86aa:2",
@@ -375,7 +378,9 @@
      "odds": 1.28,
      "src": "unibet",
      "p": 0.7339,
-     "ev": -0.0606
+     "ev": -0.0606,
+     "score": "123-117",
+     "won": false
     },
     {
      "match_id": "nba-401910075",
@@ -401,8 +406,9 @@
    "cost": 0.1713,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-01T18:31:15.270246+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-01T18:31:15.270246+00:00",
+   "settled_at": "2026-12-02T03:31:05.334867+00:00"
   },
   {
    "id": "2026-12-01|nba-401910064:1|nba-401910065:2",
@@ -14531,13 +14537,13 @@
   }
  ],
  "bilan": {
-  "n": 100,
+  "n": 101,
   "gagnes": 34,
   "x2": {
-   "n": 87,
+   "n": 88,
    "gagnes": 31,
    "reussite_annoncee": 0.357,
-   "bilan": -41.82
+   "bilan": -44.82
   },
   "x3": {
    "n": 13,
@@ -14551,12 +14557,12 @@
    "reussite_annoncee": 0.035,
    "bilan": -17
   },
-  "reussite_reelle": 0.34,
+  "reussite_reelle": 0.337,
   "reussite_annoncee": 0.35,
-  "bilan_2eur": -40.92,
-  "mise_2eur": 200,
-  "bilan_mise_suggeree": -54.62,
-  "mise_suggeree_totale": 252
+  "bilan_2eur": -42.92,
+  "mise_2eur": 202,
+  "bilan_mise_suggeree": -57.62,
+  "mise_suggeree_totale": 255
  },
- "updated": "2026-12-02T03:15:51.202452+00:00"
+ "updated": "2026-12-02T03:31:05.334867+00:00"
 }

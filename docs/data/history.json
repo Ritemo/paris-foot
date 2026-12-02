@@ -161,7 +161,9 @@
      "odds": 1.4,
      "src": "unibet",
      "p": 0.6571,
-     "ev": -0.08
+     "ev": -0.08,
+     "score": "103-97",
+     "won": true
     },
     {
      "match_id": "nba-401910068",
@@ -179,7 +181,9 @@
      "odds": 1.56,
      "src": "unibet",
      "p": 0.5731,
-     "ev": -0.1059
+     "ev": -0.1059,
+     "score": "107-124",
+     "won": false
     }
    ],
    "odds": 2.18,
@@ -187,9 +191,10 @@
    "cost": 0.1774,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-01T06:31:04.513555+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-02T02:31:01.449266+00:00"
   },
   {
    "id": "2026-12-02|28546d4aefd5efb320c2d2ceee11b66d:N2|b8a455b28ca30fd95640228161c7c5c5:1",
@@ -315,7 +320,9 @@
      "odds": 1.56,
      "src": "unibet",
      "p": 0.584,
-     "ev": -0.0889
+     "ev": -0.0889,
+     "score": "107-124",
+     "won": false
     },
     {
      "match_id": "nba-401910073",
@@ -341,8 +348,9 @@
    "cost": 0.1564,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-01T18:31:15.270246+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-01T18:31:15.270246+00:00",
+   "settled_at": "2026-12-02T02:31:01.449266+00:00"
   },
   {
    "id": "2026-12-02|nba-401910071:2|nba-401910075:HR2:+5",
@@ -14521,13 +14529,13 @@
   }
  ],
  "bilan": {
-  "n": 99,
+  "n": 100,
   "gagnes": 34,
   "x2": {
-   "n": 86,
+   "n": 87,
    "gagnes": 31,
-   "reussite_annoncee": 0.356,
-   "bilan": -38.82
+   "reussite_annoncee": 0.357,
+   "bilan": -41.82
   },
   "x3": {
    "n": 13,
@@ -14541,12 +14549,12 @@
    "reussite_annoncee": 0.035,
    "bilan": -17
   },
-  "reussite_reelle": 0.343,
+  "reussite_reelle": 0.34,
   "reussite_annoncee": 0.35,
-  "bilan_2eur": -38.92,
-  "mise_2eur": 198,
-  "bilan_mise_suggeree": -51.62,
-  "mise_suggeree_totale": 249
+  "bilan_2eur": -40.92,
+  "mise_2eur": 200,
+  "bilan_mise_suggeree": -54.62,
+  "mise_suggeree_totale": 252
  },
- "updated": "2026-12-01T18:31:15.270246+00:00"
+ "updated": "2026-12-02T02:31:01.449266+00:00"
 }

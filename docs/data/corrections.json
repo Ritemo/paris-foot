@@ -314,12 +314,19 @@
    "key": "foot|dc|estimee",
    "est": 1.24,
    "real": 1.26
+  },
+  {
+   "id": "XpNw7NLji497",
+   "t": 1796253246,
+   "key": "foot|total|estimee",
+   "est": 1.31,
+   "real": 1.3
   }
  ],
  "adj": {
   "basket|total|estimee": 0.966,
   "foot|total|pmu": 0.958,
-  "foot|total|estimee": 0.996,
+  "foot|total|estimee": 0.992,
   "foot|btts|estimee": 0.955,
   "foot|dc|estimee": 1.008
  },
@@ -329,7 +336,7 @@
   "basket|hcpts|estimee": 2,
   "foot|total|pmu": 8,
   "foot|hcp|estimee": 4,
-  "foot|total|estimee": 6,
+  "foot|total|estimee": 7,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
   "foot|dc|estimee": 10

@@ -1,7 +1,7 @@
 {
  "credits_remaining": 479,
- "credits_used_last_run": 11,
- "last_run": "2026-12-03T06:31:04.070714+00:00",
+ "credits_used_last_run": 0,
+ "last_run": "2026-12-03T15:31:12.072844+00:00",
  "frozen_days": [
   "2026-11-26",
   "2026-11-27",
@@ -22,7 +22,7 @@
   "Ligue Europa"
  ],
  "last_results_run": "2026-12-03T06:15:46.352747+00:00",
- "last_odds_run": "2026-12-03T06:31:04.070714+00:00",
+ "last_odds_run": "2026-12-03T15:31:12.072844+00:00",
  "played": {
   "2026-11-24|3fb5e4a792cf34a0459efcb79a11a785:BTTS|9a2ebad454db4ab3d53b89e96c79847a:2": {
    "mise": 2,
@@ -667,7 +667,7 @@
  "closing_backfill": "2026-12-03",
  "oddspapi": {
   "month": "2026-12",
-  "used": 4
+  "used": 5
  },
  "names_checked": "2026-12-03"
 }

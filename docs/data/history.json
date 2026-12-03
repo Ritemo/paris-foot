@@ -311,7 +311,58 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-03T15:31:12.072844+00:00"
+   "proposed_at": "2026-12-03T15:31:12.072844+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-04|nba-401910086:HR2:+11|nba-401910087:2",
+   "day": "2026-12-04",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910087",
+     "league": "NBA",
+     "kickoff": "2026-12-04T01:00:00Z",
+     "home": "Chicago Bulls",
+     "away": "Cleveland Cavaliers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401938/chi-bulls-vs-cle-cavaliers",
+     "market": "2",
+     "label": "Victoire Cleveland Cavaliers",
+     "odds": 1.53,
+     "src": "unibet",
+     "p": 0.5934,
+     "ev": -0.0921
+    },
+    {
+     "match_id": "nba-401910086",
+     "league": "NBA",
+     "kickoff": "2026-12-04T00:30:00Z",
+     "home": "Miami Heat",
+     "away": "Washington Wizards",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401937/mia-heat-vs-was-wizards",
+     "market": "HR2:+11",
+     "label": "Wizards handicap +11 (1N2 Handicap, temps réglementaire)",
+     "odds": 1.73,
+     "src": "estimee",
+     "p": 0.509,
+     "ev": -0.1194
+    }
+   ],
+   "odds": 2.65,
+   "p": 0.302,
+   "cost": 0.2005,
+   "stars": 2,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-03T18:31:10.922254+00:00"
   },
   {
    "id": "2026-12-03|nba-401910076:1|nba-401910077:2|nba-401910080:2",
@@ -15442,5 +15493,5 @@
   "bilan_mise_suggeree": -55.41,
   "mise_suggeree_totale": 272
  },
- "updated": "2026-12-03T15:31:12.072844+00:00"
+ "updated": "2026-12-03T18:31:10.922254+00:00"
 }

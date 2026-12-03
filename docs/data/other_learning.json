@@ -1546,7 +1546,8 @@
    "home": "Dallas Mavericks",
    "away": "Orlando Magic",
    "p": 0.5122,
-   "odds": 1.71
+   "odds": 1.71,
+   "won": false
   },
   "nba-401910080": {
    "sport": "basket",
@@ -1565,7 +1566,8 @@
    "home": "New Orleans Pelicans",
    "away": "Los Angeles Lakers",
    "p": 0.2402,
-   "odds": 3.55
+   "odds": 3.55,
+   "won": false
   },
   "nba-401910082": {
    "sport": "basket",
@@ -1574,7 +1576,8 @@
    "home": "Oklahoma City Thunder",
    "away": "Brooklyn Nets",
    "p": 0.8316,
-   "odds": 1.12
+   "odds": 1.12,
+   "won": false
   },
   "nba-401910085": {
    "sport": "basket",
@@ -1593,7 +1596,8 @@
    "home": "San Antonio Spurs",
    "away": "Toronto Raptors",
    "p": 0.8173,
-   "odds": 1.13
+   "odds": 1.13,
+   "won": true
   },
   "nba-401910083": {
    "sport": "basket",
@@ -1616,9 +1620,9 @@
  },
  "summary": {
   "basket": {
-   "n": 136,
-   "brier": 0.2305,
-   "fav": 0.64,
+   "n": 140,
+   "brier": 0.2314,
+   "fav": 0.636,
    "bins": [
     {
      "p": 0.159,
@@ -1626,14 +1630,14 @@
      "n": 5
     },
     {
-     "p": 0.299,
-     "f": 0.375,
-     "n": 32
+     "p": 0.297,
+     "f": 0.364,
+     "n": 33
     },
     {
      "p": 0.508,
-     "f": 0.429,
-     "n": 42
+     "f": 0.419,
+     "n": 43
     },
     {
      "p": 0.704,
@@ -1641,9 +1645,9 @@
      "n": 43
     },
     {
-     "p": 0.85,
-     "f": 1.0,
-     "n": 14
+     "p": 0.847,
+     "f": 0.938,
+     "n": 16
     }
    ]
   },
@@ -1675,5 +1679,5 @@
    ]
   }
  },
- "updated": "2026-12-03T03:31:01.799464+00:00"
+ "updated": "2026-12-03T03:45:50.643760+00:00"
 }

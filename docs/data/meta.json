@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-12-03T03:31:01.799464+00:00",
+ "last_results_run": "2026-12-03T03:45:50.643760+00:00",
  "last_odds_run": "2026-12-02T18:31:07.470706+00:00",
  "played": {
   "2026-11-24|3fb5e4a792cf34a0459efcb79a11a785:BTTS|9a2ebad454db4ab3d53b89e96c79847a:2": {
@@ -620,7 +620,9 @@
       "odds": 1.87,
       "src": "unibet",
       "p": 0.477,
-      "ev": -0.108
+      "ev": -0.108,
+      "score": "96-104",
+      "won": true
      },
      {
       "match_id": "0c1ccc010b185ada698661a21316696c",

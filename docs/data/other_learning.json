@@ -1648,6 +1648,24 @@
    "p": 0.7707,
    "odds": 1.19,
    "won": true
+  },
+  "nba-401909450": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-05T00:00:00Z",
+   "home": "Atlanta Hawks",
+   "away": "Philadelphia 76ers",
+   "p": 0.4824,
+   "odds": 1.92
+  },
+  "nba-401909451": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-05T02:30:00Z",
+   "home": "Dallas Mavericks",
+   "away": "San Antonio Spurs",
+   "p": 0.2554,
+   "odds": 3.25
   }
  },
  "summary": {
@@ -1711,5 +1729,5 @@
    ]
   }
  },
- "updated": "2026-12-04T06:15:47.031593+00:00"
+ "updated": "2026-12-04T06:31:02.917857+00:00"
 }

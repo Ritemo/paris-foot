@@ -96,7 +96,9 @@
      "odds": 1.37,
      "src": "estimee",
      "p": 0.6689,
-     "ev": -0.0836
+     "ev": -0.0836,
+     "score": "1-0",
+     "won": false
     }
    ],
    "odds": 2.21,
@@ -104,8 +106,9 @@
    "cost": 0.1811,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-04T06:31:02.917857+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-04T06:31:02.917857+00:00",
+   "settled_at": "2026-12-04T21:31:04.990916+00:00"
   },
   {
    "id": "2026-12-04|2d7a5b011f0c4376e6b5ecf66eb23c38:+2.5|ae879dadcd548f1a496b6751b4d85bff:1",

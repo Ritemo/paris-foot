@@ -698,7 +698,9 @@
      "odds": 2.15,
      "src": "unibet",
      "p": 0.421,
-     "ev": -0.0949
+     "ev": -0.0949,
+     "score": "1-2",
+     "won": false
     },
     {
      "match_id": "5089643216359c9456d425930e6c57d9",
@@ -742,9 +744,10 @@
    "cost": 0.3249,
    "stars": 0,
    "stake": 1,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-04T06:31:02.917857+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-05T15:01:18.618893+00:00"
   },
   {
    "id": "2026-12-05|48c892928774ec33befa04f76c52cb4a:1|5089643216359c9456d425930e6c57d9:1|550c0c298df8a95f8c64eba817ec8f55:1|dfaf905afe62b3d0dbfe1757da362f21:2",
@@ -785,7 +788,9 @@
      "odds": 2.15,
      "src": "unibet",
      "p": 0.421,
-     "ev": -0.0949
+     "ev": -0.0949,
+     "score": "1-2",
+     "won": false
     },
     {
      "match_id": "dfaf905afe62b3d0dbfe1757da362f21",
@@ -829,9 +834,10 @@
    "cost": 0.3311,
    "stars": 0,
    "stake": 1,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-04T15:31:05.199003+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-05T15:01:18.618893+00:00"
   },
   {
    "id": "2026-12-05|08bc048e18105e5b3e41fae5d67a0500:1|48c892928774ec33befa04f76c52cb4a:1|5089643216359c9456d425930e6c57d9:1|550c0c298df8a95f8c64eba817ec8f55:1",
@@ -872,7 +878,9 @@
      "odds": 2.15,
      "src": "unibet",
      "p": 0.4206,
-     "ev": -0.0957
+     "ev": -0.0957,
+     "score": "1-2",
+     "won": false
     },
     {
      "match_id": "08bc048e18105e5b3e41fae5d67a0500",
@@ -916,9 +924,10 @@
    "cost": 0.3321,
    "stars": 0,
    "stake": 1,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-04T18:31:09.361710+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-05T15:01:18.618893+00:00"
   },
   {
    "id": "2026-12-05|04d179c8e39e54b01cb2a4477a92b5f5:1|2d1c66b6eb335336d2dd0739e090ed37:2|378d4432ce400c83859123281c1189de:1|5089643216359c9456d425930e6c57d9:1",
@@ -16707,5 +16716,5 @@
   "bilan_mise_suggeree": -54.11,
   "mise_suggeree_totale": 281
  },
- "updated": "2026-12-05T14:31:02.063456+00:00"
+ "updated": "2026-12-05T15:01:18.618893+00:00"
 }

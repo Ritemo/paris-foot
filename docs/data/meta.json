@@ -1,7 +1,7 @@
 {
  "credits_remaining": 457,
- "credits_used_last_run": 11,
- "last_run": "2026-12-05T06:31:02.034392+00:00",
+ "credits_used_last_run": 0,
+ "last_run": "2026-12-05T15:31:03.115699+00:00",
  "frozen_days": [
   "2026-11-28",
   "2026-11-29",
@@ -22,7 +22,7 @@
   "Ligue Europa"
  ],
  "last_results_run": "2026-12-05T15:01:18.618893+00:00",
- "last_odds_run": "2026-12-05T06:31:02.034392+00:00",
+ "last_odds_run": "2026-12-05T15:31:03.115699+00:00",
  "played": {
   "2026-11-25|0ee2cfddf20153779cd2cc3e1f1f879f:2|14007bc0605bce3bd164b132254ba24c:1|e7e64568f6af00d395a3fdfc27de8ae3:1": {
    "mise": 3,
@@ -530,6 +530,61 @@
     "alt": true,
     "settled_at": "2026-12-03T02:31:02.813811+00:00"
    }
+  },
+  "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1": {
+   "mise": 2,
+   "odds": 3.65,
+   "t": 1796484234,
+   "snap": {
+    "id": "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1",
+    "day": "2026-12-05",
+    "kind": "x2",
+    "legs": [
+     {
+      "match_id": "550c0c298df8a95f8c64eba817ec8f55",
+      "league": "Bundesliga",
+      "kickoff": "2026-12-05T17:30:00Z",
+      "home": "Eintracht Frankfurt",
+      "away": "Werder Bremen",
+      "fd_home": "Ein Frankfurt",
+      "fd_away": "Werder Bremen",
+      "div": "D1",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397315/ein.francfort-vs-werder-brême",
+      "market": "1",
+      "label": "Victoire Eintracht Frankfurt",
+      "odds": 1.93,
+      "src": "unibet",
+      "p": 0.4718,
+      "ev": -0.0894
+     },
+     {
+      "match_id": "378d4432ce400c83859123281c1189de",
+      "league": "Liga",
+      "kickoff": "2026-12-05T17:30:00Z",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "fd_home": "Villarreal",
+      "fd_away": "Sociedad",
+      "div": "SP1",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/espagne/laliga/3380272/villarreal-vs-real-sociedad",
+      "market": "1",
+      "label": "Victoire Villarreal",
+      "odds": 1.78,
+      "src": "unibet",
+      "p": 0.5064,
+      "ev": -0.0986
+     }
+    ],
+    "odds": 3.44,
+    "p": 0.2389,
+    "cost": 0.1792,
+    "stars": 2,
+    "stake": 1,
+    "status": "en attente",
+    "alt": true
+   }
   }
  },
  "kick_sent": {
@@ -542,7 +597,7 @@
  "closing_backfill": "2026-12-05",
  "oddspapi": {
   "month": "2026-12",
-  "used": 8
+  "used": 9
  },
  "names_checked": "2026-12-05"
 }

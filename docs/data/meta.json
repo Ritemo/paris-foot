@@ -510,6 +510,79 @@
     "alt": true,
     "settled_at": "2026-12-05T19:31:06.020953+00:00"
    }
+  },
+  "2026-12-06|nba-401909452:2|nba-401909453:1|nba-401937097:1": {
+   "mise": 1,
+   "odds": 3.28,
+   "t": 1796510392,
+   "snap": {
+    "id": "2026-12-06|nba-401909452:2|nba-401909453:1|nba-401937097:1",
+    "day": "2026-12-06",
+    "kind": "x3",
+    "legs": [
+     {
+      "match_id": "nba-401909452",
+      "league": "NBA",
+      "kickoff": "2026-12-06T00:30:00Z",
+      "home": "Detroit Pistons",
+      "away": "Boston Celtics",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404279/det-pistons-vs-bos-celtics",
+      "market": "2",
+      "label": "Victoire Boston Celtics",
+      "odds": 1.47,
+      "src": "unibet",
+      "p": 0.6583,
+      "ev": -0.0323
+     },
+     {
+      "match_id": "nba-401909453",
+      "league": "NBA",
+      "kickoff": "2026-12-06T03:00:00Z",
+      "home": "Portland Trail Blazers",
+      "away": "Memphis Grizzlies",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404285/por-tblazers-vs-mem-grizzlies",
+      "market": "1",
+      "label": "Victoire Portland Trail Blazers",
+      "odds": 1.49,
+      "src": "unibet",
+      "p": 0.6309,
+      "ev": -0.0599
+     },
+     {
+      "match_id": "nba-401937097",
+      "league": "NBA",
+      "kickoff": "2026-12-06T22:00:00Z",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404832/uta-jazz-vs-mil-bucks",
+      "market": "1",
+      "label": "Victoire Utah Jazz",
+      "odds": 1.51,
+      "src": "unibet",
+      "p": 0.5807,
+      "ev": -0.1232
+     }
+    ],
+    "odds": 3.31,
+    "p": 0.2412,
+    "cost": 0.2023,
+    "stars": 2,
+    "stake": 1,
+    "status": "en attente",
+    "alt": true
+   }
   }
  },
  "kick_sent": {

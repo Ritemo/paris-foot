@@ -24,67 +24,6 @@
  "last_results_run": "2026-12-04T22:15:44.354019+00:00",
  "last_odds_run": "2026-12-05T06:31:02.034392+00:00",
  "played": {
-  "2026-11-25|0ee2cfddf20153779cd2cc3e1f1f879f:BTTS|nba-401909317:1": {
-   "mise": 2,
-   "odds": 3.03,
-   "t": 1795589493,
-   "snap": {
-    "id": "2026-11-25|0ee2cfddf20153779cd2cc3e1f1f879f:BTTS|nba-401909317:1",
-    "day": "2026-11-25",
-    "kind": "x2",
-    "legs": [
-     {
-      "match_id": "nba-401909317",
-      "league": "NBA",
-      "kickoff": "2026-11-25T22:00:00Z",
-      "home": "Philadelphia 76ers",
-      "away": "Miami Heat",
-      "fd_home": null,
-      "fd_away": null,
-      "div": "NBA",
-      "sport": "basket",
-      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3399101/phi-76ers-vs-mia-heat",
-      "market": "1",
-      "label": "Victoire Philadelphia 76ers",
-      "odds": 1.73,
-      "src": "unibet",
-      "p": 0.5154,
-      "ev": -0.1084,
-      "score": "111-104",
-      "won": true
-     },
-     {
-      "match_id": "0ee2cfddf20153779cd2cc3e1f1f879f",
-      "league": "Ligue des champions",
-      "kickoff": "2026-11-25T20:00:00Z",
-      "home": "Lille",
-      "away": "Bayern Munich",
-      "fd_home": null,
-      "fd_away": null,
-      "div": "CL",
-      "sport": "foot",
-      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3377479/lille-vs-bayern-munich",
-      "market": "BTTS",
-      "label": "Les deux équipes marquent",
-      "odds": 1.69,
-      "src": "estimee",
-      "p": 0.5339,
-      "ev": -0.0977,
-      "score": "2-1",
-      "won": true
-     }
-    ],
-    "odds": 2.92,
-    "p": 0.2752,
-    "cost": 0.1955,
-    "stars": 1,
-    "stake": 2,
-    "status": "gagne",
-    "mix": true,
-    "alt": true,
-    "settled_at": "2026-11-26T00:45:49.813108+00:00"
-   }
-  },
   "2026-11-25|0ee2cfddf20153779cd2cc3e1f1f879f:2|14007bc0605bce3bd164b132254ba24c:1|e7e64568f6af00d395a3fdfc27de8ae3:1": {
    "mise": 3,
    "odds": 2.79,

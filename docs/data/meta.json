@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-12-06T19:01:17.434283+00:00",
+ "last_results_run": "2026-12-06T21:45:47.098210+00:00",
  "last_odds_run": "2026-12-06T18:31:03.769985+00:00",
  "played": {
   "2026-11-28|aaa86a483888836242da663a46957894:2|nba-401909329:1|nba-401909336:1": {
@@ -494,7 +494,9 @@
       "odds": 1.88,
       "src": "unibet",
       "p": 0.4963,
-      "ev": -0.067
+      "ev": -0.067,
+      "score": "1-0",
+      "won": true
      },
      {
       "match_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
@@ -512,7 +514,9 @@
       "odds": 1.66,
       "src": "estimee",
       "p": 0.5435,
-      "ev": -0.0978
+      "ev": -0.0978,
+      "score": "1-0",
+      "won": false
      }
     ],
     "odds": 3.12,
@@ -520,8 +524,9 @@
     "cost": 0.1582,
     "stars": 2,
     "stake": 2,
-    "status": "en attente",
-    "alt": true
+    "status": "perdu",
+    "alt": true,
+    "settled_at": "2026-12-06T21:45:47.098210+00:00"
    }
   }
  },

@@ -153,7 +153,9 @@
      "p": 0.7372,
      "ev": -0.0785,
      "raw_odds": 1.24,
-     "adj": 1.008
+     "adj": 1.008,
+     "score": "1-0",
+     "won": true
     }
    ],
    "odds": 2.3,
@@ -186,7 +188,9 @@
      "odds": 1.88,
      "src": "unibet",
      "p": 0.493,
-     "ev": -0.0732
+     "ev": -0.0732,
+     "score": "1-0",
+     "won": true
     },
     {
      "match_id": "7c5bfc26c8bcf7406d9ef8aa7dda19f1",
@@ -214,8 +218,9 @@
    "cost": 0.1764,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-06T06:31:04.018189+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-06T06:31:04.018189+00:00",
+   "settled_at": "2026-12-06T21:45:47.098210+00:00"
   },
   {
    "id": "2026-12-07|b179b898dfd55412a2e75dfe42752adc:N2|dce7c3c907eb304c1884dc9f87ecda2f:1",

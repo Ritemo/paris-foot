@@ -48,7 +48,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-06T06:31:04.018189+00:00"
+   "proposed_at": "2026-12-06T06:31:04.018189+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-07|b179b898dfd55412a2e75dfe42752adc:N2|dce7c3c907eb304c1884dc9f87ecda2f:1",
@@ -206,6 +207,56 @@
    "stake": 3,
    "status": "en attente",
    "proposed_at": "2026-12-06T15:30:57.867723+00:00"
+  },
+  {
+   "id": "2026-12-07|nba-401937098:2|nba-401937100:1",
+   "day": "2026-12-07",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401937098",
+     "league": "NBA",
+     "kickoff": "2026-12-06T23:00:00Z",
+     "home": "Cleveland Cavaliers",
+     "away": "Orlando Magic",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404834/cle-cavaliers-vs-orl-magic",
+     "market": "2",
+     "label": "Victoire Orlando Magic",
+     "odds": 1.94,
+     "src": "unibet",
+     "p": 0.5044,
+     "ev": -0.0215
+    },
+    {
+     "match_id": "nba-401937100",
+     "league": "NBA",
+     "kickoff": "2026-12-07T00:00:00Z",
+     "home": "Minnesota Timberwolves",
+     "away": "LA Clippers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": null,
+     "market": "1",
+     "label": "Victoire Minnesota Timberwolves",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.741,
+     "ev": -0.0663
+    }
+   ],
+   "odds": 2.44,
+   "p": 0.3738,
+   "cost": 0.0864,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-06T18:31:03.769985+00:00"
   },
   {
    "id": "2026-12-06|24d5861f7f820bd4e070deaaa063fac9:1|2c07c0c3ca22cd045e140f4054b91323:1N",
@@ -387,7 +438,9 @@
      "odds": 1.82,
      "src": "unibet",
      "p": 0.4942,
-     "ev": -0.1006
+     "ev": -0.1006,
+     "score": "1-1",
+     "won": false
     },
     {
      "match_id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -415,9 +468,10 @@
    "cost": 0.1657,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-05T15:31:03.115699+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-06T18:31:03.769985+00:00"
   },
   {
    "id": "2026-12-06|2c07c0c3ca22cd045e140f4054b91323:1N|a1b1684ab8d51cc6692d6337106459ce:2",
@@ -440,7 +494,9 @@
      "odds": 1.72,
      "src": "unibet",
      "p": 0.5189,
-     "ev": -0.1075
+     "ev": -0.1075,
+     "score": "5-2",
+     "won": false
     },
     {
      "match_id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -468,9 +524,10 @@
    "cost": 0.1793,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-05T18:31:04.789265+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-06T18:31:03.769985+00:00"
   },
   {
    "id": "2026-12-06|2c07c0c3ca22cd045e140f4054b91323:1|59e9722830fbf906910c1526eddf110c:2",
@@ -17323,5 +17380,5 @@
   "bilan_mise_suggeree": -71.11,
   "mise_suggeree_totale": 298
  },
- "updated": "2026-12-06T17:15:49.214426+00:00"
+ "updated": "2026-12-06T18:31:03.769985+00:00"
 }

@@ -321,6 +321,20 @@
    "key": "foot|total|estimee",
    "est": 1.31,
    "real": 1.3
+  },
+  {
+   "id": "bYyCpyn6wR4G",
+   "t": 1796510284,
+   "key": "basket|autre|estimee",
+   "est": 1.86,
+   "real": 1.85
+  },
+  {
+   "id": "8rVVxBZUMSze",
+   "t": 1796510317,
+   "key": "basket|autre|estimee",
+   "est": 1.84,
+   "real": 2.0
   }
  ],
  "adj": {
@@ -339,6 +353,7 @@
   "foot|total|estimee": 7,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
-  "foot|dc|estimee": 10
+  "foot|dc|estimee": 10,
+  "basket|autre|estimee": 2
  }
 }

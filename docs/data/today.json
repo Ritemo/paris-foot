@@ -78,7 +78,9 @@
      "odds": 1.51,
      "src": "betclic",
      "p": 0.6079,
-     "ev": -0.0821
+     "ev": -0.0821,
+     "score": "5-6",
+     "won": false
     },
     {
      "match_id": "59e9722830fbf906910c1526eddf110c",

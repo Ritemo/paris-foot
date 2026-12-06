@@ -279,7 +279,9 @@
      "odds": 1.55,
      "src": "betclic",
      "p": 0.5918,
-     "ev": -0.0827
+     "ev": -0.0827,
+     "score": "5-6",
+     "won": false
     },
     {
      "match_id": "2c07c0c3ca22cd045e140f4054b91323",
@@ -309,9 +311,10 @@
    "cost": 0.1631,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-05T06:31:02.034392+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-06T22:15:48.133362+00:00"
   },
   {
    "id": "2026-12-06|nba-401909452:2|nba-401909453:1",
@@ -617,7 +620,9 @@
      "odds": 1.51,
      "src": "betclic",
      "p": 0.6079,
-     "ev": -0.0821
+     "ev": -0.0821,
+     "score": "5-6",
+     "won": false
     },
     {
      "match_id": "59e9722830fbf906910c1526eddf110c",
@@ -17400,5 +17405,5 @@
   "bilan_mise_suggeree": -68.03,
   "mise_suggeree_totale": 300
  },
- "updated": "2026-12-06T21:45:47.098210+00:00"
+ "updated": "2026-12-06T22:15:48.133362+00:00"
 }

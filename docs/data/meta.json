@@ -528,6 +528,61 @@
     "alt": true,
     "settled_at": "2026-12-06T05:30:58.796431+00:00"
    }
+  },
+  "2026-12-06|2c07c0c3ca22cd045e140f4054b91323:1|c392b1fa1b32963c5daf3a415a0dfc2a:H1": {
+   "mise": 2,
+   "odds": 3.2,
+   "t": 1796583872,
+   "snap": {
+    "id": "2026-12-06|2c07c0c3ca22cd045e140f4054b91323:1|c392b1fa1b32963c5daf3a415a0dfc2a:H1",
+    "day": "2026-12-06",
+    "kind": "x2",
+    "legs": [
+     {
+      "match_id": "2c07c0c3ca22cd045e140f4054b91323",
+      "league": "Ligue 1",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "home": "Marseille",
+      "away": "Nice",
+      "fd_home": "Marseille",
+      "fd_away": "Nice",
+      "div": "F1",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3402578/marseille-vs-nice",
+      "market": "1",
+      "label": "Victoire Marseille",
+      "odds": 1.88,
+      "src": "unibet",
+      "p": 0.4963,
+      "ev": -0.067
+     },
+     {
+      "match_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "league": "Serie A",
+      "kickoff": "2026-12-06T19:45:00Z",
+      "home": "AC Milan",
+      "away": "Parma",
+      "fd_home": "Milan",
+      "fd_away": "Parma",
+      "div": "I1",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396230/milan-ac-vs-parme",
+      "market": "H1",
+      "label": "AC Milan gagne par 2 buts ou + (handicap -1)",
+      "odds": 1.66,
+      "src": "estimee",
+      "p": 0.5435,
+      "ev": -0.0978
+     }
+    ],
+    "odds": 3.12,
+    "p": 0.2697,
+    "cost": 0.1582,
+    "stars": 2,
+    "stake": 2,
+    "status": "en attente",
+    "alt": true
+   }
   }
  },
  "kick_sent": {

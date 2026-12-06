@@ -1,205 +1,4 @@
 {
- "f518a80f5839eb0ed1dbb7a3a786b5ce": {
-  "id": "f518a80f5839eb0ed1dbb7a3a786b5ce",
-  "sport_key": "soccer_france_ligue_one",
-  "sport_title": "Ligue 1 - France",
-  "commence_time": "2026-12-06T14:00:00Z",
-  "home_team": "Troyes",
-  "away_team": "Lyon",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:39Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72036344",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:39Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Lyon",
-        "price": 1.84,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:47Z",
-    "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3402576/troyes-vs-lyon",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Lyon",
-        "price": 1.8,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.6,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:29:12Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-1-mcdonald-s-c4/troyes-lyon-m1287942572113920",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:29:12Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Lyon",
-        "price": 1.9,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.7,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.53,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:31:06Z",
-    "link": "https://www.pmu.fr/sport/#event/1027973801",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:06Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Lyon",
-        "price": 1.81,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.55,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.4,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:31:06Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.68,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.88,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:25Z",
-    "link": "https://www.netbet.fr/evenement/12467628-troyes-lyon",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:25Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Lyon",
-        "price": 1.88,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.6,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.45,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:25Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.68,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.78,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
  "3160c4ebce077755037d4ff63025fca5": {
   "id": "3160c4ebce077755037d4ff63025fca5",
   "sport_key": "soccer_france_ligue_one",
@@ -216,23 +15,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Brest",
-        "price": 3.2,
-        "link": null
-       },
-       {
         "name": "Rennes",
-        "price": 1.9,
-        "link": null
+        "price": 1.9
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Brest",
+        "price": 3.1
        }
       ]
      }
@@ -398,7 +192,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "2c07c0c3ca22cd045e140f4054b91323": {
@@ -417,23 +211,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Marseille",
-        "price": 1.88,
-        "link": null
-       },
-       {
-        "name": "Nice",
-        "price": 3.5,
-        "link": null
+        "price": 1.88
        },
        {
         "name": "Draw",
-        "price": 3.65,
-        "link": null
+        "price": 3.55
+       },
+       {
+        "name": "Nice",
+        "price": 3.6
        }
       ]
      }
@@ -599,7 +388,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "04006bf5491b1c28063fcc8f2dfeda90": {
@@ -648,23 +437,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Auxerre",
-        "price": 3.8,
-        "link": null
-       },
-       {
-        "name": "Toulouse",
-        "price": 1.73,
-        "link": null
+        "price": 3.8
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Toulouse",
+        "price": 1.73
        }
       ]
      }
@@ -800,7 +584,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "8355d2b362515c39c6512b7ae68a9ee1": {
@@ -849,23 +633,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Paris FC",
-        "price": 5.5,
-        "link": null
-       },
-       {
         "name": "Paris Saint Germain",
-        "price": 1.38,
-        "link": null
+        "price": 1.38
        },
        {
         "name": "Draw",
-        "price": 4.7,
-        "link": null
+        "price": 4.8
+       },
+       {
+        "name": "Paris FC",
+        "price": 5.7
        }
       ]
      }
@@ -1001,7 +780,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "937d5d2a271843f9e36240ad5adde19d": {
@@ -1050,23 +829,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Angers",
-        "price": 3.8,
-        "link": null
-       },
-       {
-        "name": "Strasbourg",
-        "price": 1.72,
-        "link": null
+        "price": 3.8
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Strasbourg",
+        "price": 1.73
        }
       ]
      }
@@ -1202,7 +976,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "a8e014bd2e0d084e5f8aacd32f7e046f": {
@@ -1251,23 +1025,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Brest",
-        "price": 1.74,
-        "link": null
-       },
-       {
-        "name": "Troyes",
-        "price": 3.9,
-        "link": null
+        "price": 1.74
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Troyes",
+        "price": 3.9
        }
       ]
      }
@@ -1354,7 +1123,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "3a0779ac46ba3e73bb7dda80861e555d": {
@@ -1403,23 +1172,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Le Havre",
-        "price": 2.5,
-        "link": null
-       },
-       {
-        "name": "Le Mans FC",
-        "price": 2.35,
-        "link": null
+        "price": 2.5
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Le Mans FC",
+        "price": 2.4
        }
       ]
      }
@@ -1555,7 +1319,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "bec1ad503aced23244a12656112a1292": {
@@ -1604,23 +1368,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Nice",
-        "price": 2.2,
-        "link": null
-       },
-       {
-        "name": "RC Lens",
-        "price": 2.65,
-        "link": null
+        "price": 2.2
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "RC Lens",
+        "price": 2.65
        }
       ]
      }
@@ -1707,7 +1466,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "3403ebd7d24ba00a0205b0cca08611cf": {
@@ -1756,23 +1515,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Lille",
-        "price": 1.92,
-        "link": null
-       },
-       {
         "name": "Lorient",
-        "price": 3.1,
-        "link": null
+        "price": 3.1
        },
        {
         "name": "Draw",
-        "price": 3.0,
-        "link": null
+        "price": 3.1
+       },
+       {
+        "name": "Lille",
+        "price": 2.1
        }
       ]
      }
@@ -1908,7 +1662,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "1500f530acbfb0418a5b192d23c0fb31": {
@@ -1957,23 +1711,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "AS Monaco",
-        "price": 2.7,
-        "link": null
-       },
-       {
         "name": "Rennes",
-        "price": 1.97,
-        "link": null
+        "price": 1.98
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "AS Monaco",
+        "price": 2.65
        }
       ]
      }
@@ -2060,7 +1809,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "db66ca98c55cc867b1bec7b9522dd070": {
@@ -2109,23 +1858,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:47Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Lyon",
-        "price": 1.77,
-        "link": null
-       },
-       {
-        "name": "Marseille",
-        "price": 3.1,
-        "link": null
+        "price": 1.78
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Marseille",
+        "price": 3.1
        }
       ]
      }
@@ -2212,409 +1956,7 @@
    }
   ],
   "sport": "soccer_france_ligue_one",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "b8725d38e30dcd0b3f19e689a65387d9": {
-  "id": "b8725d38e30dcd0b3f19e689a65387d9",
-  "sport_key": "soccer_epl",
-  "sport_title": "EPL",
-  "commence_time": "2026-12-06T14:00:00Z",
-  "home_team": "Everton",
-  "away_team": "Fulham",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:10Z",
-    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3402822/everton-vs-fulham",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Everton",
-        "price": 2.1,
-        "link": null
-       },
-       {
-        "name": "Fulham",
-        "price": 2.95,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.2,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:11Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72221464",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:11Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Everton",
-        "price": 2.15,
-        "link": null
-       },
-       {
-        "name": "Fulham",
-        "price": 2.85,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.25,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:31:03Z",
-    "link": "https://www.betclic.fr/football-sfootball/angl-premier-league-c3/everton-fulham-m1293465844482056",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:03Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Everton",
-        "price": 2.28,
-        "link": null
-       },
-       {
-        "name": "Fulham",
-        "price": 2.98,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.27,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:40Z",
-    "link": "https://www.pmu.fr/sport/#event/1028072740",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:40Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Everton",
-        "price": 2.17,
-        "link": null
-       },
-       {
-        "name": "Fulham",
-        "price": 2.88,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.1,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:40Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.83,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.73,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:31:09Z",
-    "link": "https://www.netbet.fr/evenement/12500824-everton-fulham",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:09Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Everton",
-        "price": 2.25,
-        "link": null
-       },
-       {
-        "name": "Fulham",
-        "price": 2.97,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.15,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:31:09Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.78,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.68,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "e6ead961d2200d2a81bb31c2e3e4b09b": {
-  "id": "e6ead961d2200d2a81bb31c2e3e4b09b",
-  "sport_key": "soccer_epl",
-  "sport_title": "EPL",
-  "commence_time": "2026-12-06T14:00:00Z",
-  "home_team": "Newcastle United",
-  "away_team": "Sunderland",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:10Z",
-    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3402823/newcastle-vs-sunderland",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Newcastle United",
-        "price": 1.64,
-        "link": null
-       },
-       {
-        "name": "Sunderland",
-        "price": 4.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:11Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72221470",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:11Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Newcastle United",
-        "price": 1.68,
-        "link": null
-       },
-       {
-        "name": "Sunderland",
-        "price": 4.1,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.55,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:31:03Z",
-    "link": "https://www.betclic.fr/football-sfootball/angl-premier-league-c3/newcastle-sunderland-m1293465779470336",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:03Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Newcastle United",
-        "price": 1.72,
-        "link": null
-       },
-       {
-        "name": "Sunderland",
-        "price": 4.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.63,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:40Z",
-    "link": "https://www.pmu.fr/sport/#event/1028072806",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:40Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Newcastle United",
-        "price": 1.65,
-        "link": null
-       },
-       {
-        "name": "Sunderland",
-        "price": 4.25,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.5,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:40Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.72,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.85,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:31:09Z",
-    "link": "https://www.netbet.fr/evenement/12500826-newcastle-sunderland",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:09Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Newcastle United",
-        "price": 1.7,
-        "link": null
-       },
-       {
-        "name": "Sunderland",
-        "price": 4.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.55,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:31:09Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.71,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.75,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "cd691e8b28d5b604d02299341205b52c": {
@@ -2633,23 +1975,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Arsenal",
-        "price": 1.82,
-        "link": null
-       },
-       {
         "name": "Tottenham Hotspur",
-        "price": 3.7,
-        "link": null
+        "price": 3.8
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Arsenal",
+        "price": 1.8
        }
       ]
      }
@@ -2815,7 +2152,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "801891db3ea7475f18fd0a6454759397": {
@@ -2894,23 +2231,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Brentford",
-        "price": 2.4,
-        "link": null
-       },
-       {
         "name": "Fulham",
-        "price": 2.5,
-        "link": null
+        "price": 2.55
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Brentford",
+        "price": 2.35
        }
       ]
      }
@@ -2967,7 +2299,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "719efb642d4e7a8c77f8eb9bd37e0039": {
@@ -3046,23 +2378,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Ipswich Town",
-        "price": 3.1,
-        "link": null
-       },
-       {
-        "name": "Newcastle United",
-        "price": 1.95,
-        "link": null
+        "price": 3.1
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Newcastle United",
+        "price": 1.95
        }
       ]
      }
@@ -3119,7 +2446,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "6531f078db2bf0b53d3ea3c067f0ea9d": {
@@ -3198,23 +2525,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Leeds United",
-        "price": 3.9,
-        "link": null
-       },
-       {
         "name": "Liverpool",
-        "price": 1.7,
-        "link": null
+        "price": 1.72
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Leeds United",
+        "price": 3.9
        }
       ]
      }
@@ -3320,7 +2642,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "6f104e29ae14ebba34d3b1059afbb51b": {
@@ -3399,23 +2721,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Chelsea",
-        "price": 5.1,
-        "link": null
-       },
-       {
         "name": "Manchester City",
-        "price": 1.44,
-        "link": null
+        "price": 1.45
        },
        {
         "name": "Draw",
-        "price": 4.4,
-        "link": null
+        "price": 4.4
+       },
+       {
+        "name": "Chelsea",
+        "price": 4.9
        }
       ]
      }
@@ -3521,7 +2838,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "2c8e89da011b4cea07b855999e1af51d": {
@@ -3600,23 +2917,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Arsenal",
-        "price": 1.42,
-        "link": null
-       },
-       {
-        "name": "Bournemouth",
-        "price": 4.8,
-        "link": null
+        "price": 1.51
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.9
+       },
+       {
+        "name": "Bournemouth",
+        "price": 5.0
        }
       ]
      }
@@ -3673,7 +2985,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "4ca33aecfb8b326b3972b8d72f3ee179": {
@@ -3752,23 +3064,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Brighton and Hove Albion",
-        "price": 1.46,
-        "link": null
-       },
-       {
-        "name": "Everton",
-        "price": 4.5,
-        "link": null
+        "price": 1.55
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Everton",
+        "price": 4.7
        }
       ]
      }
@@ -3825,7 +3132,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "34d1c7380c6c304f12e434c3c87e430f": {
@@ -3904,23 +3211,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Nottingham Forest",
-        "price": 2.0,
-        "link": null
-       },
-       {
         "name": "Sunderland",
-        "price": 2.85,
-        "link": null
+        "price": 2.95
        },
        {
         "name": "Draw",
-        "price": 3.0,
-        "link": null
+        "price": 3.1
+       },
+       {
+        "name": "Nottingham Forest",
+        "price": 2.2
        }
       ]
      }
@@ -3977,7 +3279,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "df7807df6be2c01cc46b590122c1cd7c": {
@@ -4056,23 +3358,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Aston Villa",
-        "price": 1.7,
-        "link": null
-       },
-       {
         "name": "Coventry City",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Aston Villa",
+        "price": 1.69
        }
       ]
      }
@@ -4178,7 +3475,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "547d4be26857a5298eebdcb3e90b2ffa": {
@@ -4257,23 +3554,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Crystal Palace",
-        "price": 3.0,
-        "link": null
-       },
-       {
-        "name": "Manchester United",
-        "price": 1.77,
-        "link": null
+        "price": 3.0
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Manchester United",
+        "price": 1.78
        }
       ]
      }
@@ -4379,7 +3671,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "3687b7421ae896a7d4f204ac3a424207": {
@@ -4458,23 +3750,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Hull City",
-        "price": 4.2,
-        "link": null
-       },
-       {
-        "name": "Tottenham Hotspur",
-        "price": 1.53,
-        "link": null
+        "price": 4.0
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Tottenham Hotspur",
+        "price": 1.55
        }
       ]
      }
@@ -4531,7 +3818,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "fc73f0c76cc7c7d2a4c371486578dddd": {
@@ -4550,23 +3837,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Brentford",
-        "price": 1.59,
-        "link": null
-       },
-       {
-        "name": "Newcastle United",
-        "price": 3.6,
-        "link": null
+        "price": 1.59
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Newcastle United",
+        "price": 3.6
        }
       ]
      }
@@ -4634,7 +3916,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "f5e520d67f4c776f3b24ba967e835d4c": {
@@ -4653,23 +3935,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Bournemouth",
-        "price": 1.32,
-        "link": null
-       },
-       {
-        "name": "Coventry City",
-        "price": 5.7,
-        "link": null
+        "price": 1.32
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.1
+       },
+       {
+        "name": "Coventry City",
+        "price": 5.5
        }
       ]
      }
@@ -4737,7 +4014,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "66284619d2539becc21eabc92bcfdc67": {
@@ -4786,23 +4063,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Fulham",
-        "price": 4.3,
-        "link": null
-       },
-       {
         "name": "Leeds United",
-        "price": 1.53,
-        "link": null
+        "price": 1.53
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Fulham",
+        "price": 4.3
        }
       ]
      }
@@ -4840,7 +4112,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "071f9e0e91b0a046d4ea64ceb0634310": {
@@ -4889,23 +4161,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Hull City",
-        "price": 9.5,
-        "link": null
-       },
-       {
         "name": "Manchester City",
-        "price": 1.12,
-        "link": null
+        "price": 1.12
        },
        {
         "name": "Draw",
-        "price": 5.6,
-        "link": null
+        "price": 5.6
+       },
+       {
+        "name": "Hull City",
+        "price": 9.5
        }
       ]
      }
@@ -4943,409 +4210,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "b3ecf4f05571a5c613459857c9b3f7b0": {
-  "id": "b3ecf4f05571a5c613459857c9b3f7b0",
-  "sport_key": "soccer_spain_la_liga",
-  "sport_title": "La Liga - Spain",
-  "commence_time": "2026-12-06T13:00:00Z",
-  "home_team": "CA Osasuna",
-  "away_team": "Elche CF",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:31:11Z",
-    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3380262/osasuna-vs-elche",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "CA Osasuna",
-        "price": 1.88,
-        "link": null
-       },
-       {
-        "name": "Elche CF",
-        "price": 3.7,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.2,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:43Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72478756",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:43Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "CA Osasuna",
-        "price": 1.9,
-        "link": null
-       },
-       {
-        "name": "Elche CF",
-        "price": 3.55,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.25,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:34Z",
-    "link": "https://www.pmu.fr/sport/#event/1028209147",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:34Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "CA Osasuna",
-        "price": 1.92,
-        "link": null
-       },
-       {
-        "name": "Elche CF",
-        "price": 3.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.15,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:34Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.94,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.64,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:31:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/espagne-laliga-c7/osasuna-elche-m1288133639430144",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "CA Osasuna",
-        "price": 1.94,
-        "link": null
-       },
-       {
-        "name": "Elche CF",
-        "price": 3.83,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.32,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:08Z",
-    "link": "https://www.netbet.fr/evenement/12467000-osasuna-elche",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:07Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "CA Osasuna",
-        "price": 1.91,
-        "link": null
-       },
-       {
-        "name": "Elche CF",
-        "price": 3.6,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.25,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:07Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.95,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.57,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "59e9722830fbf906910c1526eddf110c": {
-  "id": "59e9722830fbf906910c1526eddf110c",
-  "sport_key": "soccer_spain_la_liga",
-  "sport_title": "La Liga - Spain",
-  "commence_time": "2026-12-06T15:15:00Z",
-  "home_team": "Athletic Bilbao",
-  "away_team": "Real Madrid",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:43Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72478748",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:43Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Athletic Bilbao",
-        "price": 4.9,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 1.45,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.75,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:31:11Z",
-    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3380278/ath.-bilbao-vs-real-madrid",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Athletic Bilbao",
-        "price": 5.2,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 1.44,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.75,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:34Z",
-    "link": "https://www.pmu.fr/sport/#event/1028209152",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:34Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Athletic Bilbao",
-        "price": 5.1,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 1.43,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.3,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:34Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.04,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.57,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:31:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/espagne-laliga-c7/athletic-bilbao-real-madrid-m1288133740101632",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Athletic Bilbao",
-        "price": 5.25,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 1.48,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.65,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:08Z",
-    "link": "https://www.netbet.fr/evenement/12467001-athletic-bilbao-real-madrid",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:07Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Athletic Bilbao",
-        "price": 5.1,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 1.48,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.4,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:07Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.99,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.53,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "93deed2cc6f80d75270abbb13437c51c": {
@@ -5364,23 +4229,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Getafe",
-        "price": 2.35,
-        "link": null
-       },
-       {
-        "name": "Valencia",
-        "price": 2.9,
-        "link": null
+        "price": 2.55
        },
        {
         "name": "Draw",
-        "price": 2.85,
-        "link": null
+        "price": 2.8
+       },
+       {
+        "name": "Valencia",
+        "price": 2.7
        }
       ]
      }
@@ -5546,7 +4406,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "24d5861f7f820bd4e070deaaa063fac9": {
@@ -5557,6 +4417,28 @@
   "home_team": "Atlético Madrid",
   "away_team": "Real Betis",
   "bookmakers": [
+   {
+    "key": "unibet_fr",
+    "markets": [
+     {
+      "key": "h2h",
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.42
+       },
+       {
+        "name": "Draw",
+        "price": 4.3
+       },
+       {
+        "name": "Real Betis",
+        "price": 5.4
+       }
+      ]
+     }
+    ]
+   },
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
@@ -5717,7 +4599,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "dce7c3c907eb304c1884dc9f87ecda2f": {
@@ -5736,23 +4618,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Málaga",
-        "price": 6.4,
-        "link": null
-       },
-       {
         "name": "Sevilla",
-        "price": 1.37,
-        "link": null
+        "price": 1.37
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.5
+       },
+       {
+        "name": "Málaga",
+        "price": 7.0
        }
       ]
      }
@@ -5918,7 +4795,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "47bfe91f9fbf172b58a05ba2416f2f32": {
@@ -5937,23 +4814,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Elche CF",
-        "price": 3.1,
-        "link": null
-       },
-       {
-        "name": "Sevilla",
-        "price": 2.05,
-        "link": null
+        "price": 3.1
        },
        {
         "name": "Draw",
-        "price": 3.2,
-        "link": null
+        "price": 3.2
+       },
+       {
+        "name": "Sevilla",
+        "price": 2.05
        }
       ]
      }
@@ -6070,7 +4942,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "1f5686124b17d6802d5f8ed5cbbfa1b1": {
@@ -6089,23 +4961,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Alavés",
-        "price": 2.65,
-        "link": null
-       },
-       {
         "name": "Levante",
-        "price": 2.35,
-        "link": null
+        "price": 2.35
        },
        {
         "name": "Draw",
-        "price": 3.2,
-        "link": null
+        "price": 3.2
+       },
+       {
+        "name": "Alavés",
+        "price": 2.65
        }
       ]
      }
@@ -6271,7 +5138,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "b98705db1a69c7166527803c3fb333fb": {
@@ -6290,23 +5157,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:10Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Rayo Vallecano",
-        "price": 4.5,
-        "link": null
-       },
-       {
         "name": "Villarreal",
-        "price": 1.54,
-        "link": null
+        "price": 1.54
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Rayo Vallecano",
+        "price": 4.5
        }
       ]
      }
@@ -6472,7 +5334,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "a0779dbc294bff027431b9ab20c1ef45": {
@@ -6491,23 +5353,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Barcelona",
-        "price": 1.12,
-        "link": null
-       },
-       {
         "name": "Málaga",
-        "price": 11.0,
-        "link": null
+        "price": 11.0
        },
        {
         "name": "Draw",
-        "price": 7.3,
-        "link": null
+        "price": 7.2
+       },
+       {
+        "name": "Barcelona",
+        "price": 1.13
        }
       ]
      }
@@ -6673,7 +5530,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "52a005e23716872fc40b6471bdfcc80f": {
@@ -6692,23 +5549,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Real Betis",
-        "price": 1.34,
-        "link": null
-       },
-       {
-        "name": "Real Racing Club de Santander",
-        "price": 5.7,
-        "link": null
+        "price": 1.33
        },
        {
         "name": "Draw",
-        "price": 5.1,
-        "link": null
+        "price": 5.1
+       },
+       {
+        "name": "Real Racing Club de Santander",
+        "price": 5.8
        }
       ]
      }
@@ -6874,7 +5726,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "6bcb14fbbc5d27f1c5554eacb02fb46e": {
@@ -6885,6 +5737,28 @@
   "home_team": "Atlético Madrid",
   "away_team": "Valencia",
   "bookmakers": [
+   {
+    "key": "unibet_fr",
+    "markets": [
+     {
+      "key": "h2h",
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.27
+       },
+       {
+        "name": "Draw",
+        "price": 4.9
+       },
+       {
+        "name": "Valencia",
+        "price": 8.0
+       }
+      ]
+     }
+    ]
+   },
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
@@ -7045,7 +5919,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "fa2083aa036ed501e5e8290041f38046": {
@@ -7064,23 +5938,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Athletic Bilbao",
-        "price": 1.94,
-        "link": null
-       },
-       {
         "name": "Deportivo La Coruña",
-        "price": 2.9,
-        "link": null
+        "price": 2.95
        },
        {
         "name": "Draw",
-        "price": 3.1,
-        "link": null
+        "price": 3.2
+       },
+       {
+        "name": "Athletic Bilbao",
+        "price": 2.15
        }
       ]
      }
@@ -7197,7 +6066,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "b3903b03cf419718be3c7cdb35cc803d": {
@@ -7216,23 +6085,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Getafe",
-        "price": 4.9,
-        "link": null
-       },
-       {
         "name": "Real Sociedad",
-        "price": 1.41,
-        "link": null
+        "price": 1.4
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Getafe",
+        "price": 4.9
        }
       ]
      }
@@ -7349,7 +6213,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "b0e098cb07f4916a905fbc0863b15492": {
@@ -7368,23 +6232,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "CA Osasuna",
-        "price": 11.0,
-        "link": null
-       },
-       {
         "name": "Real Madrid",
-        "price": 1.07,
-        "link": null
+        "price": 1.06
        },
        {
         "name": "Draw",
-        "price": 6.5,
-        "link": null
+        "price": 6.6
+       },
+       {
+        "name": "CA Osasuna",
+        "price": 12.0
        }
       ]
      }
@@ -7550,7 +6409,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "1d1a2c119065ac2e071edcbb245bed65": {
@@ -7569,23 +6428,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:31:11Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Celta Vigo",
-        "price": 2.55,
-        "link": null
-       },
-       {
         "name": "Espanyol",
-        "price": 2.2,
-        "link": null
+        "price": 2.15
        },
        {
         "name": "Draw",
-        "price": 3.0,
-        "link": null
+        "price": 3.0
+       },
+       {
+        "name": "Celta Vigo",
+        "price": 2.6
        }
       ]
      }
@@ -7702,409 +6556,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "388c70bbc3bc49af4a2245b4caebd730": {
-  "id": "388c70bbc3bc49af4a2245b4caebd730",
-  "sport_key": "soccer_italy_serie_a",
-  "sport_title": "Serie A - Italy",
-  "commence_time": "2026-12-06T11:30:00Z",
-  "home_team": "Genoa",
-  "away_team": "Torino",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:23Z",
-    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396218/genoa-vs-torino",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Genoa",
-        "price": 2.15,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 3.2,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 2.95,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:31:14Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/71945452",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:14Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Genoa",
-        "price": 2.15,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 3.1,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 2.95,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:39Z",
-    "link": "https://www.pmu.fr/sport/#event/1027911695",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:39Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Genoa",
-        "price": 2.12,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 3.05,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.0,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:39Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.08,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.56,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:30:56Z",
-    "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/genoa-torino-m1288071345639424",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:56Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Genoa",
-        "price": 2.23,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 3.33,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.02,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:59Z",
-    "link": "https://www.netbet.fr/evenement/12467453-genoa-torino",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Genoa",
-        "price": 2.17,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 3.25,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 2.92,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.1,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.47,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "7b643abf36a551631acaae1f1a8e01f6": {
-  "id": "7b643abf36a551631acaae1f1a8e01f6",
-  "sport_key": "soccer_italy_serie_a",
-  "sport_title": "Serie A - Italy",
-  "commence_time": "2026-12-06T14:00:00Z",
-  "home_team": "Lazio",
-  "away_team": "Atalanta BC",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:31:14Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/71945456",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:31:14Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atalanta BC",
-        "price": 3.15,
-        "link": null
-       },
-       {
-        "name": "Lazio",
-        "price": 1.88,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.75,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:23Z",
-    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396221/lazio-rome-vs-atalanta",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atalanta BC",
-        "price": 3.3,
-        "link": null
-       },
-       {
-        "name": "Lazio",
-        "price": 1.84,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:39Z",
-    "link": "https://www.pmu.fr/sport/#event/1027911701",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:39Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atalanta BC",
-        "price": 3.2,
-        "link": null
-       },
-       {
-        "name": "Lazio",
-        "price": 1.85,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.6,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:39Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.14,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.53,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:30:56Z",
-    "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/lazio-atalanta-m1288072011472896",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:56Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atalanta BC",
-        "price": 3.38,
-        "link": null
-       },
-       {
-        "name": "Lazio",
-        "price": 1.91,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.83,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:59Z",
-    "link": "https://www.netbet.fr/evenement/12467448-lazio-rome-atalanta-bergame",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atalanta BC",
-        "price": 3.2,
-        "link": null
-       },
-       {
-        "name": "Lazio",
-        "price": 1.9,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.65,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.97,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.55,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "7c5bfc26c8bcf7406d9ef8aa7dda19f1": {
@@ -8153,23 +6605,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Juventus",
-        "price": 1.35,
-        "link": null
-       },
-       {
-        "name": "Udinese",
-        "price": 7.0,
-        "link": null
+        "price": 1.39
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Udinese",
+        "price": 6.7
        }
       ]
      }
@@ -8305,7 +6752,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "c392b1fa1b32963c5daf3a415a0dfc2a": {
@@ -8354,23 +6801,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
         "name": "AC Milan",
-        "price": 1.15,
-        "link": null
-       },
-       {
-        "name": "Parma",
-        "price": 12.0,
-        "link": null
+        "price": 1.17
        },
        {
         "name": "Draw",
-        "price": 5.8,
-        "link": null
+        "price": 6.2
+       },
+       {
+        "name": "Parma",
+        "price": 11.0
        }
       ]
      }
@@ -8506,7 +6948,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "b179b898dfd55412a2e75dfe42752adc": {
@@ -8555,23 +6997,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Sassuolo",
-        "price": 3.2,
-        "link": null
-       },
-       {
         "name": "Venezia",
-        "price": 1.98,
-        "link": null
+        "price": 2.0
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Sassuolo",
+        "price": 3.2
        }
       ]
      }
@@ -8707,7 +7144,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "e14f8c52d44db0f33abb0c108145fb09": {
@@ -8756,23 +7193,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Cagliari",
-        "price": 4.8,
-        "link": null
-       },
-       {
         "name": "Fiorentina",
-        "price": 1.52,
-        "link": null
+        "price": 1.52
        },
        {
         "name": "Draw",
-        "price": 3.9,
-        "link": null
+        "price": 3.9
+       },
+       {
+        "name": "Cagliari",
+        "price": 4.9
        }
       ]
      }
@@ -8908,7 +7340,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "1b63a3566be0565c98f62582f98a34e3": {
@@ -8957,23 +7389,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Frosinone",
-        "price": 2.1,
-        "link": null
-       },
-       {
         "name": "Udinese",
-        "price": 2.75,
-        "link": null
+        "price": 2.75
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Frosinone",
+        "price": 2.1
        }
       ]
      }
@@ -9060,7 +7487,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "e7d99229906cb5415e41b96f3e1319bc": {
@@ -9109,23 +7536,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Cagliari",
-        "price": 2.35,
-        "link": null
-       },
-       {
-        "name": "Venezia",
-        "price": 2.65,
-        "link": null
+        "price": 2.35
        },
        {
         "name": "Draw",
-        "price": 3.1,
-        "link": null
+        "price": 3.1
+       },
+       {
+        "name": "Venezia",
+        "price": 2.65
        }
       ]
      }
@@ -9212,7 +7634,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "56d607f7a2c1f59158ac8ebddcad0d49": {
@@ -9261,23 +7683,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Lecce",
-        "price": 2.55,
-        "link": null
-       },
-       {
-        "name": "Sassuolo",
-        "price": 2.4,
-        "link": null
+        "price": 2.5
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Sassuolo",
+        "price": 2.4
        }
       ]
      }
@@ -9364,7 +7781,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "2b8890e5bd604e0c0a81a306d2e26db5": {
@@ -9413,23 +7830,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Bologna",
-        "price": 5.1,
-        "link": null
-       },
-       {
         "name": "Como",
-        "price": 1.49,
-        "link": null
+        "price": 1.49
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Bologna",
+        "price": 5.1
        }
       ]
      }
@@ -9516,7 +7928,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "e13b3fcbc90c658c72551d15ac24dbff": {
@@ -9565,23 +7977,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "AS Roma",
-        "price": 1.8,
-        "link": null
-       },
-       {
         "name": "Lazio",
-        "price": 3.2,
-        "link": null
+        "price": 3.2
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "AS Roma",
+        "price": 1.95
        }
       ]
      }
@@ -9668,7 +8075,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "a58eaac8980a07528ed33f8cca1c581b": {
@@ -9717,23 +8124,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Inter Milan",
-        "price": 1.13,
-        "link": null
-       },
-       {
-        "name": "Torino",
-        "price": 8.8,
-        "link": null
+        "price": 1.19
        },
        {
         "name": "Draw",
-        "price": 5.6,
-        "link": null
+        "price": 5.8
+       },
+       {
+        "name": "Torino",
+        "price": 9.5
        }
       ]
      }
@@ -9820,7 +8222,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "f6f4ca507cfce97686f1805091e6e4d2": {
@@ -9869,23 +8271,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:22Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Fiorentina",
-        "price": 1.48,
-        "link": null
-       },
-       {
         "name": "Parma",
-        "price": 4.3,
-        "link": null
+        "price": 4.3
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Fiorentina",
+        "price": 1.48
        }
       ]
      }
@@ -9972,7 +8369,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "39dfae8b536841370e74bd5579c9808b": {
@@ -10021,23 +8418,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:23Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "AC Milan",
-        "price": 2.85,
-        "link": null
-       },
-       {
         "name": "Napoli",
-        "price": 1.94,
-        "link": null
+        "price": 1.93
        },
        {
         "name": "Draw",
-        "price": 3.2,
-        "link": null
+        "price": 3.2
+       },
+       {
+        "name": "AC Milan",
+        "price": 2.85
        }
       ]
      }
@@ -10124,7 +8516,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "782e788027c3b83404872cc28710d661": {
@@ -10173,23 +8565,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:23Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Atalanta BC",
-        "price": 1.58,
-        "link": null
-       },
-       {
-        "name": "Genoa",
-        "price": 3.9,
-        "link": null
+        "price": 1.57
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Genoa",
+        "price": 3.9
        }
       ]
      }
@@ -10276,7 +8663,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "69e8360e54f526b39c6a48eb5082592d": {
@@ -10325,23 +8712,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:23Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Juventus",
-        "price": 1.28,
-        "link": null
-       },
-       {
-        "name": "Monza",
-        "price": 6.0,
-        "link": null
+        "price": 1.28
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.3
+       },
+       {
+        "name": "Monza",
+        "price": 6.0
        }
       ]
      }
@@ -10428,208 +8810,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
-  "full_at": "2026-12-06T06:31:04.018189+00:00"
- },
- "cd4d6b19f7f06ffc538fbbb6984fb4c4": {
-  "id": "cd4d6b19f7f06ffc538fbbb6984fb4c4",
-  "sport_key": "soccer_germany_bundesliga",
-  "sport_title": "Bundesliga - Germany",
-  "commence_time": "2026-12-06T14:30:00Z",
-  "home_team": "FC Schalke 04",
-  "away_team": "Borussia Dortmund",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-06T06:30:35Z",
-    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397318/schalke-04-vs-dortmund",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Borussia Dortmund",
-        "price": 1.53,
-        "link": null
-       },
-       {
-        "name": "FC Schalke 04",
-        "price": 4.6,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-06T06:30:15Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/72513360",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:15Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Borussia Dortmund",
-        "price": 1.54,
-        "link": null
-       },
-       {
-        "name": "FC Schalke 04",
-        "price": 4.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-06T06:30:38Z",
-    "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/schalke-04-borussia-dortmund-m1288182723272704",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:38Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Borussia Dortmund",
-        "price": 1.56,
-        "link": null
-       },
-       {
-        "name": "FC Schalke 04",
-        "price": 4.95,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.2,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-06T06:30:12Z",
-    "link": "https://www.pmu.fr/sport/#event/1028230630",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:12Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Borussia Dortmund",
-        "price": 1.56,
-        "link": null
-       },
-       {
-        "name": "FC Schalke 04",
-        "price": 4.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.75,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:12Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.51,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.14,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-06T06:30:44Z",
-    "link": "https://www.netbet.fr/evenement/12466986-schalke-04-borussia-dortmund",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-06T06:30:43Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Borussia Dortmund",
-        "price": 1.55,
-        "link": null
-       },
-       {
-        "name": "FC Schalke 04",
-        "price": 4.8,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-06T06:30:43Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.45,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.15,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "a1b1684ab8d51cc6692d6337106459ce": {
@@ -10648,23 +8829,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Elversberg",
-        "price": 3.2,
-        "link": null
-       },
-       {
-        "name": "VfB Stuttgart",
-        "price": 1.78,
-        "link": null
+        "price": 3.1
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "VfB Stuttgart",
+        "price": 1.84
        }
       ]
      }
@@ -10830,7 +9006,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "dd58d91fd38ea068041fc37be366c5eb": {
@@ -10909,23 +9085,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "FC Schalke 04",
-        "price": 2.9,
-        "link": null
-       },
-       {
         "name": "Hamburger SV",
-        "price": 2.1,
-        "link": null
+        "price": 2.1
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "FC Schalke 04",
+        "price": 2.9
        }
       ]
      }
@@ -10982,7 +9153,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "3baadc83020fffc88db62884a1069b73": {
@@ -11061,23 +9232,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
         "name": "1. FC Köln",
-        "price": 3.4,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 1.75,
-        "link": null
+        "price": 3.4
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "RB Leipzig",
+        "price": 1.74
        }
       ]
      }
@@ -11183,7 +9349,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "d8cb57580af2597eaa8fff65dce6c22f": {
@@ -11262,23 +9428,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Augsburg",
-        "price": 5.4,
-        "link": null
-       },
-       {
         "name": "Borussia Dortmund",
-        "price": 1.37,
-        "link": null
+        "price": 1.38
        },
        {
         "name": "Draw",
-        "price": 4.8,
-        "link": null
+        "price": 4.8
+       },
+       {
+        "name": "Augsburg",
+        "price": 5.3
        }
       ]
      }
@@ -11335,7 +9496,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "d99f5a9ff1888d50bbdd89c9f4ea22b2": {
@@ -11414,23 +9575,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Elversberg",
-        "price": 2.85,
-        "link": null
-       },
-       {
         "name": "SC Paderborn",
-        "price": 2.05,
-        "link": null
+        "price": 2.05
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Elversberg",
+        "price": 2.85
        }
       ]
      }
@@ -11487,7 +9643,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "86f732609723b7b8d7aceda97a57073f": {
@@ -11566,23 +9722,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Union Berlin",
-        "price": 6.6,
-        "link": null
-       },
-       {
         "name": "VfB Stuttgart",
-        "price": 1.28,
-        "link": null
+        "price": 1.28
        },
        {
         "name": "Draw",
-        "price": 5.3,
-        "link": null
+        "price": 5.3
+       },
+       {
+        "name": "Union Berlin",
+        "price": 6.6
        }
       ]
      }
@@ -11639,7 +9790,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "0ee7d2de961840b4b4d87dbb1ba3655f": {
@@ -11718,23 +9869,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Borussia Monchengladbach",
-        "price": 2.6,
-        "link": null
-       },
-       {
-        "name": "Eintracht Frankfurt",
-        "price": 2.2,
-        "link": null
+        "price": 2.7
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Eintracht Frankfurt",
+        "price": 2.1
        }
       ]
      }
@@ -11840,7 +9986,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "dba24353ff38d17b5b91f4394c6fbec9": {
@@ -11919,23 +10065,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
         "name": "FSV Mainz 05",
-        "price": 2.45,
-        "link": null
-       },
-       {
-        "name": "SC Freiburg",
-        "price": 2.15,
-        "link": null
+        "price": 2.5
        },
        {
         "name": "Draw",
-        "price": 3.3,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "SC Freiburg",
+        "price": 2.35
        }
       ]
      }
@@ -12041,7 +10182,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "5f1e91629baa58dae637cf7083427401": {
@@ -12120,23 +10261,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Bayern Munich",
-        "price": 1.36,
-        "link": null
-       },
-       {
         "name": "TSG Hoffenheim",
-        "price": 4.5,
-        "link": null
+        "price": 4.5
        },
        {
         "name": "Draw",
-        "price": 4.5,
-        "link": null
+        "price": 4.5
+       },
+       {
+        "name": "Bayern Munich",
+        "price": 1.36
        }
       ]
      }
@@ -12242,7 +10378,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  },
  "142ab5c4e101ef1b5f5213d6d686ef2e": {
@@ -12321,23 +10457,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-06T06:30:35Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Bayer Leverkusen",
-        "price": 1.72,
-        "link": null
-       },
-       {
         "name": "Werder Bremen",
-        "price": 3.1,
-        "link": null
+        "price": 3.1
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.7
        }
       ]
      }
@@ -12443,7 +10574,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-06T06:31:04.018189+00:00",
+  "fetched_at": "2026-12-06T15:30:57.867723+00:00",
   "full_at": "2026-12-06T06:31:04.018189+00:00"
  }
 }

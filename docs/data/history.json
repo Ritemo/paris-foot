@@ -205,7 +205,60 @@
    "stars": 3,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-07T15:31:04.634614+00:00"
+   "proposed_at": "2026-12-07T15:31:04.634614+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-08|be2b45def43d95fa2344420b4290e22c:1|c37eddcccf96c6e365db48d92361243e:N2",
+   "day": "2026-12-08",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "be2b45def43d95fa2344420b4290e22c",
+     "league": "Ligue des champions",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "home": "Napoli",
+     "away": "Club Brugge",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CL",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380922/naples-vs-club-bruges",
+     "market": "1",
+     "label": "Victoire Napoli",
+     "odds": 1.7,
+     "src": "unibet",
+     "p": 0.5283,
+     "ev": -0.1019
+    },
+    {
+     "match_id": "c37eddcccf96c6e365db48d92361243e",
+     "league": "Ligue des champions",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "home": "Aston Villa",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CL",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380920/aston-villa-vs-paris-sg",
+     "market": "N2",
+     "label": "Paris Saint Germain ou nul",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7358,
+     "ev": -0.0729,
+     "raw_odds": 1.25,
+     "adj": 1.008
+    }
+   ],
+   "odds": 2.14,
+   "p": 0.3887,
+   "cost": 0.1674,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-07T18:31:05.310324+00:00"
   },
   {
    "id": "2026-12-07|nba-401937098:1|nba-401937100:1",
@@ -17674,5 +17727,5 @@
   "bilan_mise_suggeree": -63.71,
   "mise_suggeree_totale": 303
  },
- "updated": "2026-12-07T15:31:04.634614+00:00"
+ "updated": "2026-12-07T18:31:05.310324+00:00"
 }

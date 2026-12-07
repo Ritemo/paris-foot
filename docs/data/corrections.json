@@ -335,11 +335,33 @@
    "key": "basket|autre|estimee",
    "est": 1.84,
    "real": 2.0
+  },
+  {
+   "id": "tcVlpwrdq0Yc",
+   "t": 1796583753,
+   "key": "foot|hcp|estimee",
+   "est": 1.66,
+   "real": 1.64
+  },
+  {
+   "id": "aZCHU7s1qoor",
+   "t": 1796583800,
+   "key": "foot|dc|estimee",
+   "est": 2.38,
+   "real": 2.2
+  },
+  {
+   "id": "X9LW73KMYgkz",
+   "t": 1796583818,
+   "key": "foot|1n2|betclic",
+   "est": 1.55,
+   "real": 1.25
   }
  ],
  "adj": {
   "basket|total|estimee": 0.966,
   "foot|total|pmu": 0.958,
+  "foot|hcp|estimee": 0.986,
   "foot|total|estimee": 0.992,
   "foot|btts|estimee": 0.955,
   "foot|dc|estimee": 1.008
@@ -349,11 +371,12 @@
   "basket|total|estimee": 5,
   "basket|hcpts|estimee": 2,
   "foot|total|pmu": 8,
-  "foot|hcp|estimee": 4,
+  "foot|hcp|estimee": 5,
   "foot|total|estimee": 7,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
-  "foot|dc|estimee": 10,
-  "basket|autre|estimee": 2
+  "foot|dc|estimee": 11,
+  "basket|autre|estimee": 2,
+  "foot|1n2|betclic": 1
  }
 }

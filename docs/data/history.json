@@ -392,7 +392,9 @@
      "odds": 1.52,
      "src": "unibet",
      "p": 0.5805,
-     "ev": -0.1176
+     "ev": -0.1176,
+     "score": "3-1",
+     "won": true
     },
     {
      "match_id": "b179b898dfd55412a2e75dfe42752adc",
@@ -422,9 +424,10 @@
    "cost": 0.2031,
    "stars": 2,
    "stake": 3,
-   "status": "en attente",
+   "status": "gagne",
    "proposed_at": "2026-12-06T06:31:04.018189+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-07T21:45:57.407129+00:00"
   },
   {
    "id": "2026-12-07|dce7c3c907eb304c1884dc9f87ecda2f:-3.5|e14f8c52d44db0f33abb0c108145fb09:1",
@@ -447,7 +450,9 @@
      "odds": 1.52,
      "src": "unibet",
      "p": 0.5835,
-     "ev": -0.1131
+     "ev": -0.1131,
+     "score": "3-1",
+     "won": true
     },
     {
      "match_id": "dce7c3c907eb304c1884dc9f87ecda2f",
@@ -576,7 +581,9 @@
      "p": 0.678,
      "ev": -0.1118,
      "raw_odds": 1.32,
-     "adj": 0.992
+     "adj": 0.992,
+     "score": "3-1",
+     "won": false
     }
    ],
    "odds": 2.69,
@@ -584,8 +591,9 @@
    "cost": 0.1992,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-07T06:31:04.481869+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-07T06:31:04.481869+00:00",
+   "settled_at": "2026-12-07T21:45:57.407129+00:00"
   },
   {
    "id": "2026-12-06|24d5861f7f820bd4e070deaaa063fac9:1|2c07c0c3ca22cd045e140f4054b91323:1N",
@@ -17707,13 +17715,13 @@
   }
  ],
  "bilan": {
-  "n": 121,
+  "n": 122,
   "gagnes": 41,
   "x2": {
-   "n": 107,
+   "n": 108,
    "gagnes": 38,
-   "reussite_annoncee": 0.356,
-   "bilan": -51.91
+   "reussite_annoncee": 0.355,
+   "bilan": -53.91
   },
   "x3": {
    "n": 14,
@@ -17727,12 +17735,12 @@
    "reussite_annoncee": 0.034,
    "bilan": -18
   },
-  "reussite_reelle": 0.339,
+  "reussite_reelle": 0.336,
   "reussite_annoncee": 0.35,
-  "bilan_2eur": -47.76,
-  "mise_2eur": 242,
-  "bilan_mise_suggeree": -66.71,
-  "mise_suggeree_totale": 306
+  "bilan_2eur": -49.76,
+  "mise_2eur": 244,
+  "bilan_mise_suggeree": -68.71,
+  "mise_suggeree_totale": 308
  },
- "updated": "2026-12-07T19:34:32.781827+00:00"
+ "updated": "2026-12-07T21:45:57.407129+00:00"
 }

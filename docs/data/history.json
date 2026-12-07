@@ -152,7 +152,60 @@
    "stars": 2,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-07T06:31:04.481869+00:00"
+   "proposed_at": "2026-12-07T06:31:04.481869+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-08|2f13c5da1a2d2a94e4ceb59feca66992:1|c37eddcccf96c6e365db48d92361243e:+2.5",
+   "day": "2026-12-08",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+     "league": "Ligue des champions",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "home": "Barcelona",
+     "away": "Manchester City",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CL",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380925/fc-barcelone-vs-man.-city",
+     "market": "1",
+     "label": "Victoire Barcelona",
+     "odds": 1.85,
+     "src": "unibet",
+     "p": 0.4973,
+     "ev": -0.08
+    },
+    {
+     "match_id": "c37eddcccf96c6e365db48d92361243e",
+     "league": "Ligue des champions",
+     "kickoff": "2026-12-08T20:00:00Z",
+     "home": "Aston Villa",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CL",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380920/aston-villa-vs-paris-sg",
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.35,
+     "src": "estimee",
+     "p": 0.6746,
+     "ev": -0.0893,
+     "raw_odds": 1.36,
+     "adj": 0.992
+    }
+   ],
+   "odds": 2.5,
+   "p": 0.3355,
+   "cost": 0.1622,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-07T15:31:04.634614+00:00"
   },
   {
    "id": "2026-12-07|nba-401937098:1|nba-401937100:1",
@@ -17621,5 +17674,5 @@
   "bilan_mise_suggeree": -63.71,
   "mise_suggeree_totale": 303
  },
- "updated": "2026-12-07T06:31:04.481869+00:00"
+ "updated": "2026-12-07T15:31:04.634614+00:00"
 }

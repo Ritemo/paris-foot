@@ -45,23 +45,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Feyenoord",
-        "price": 2.75,
-        "link": null
-       },
-       {
         "name": "Viking FK",
-        "price": 1.99,
-        "link": null
+        "price": 2.0
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.9
+       },
+       {
+        "name": "Feyenoord",
+        "price": 2.85
        }
       ]
      }
@@ -197,7 +192,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "0e4ac9baa85b97d437b08b2f6a66e633": {
@@ -246,23 +241,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Sabah FK",
-        "price": 11.0,
-        "link": null
-       },
-       {
         "name": "Villarreal",
-        "price": 1.11,
-        "link": null
+        "price": 1.11
        },
        {
         "name": "Draw",
-        "price": 7.2,
-        "link": null
+        "price": 7.8
+       },
+       {
+        "name": "Sabah FK",
+        "price": 12.5
        }
       ]
      }
@@ -398,7 +388,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "9aeb221243f84003c1857479e76c7c09": {
@@ -447,23 +437,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "AEK Athens",
-        "price": 2.5,
-        "link": null
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.35,
-        "link": null
+        "price": 2.35
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.3
+       },
+       {
+        "name": "Galatasaray",
+        "price": 2.6
        }
       ]
      }
@@ -599,7 +584,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "c9c3058395e023c35505d79c505f7c23": {
@@ -618,23 +603,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.42,
-        "link": null
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.1,
-        "link": null
+        "price": 1.45
        },
        {
         "name": "Draw",
-        "price": 4.5,
-        "link": null
+        "price": 4.5
+       },
+       {
+        "name": "Sporting Lisbon",
+        "price": 5.0
        }
       ]
      }
@@ -800,7 +780,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "c37eddcccf96c6e365db48d92361243e": {
@@ -819,23 +799,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Aston Villa",
-        "price": 3.85,
-        "link": null
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.8,
-        "link": null
+        "price": 3.55
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Paris Saint Germain",
+        "price": 1.96
        }
       ]
      }
@@ -1001,7 +976,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "2f13c5da1a2d2a94e4ceb59feca66992": {
@@ -1080,23 +1055,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Barcelona",
-        "price": 1.84,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 3.3,
-        "link": null
+        "price": 2.0
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.4
+       },
+       {
+        "name": "Manchester City",
+        "price": 3.2
        }
       ]
      }
@@ -1202,7 +1172,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "87632464088d5ba058a6778feb2dc1a7": {
@@ -1221,23 +1191,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.12,
-        "link": null
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 11.0,
-        "link": null
+        "price": 1.14
        },
        {
         "name": "Draw",
-        "price": 7.4,
-        "link": null
+        "price": 7.5
+       },
+       {
+        "name": "Slavia Praha",
+        "price": 10.0
        }
       ]
      }
@@ -1403,7 +1368,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "be2b45def43d95fa2344420b4290e22c": {
@@ -1452,23 +1417,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Club Brugge",
-        "price": 3.6,
-        "link": null
-       },
-       {
         "name": "Napoli",
-        "price": 1.7,
-        "link": null
+        "price": 1.74
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Club Brugge",
+        "price": 3.55
        }
       ]
      }
@@ -1604,7 +1564,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "afc6d69dfe736e86d3cab235f91c2c27": {
@@ -1653,23 +1613,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Manchester United",
-        "price": 1.84,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 3.1,
-        "link": null
+        "price": 1.9
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.2
+       },
+       {
+        "name": "RB Leipzig",
+        "price": 2.9
        }
       ]
      }
@@ -1805,7 +1760,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "8742d72bd33f03a724809542a766f7d4": {
@@ -1824,23 +1779,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Como",
-        "price": 2.3,
-        "link": null
-       },
-       {
         "name": "Real Betis",
-        "price": 2.4,
-        "link": null
+        "price": 2.4
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Como",
+        "price": 2.35
        }
       ]
      }
@@ -2006,7 +1956,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "02ef18ded1d7ed2c53c83802f1b260a4": {
@@ -2055,23 +2005,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Shakhtar Donetsk",
-        "price": 1.54,
-        "link": null
-       },
-       {
         "name": "ŠK Slovan Bratislava",
-        "price": 4.6,
-        "link": null
+        "price": 4.8
        },
        {
         "name": "Draw",
-        "price": 3.9,
-        "link": null
+        "price": 3.85
+       },
+       {
+        "name": "Shakhtar Donetsk",
+        "price": 1.54
        }
       ]
      }
@@ -2207,7 +2152,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "90941f0ac4b961cf3e119d5dce65ccfa": {
@@ -2256,23 +2201,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Arsenal",
-        "price": 2.1,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.65,
-        "link": null
+        "price": 2.1
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.7
        }
       ]
      }
@@ -2408,7 +2348,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "30e99708798a975dc6d3c7ae8f72062f": {
@@ -2457,23 +2397,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Atlético Madrid",
-        "price": 1.86,
-        "link": null
-       },
-       {
         "name": "PSV Eindhoven",
-        "price": 3.1,
-        "link": null
+        "price": 3.15
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Atlético Madrid",
+        "price": 1.88
        }
       ]
      }
@@ -2609,7 +2544,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "a0b196dc9126e2ff5b24e07f0b7cbad1": {
@@ -2658,23 +2593,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Bodø/Glimt",
-        "price": 2.6,
-        "link": null
-       },
-       {
         "name": "RC Lens",
-        "price": 2.1,
-        "link": null
+        "price": 2.15
        },
        {
         "name": "Draw",
-        "price": 3.9,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Bodø/Glimt",
+        "price": 2.6
        }
       ]
      }
@@ -2810,7 +2740,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "035ff956c73ea2a9700fef5aaa880268": {
@@ -2859,23 +2789,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.3,
-        "link": null
-       },
-       {
-        "name": "Inter Milan",
-        "price": 2.4,
-        "link": null
+        "price": 2.35
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Inter Milan",
+        "price": 2.4
        }
       ]
      }
@@ -3011,7 +2936,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "1acb765b628f5ee04071df556d5fe842": {
@@ -3030,23 +2955,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Fenerbahce",
-        "price": 2.15,
-        "link": null
-       },
-       {
         "name": "LASK",
-        "price": 2.65,
-        "link": null
+        "price": 2.7
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Fenerbahce",
+        "price": 2.15
        }
       ]
      }
@@ -3212,7 +3132,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "2de9daab886f1298c62e23c7439b5a81": {
@@ -3231,23 +3151,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Lille",
-        "price": 3.7,
-        "link": null
-       },
-       {
         "name": "VfB Stuttgart",
-        "price": 1.67,
-        "link": null
+        "price": 1.8
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 3.85
+       },
+       {
+        "name": "Lille",
+        "price": 3.4
        }
       ]
      }
@@ -3413,7 +3328,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "d4ac366d8f949adc772695474ea5487e": {
@@ -3462,23 +3377,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:31:17Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Liverpool",
-        "price": 1.4,
-        "link": null
-       },
-       {
-        "name": "Porto",
-        "price": 5.5,
-        "link": null
+        "price": 1.41
        },
        {
         "name": "Draw",
-        "price": 4.5,
-        "link": null
+        "price": 4.5
+       },
+       {
+        "name": "Porto",
+        "price": 5.6
        }
       ]
      }
@@ -3614,7 +3524,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T06:31:11.182207+00:00",
+  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "47bfe91f9fbf172b58a05ba2416f2f32": {

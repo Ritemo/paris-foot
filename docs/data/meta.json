@@ -389,6 +389,81 @@
     "alt": true,
     "settled_at": "2026-12-06T21:45:47.098210+00:00"
    }
+  },
+  "2026-12-08|2f13c5da1a2d2a94e4ceb59feca66992:12|c37eddcccf96c6e365db48d92361243e:2|c9c3058395e023c35505d79c505f7c23:1": {
+   "mise": 3,
+   "odds": 3.4,
+   "t": 1796753643,
+   "snap": {
+    "id": "2026-12-08|2f13c5da1a2d2a94e4ceb59feca66992:12|c37eddcccf96c6e365db48d92361243e:2|c9c3058395e023c35505d79c505f7c23:1",
+    "day": "2026-12-08",
+    "kind": "x3",
+    "legs": [
+     {
+      "match_id": "c37eddcccf96c6e365db48d92361243e",
+      "league": "Ligue des champions",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": "Aston Villa",
+      "away": "Paris Saint Germain",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "CL",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380920/aston-villa-vs-paris-sg",
+      "market": "2",
+      "label": "Victoire Paris Saint Germain",
+      "odds": 1.96,
+      "src": "unibet",
+      "p": 0.4946,
+      "ev": -0.0306
+     },
+     {
+      "match_id": "2f13c5da1a2d2a94e4ceb59feca66992",
+      "league": "Ligue des champions",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "CL",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380925/fc-barcelone-vs-man.-city",
+      "market": "12",
+      "label": "Pas de match nul",
+      "odds": 1.23,
+      "src": "estimee",
+      "p": 0.7897,
+      "ev": -0.0287,
+      "raw_odds": 1.22,
+      "adj": 1.008
+     },
+     {
+      "match_id": "c9c3058395e023c35505d79c505f7c23",
+      "league": "Ligue des champions",
+      "kickoff": "2026-12-08T20:00:00Z",
+      "home": "AS Roma",
+      "away": "Sporting Lisbon",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "CL",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380921/as-rome-vs-sporting",
+      "market": "1",
+      "label": "Victoire AS Roma",
+      "odds": 1.45,
+      "src": "unibet",
+      "p": 0.6191,
+      "ev": -0.1023
+     }
+    ],
+    "odds": 3.5,
+    "p": 0.2418,
+    "cost": 0.1547,
+    "stars": 2,
+    "stake": 1,
+    "status": "en attente",
+    "alt": true
+   }
   }
  },
  "kick_sent": {

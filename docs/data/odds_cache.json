@@ -1,396 +1,4 @@
 {
- "85c1782488b30523109ebc391efbd6b0": {
-  "id": "85c1782488b30523109ebc391efbd6b0",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T17:45:00Z",
-  "home_team": "Viking FK",
-  "away_team": "Feyenoord",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166050",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Feyenoord",
-        "price": 2.65,
-        "link": null
-       },
-       {
-        "name": "Viking FK",
-        "price": 2.05,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.8,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380908/viking-fk-vs-feyenoord",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Viking FK",
-        "price": 2.0
-       },
-       {
-        "name": "Draw",
-        "price": 3.9
-       },
-       {
-        "name": "Feyenoord",
-        "price": 2.85
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/viking-fk-feyenoord-m1290932583432192",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Feyenoord",
-        "price": 2.98,
-        "link": null
-       },
-       {
-        "name": "Viking FK",
-        "price": 2.17,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485770-viking-feyenoord",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Feyenoord",
-        "price": 2.75,
-        "link": null
-       },
-       {
-        "name": "Viking FK",
-        "price": 2.07,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.8,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.65,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.82,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1029865628",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Feyenoord",
-        "price": 2.65,
-        "link": null
-       },
-       {
-        "name": "Viking FK",
-        "price": 2.02,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.74,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.82,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "0e4ac9baa85b97d437b08b2f6a66e633": {
-  "id": "0e4ac9baa85b97d437b08b2f6a66e633",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T17:45:00Z",
-  "home_team": "Villarreal",
-  "away_team": "Sabah FK",
-  "bookmakers": [
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/villarreal-sabah-fk-m1290932795236352",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Sabah FK",
-        "price": 15.0,
-        "link": null
-       },
-       {
-        "name": "Villarreal",
-        "price": 1.16,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 9.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380907/villarreal-vs-sabah-fk",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Villarreal",
-        "price": 1.11
-       },
-       {
-        "name": "Draw",
-        "price": 7.8
-       },
-       {
-        "name": "Sabah FK",
-        "price": 12.5
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166052",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Sabah FK",
-        "price": 11.5,
-        "link": null
-       },
-       {
-        "name": "Villarreal",
-        "price": 1.12,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 8.75,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485778-villarreal-sabah",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Sabah FK",
-        "price": 12.5,
-        "link": null
-       },
-       {
-        "name": "Villarreal",
-        "price": 1.11,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 7.75,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.12,
-        "point": 4.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.47,
-        "point": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1029878851",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Sabah FK",
-        "price": 11.5,
-        "link": null
-       },
-       {
-        "name": "Villarreal",
-        "price": 1.09,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 7.5,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.12,
-        "point": 4.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.53,
-        "point": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
  "9aeb221243f84003c1857479e76c7c09": {
   "id": "9aeb221243f84003c1857479e76c7c09",
   "sport_key": "soccer_uefa_champs_league",
@@ -584,7 +192,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "c9c3058395e023c35505d79c505f7c23": {
@@ -606,7 +214,7 @@
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.45
+        "price": 1.44
        },
        {
         "name": "Draw",
@@ -614,7 +222,7 @@
        },
        {
         "name": "Sporting Lisbon",
-        "price": 5.0
+        "price": 5.2
        }
       ]
      }
@@ -780,7 +388,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "c37eddcccf96c6e365db48d92361243e": {
@@ -976,7 +584,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "2f13c5da1a2d2a94e4ceb59feca66992": {
@@ -1062,11 +670,11 @@
        },
        {
         "name": "Draw",
-        "price": 4.4
+        "price": 4.3
        },
        {
         "name": "Manchester City",
-        "price": 3.2
+        "price": 3.25
        }
       ]
      }
@@ -1172,7 +780,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "87632464088d5ba058a6778feb2dc1a7": {
@@ -1194,7 +802,7 @@
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.14
+        "price": 1.12
        },
        {
         "name": "Draw",
@@ -1202,7 +810,7 @@
        },
        {
         "name": "Slavia Praha",
-        "price": 10.0
+        "price": 12.0
        }
       ]
      }
@@ -1368,7 +976,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "be2b45def43d95fa2344420b4290e22c": {
@@ -1424,11 +1032,11 @@
        },
        {
         "name": "Draw",
-        "price": 4.0
+        "price": 4.3
        },
        {
         "name": "Club Brugge",
-        "price": 3.55
+        "price": 3.3
        }
       ]
      }
@@ -1564,7 +1172,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "afc6d69dfe736e86d3cab235f91c2c27": {
@@ -1760,7 +1368,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "8742d72bd33f03a724809542a766f7d4": {
@@ -1956,7 +1564,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "02ef18ded1d7ed2c53c83802f1b260a4": {
@@ -2152,7 +1760,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "90941f0ac4b961cf3e119d5dce65ccfa": {
@@ -2208,11 +1816,11 @@
        },
        {
         "name": "Draw",
-        "price": 3.7
+        "price": 4.0
        },
        {
         "name": "Real Madrid",
-        "price": 2.7
+        "price": 2.85
        }
       ]
      }
@@ -2348,7 +1956,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "30e99708798a975dc6d3c7ae8f72062f": {
@@ -2544,7 +2152,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "a0b196dc9126e2ff5b24e07f0b7cbad1": {
@@ -2596,15 +2204,15 @@
       "outcomes": [
        {
         "name": "RC Lens",
-        "price": 2.15
+        "price": 2.2
        },
        {
         "name": "Draw",
-        "price": 3.8
+        "price": 4.05
        },
        {
         "name": "Bodø/Glimt",
-        "price": 2.6
+        "price": 2.65
        }
       ]
      }
@@ -2740,7 +2348,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "035ff956c73ea2a9700fef5aaa880268": {
@@ -2936,7 +2544,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "1acb765b628f5ee04071df556d5fe842": {
@@ -3132,7 +2740,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "2de9daab886f1298c62e23c7439b5a81": {
@@ -3154,15 +2762,15 @@
       "outcomes": [
        {
         "name": "VfB Stuttgart",
-        "price": 1.8
+        "price": 1.83
        },
        {
         "name": "Draw",
-        "price": 3.85
+        "price": 4.1
        },
        {
         "name": "Lille",
-        "price": 3.4
+        "price": 3.5
        }
       ]
      }
@@ -3328,7 +2936,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "d4ac366d8f949adc772695474ea5487e": {
@@ -3524,7 +3132,7 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T15:31:07.058596+00:00",
+  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
   "full_at": "2026-12-08T06:31:11.182207+00:00"
  },
  "47bfe91f9fbf172b58a05ba2416f2f32": {

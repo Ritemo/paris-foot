@@ -1,1376 +1,4 @@
 {
- "9aeb221243f84003c1857479e76c7c09": {
-  "id": "9aeb221243f84003c1857479e76c7c09",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "AEK Athens",
-  "away_team": "Galatasaray",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166054",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AEK Athens",
-        "price": 2.45,
-        "link": null
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.4,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380924/aek-athènes-vs-galatasaray",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "AEK Athens",
-        "price": 2.35
-       },
-       {
-        "name": "Draw",
-        "price": 3.3
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.6
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/aek-athènes-galatasaray-m1290930301726741",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AEK Athens",
-        "price": 2.7,
-        "link": null
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485759-aek-athenes-galatasaray",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AEK Athens",
-        "price": 2.5,
-        "link": null
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.42,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.35,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.43,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.17,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1029158176",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AEK Athens",
-        "price": 2.43,
-        "link": null
-       },
-       {
-        "name": "Galatasaray",
-        "price": 2.33,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.3,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.45,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.28,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "c9c3058395e023c35505d79c505f7c23": {
-  "id": "c9c3058395e023c35505d79c505f7c23",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "AS Roma",
-  "away_team": "Sporting Lisbon",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380921/as-rome-vs-sporting",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "AS Roma",
-        "price": 1.44
-       },
-       {
-        "name": "Draw",
-        "price": 4.5
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.2
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166056",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AS Roma",
-        "price": 1.4,
-        "link": null
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.9,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/roma-sporting-portugal-m1290932428242944",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AS Roma",
-        "price": 1.5,
-        "link": null
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.75,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 5.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485768-as-rome-sporting",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AS Roma",
-        "price": 1.43,
-        "link": null
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.3,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.4,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.83,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.63,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1029938927",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "AS Roma",
-        "price": 1.4,
-        "link": null
-       },
-       {
-        "name": "Sporting Lisbon",
-        "price": 5.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.2,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.96,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.62,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "c37eddcccf96c6e365db48d92361243e": {
-  "id": "c37eddcccf96c6e365db48d92361243e",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "Aston Villa",
-  "away_team": "Paris Saint Germain",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380920/aston-villa-vs-paris-sg",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Aston Villa",
-        "price": 3.55
-       },
-       {
-        "name": "Draw",
-        "price": 4.0
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.96
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166058",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Aston Villa",
-        "price": 3.25,
-        "link": null
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.8,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/aston-villa-paris-sg-m1290932407259136",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Aston Villa",
-        "price": 4.3,
-        "link": null
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.8,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.95,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12486760-aston-villa-paris-sg",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Aston Villa",
-        "price": 3.6,
-        "link": null
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.78,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.75,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.95,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.57,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943175",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Aston Villa",
-        "price": 3.35,
-        "link": null
-       },
-       {
-        "name": "Paris Saint Germain",
-        "price": 1.75,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.65,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.0,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.61,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "2f13c5da1a2d2a94e4ceb59feca66992": {
-  "id": "2f13c5da1a2d2a94e4ceb59feca66992",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "Barcelona",
-  "away_team": "Manchester City",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166060",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Barcelona",
-        "price": 1.85,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 2.9,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/barcelone-manchester-city-m1290933133922304",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Barcelona",
-        "price": 1.91,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 3.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380925/fc-barcelone-vs-man.-city",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Barcelona",
-        "price": 2.0
-       },
-       {
-        "name": "Draw",
-        "price": 4.3
-       },
-       {
-        "name": "Manchester City",
-        "price": 3.25
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485769-fc-barcelone-manchester-city",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Barcelona",
-        "price": 1.85,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 3.1,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.57,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.95,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1029878852",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Barcelona",
-        "price": 1.82,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 3.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.9,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.56,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.07,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "87632464088d5ba058a6778feb2dc1a7": {
-  "id": "87632464088d5ba058a6778feb2dc1a7",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "Bayern Munich",
-  "away_team": "Slavia Praha",
-  "bookmakers": [
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380926/bayern-munich-vs-slavia-prague",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.12
-       },
-       {
-        "name": "Draw",
-        "price": 7.5
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 12.0
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166062",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.12,
-        "link": null
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 12.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 8.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/bayern-munich-slavia-prague-m1290930812391427",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.14,
-        "link": null
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 15.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 10.25,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12486291-bayern-munich-slavia-prague",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.12,
-        "link": null
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 12.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 7.5,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.47,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.1,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943192",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.1,
-        "link": null
-       },
-       {
-        "name": "Slavia Praha",
-        "price": 11.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 7.0,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.2,
-        "point": 4.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.49,
-        "point": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "be2b45def43d95fa2344420b4290e22c": {
-  "id": "be2b45def43d95fa2344420b4290e22c",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "Napoli",
-  "away_team": "Club Brugge",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166066",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Club Brugge",
-        "price": 3.45,
-        "link": null
-       },
-       {
-        "name": "Napoli",
-        "price": 1.7,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.2,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380922/naples-vs-club-bruges",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Napoli",
-        "price": 1.74
-       },
-       {
-        "name": "Draw",
-        "price": 4.3
-       },
-       {
-        "name": "Club Brugge",
-        "price": 3.3
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/naples-club-bruges-m1290932914774016",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Club Brugge",
-        "price": 4.15,
-        "link": null
-       },
-       {
-        "name": "Napoli",
-        "price": 1.71,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.65,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485774-naples-club-bruges",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Club Brugge",
-        "price": 3.65,
-        "link": null
-       },
-       {
-        "name": "Napoli",
-        "price": 1.7,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.0,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.71,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.75,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943186",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Club Brugge",
-        "price": 3.45,
-        "link": null
-       },
-       {
-        "name": "Napoli",
-        "price": 1.68,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.85,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.76,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.8,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "afc6d69dfe736e86d3cab235f91c2c27": {
-  "id": "afc6d69dfe736e86d3cab235f91c2c27",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-08T20:00:00Z",
-  "home_team": "Manchester United",
-  "away_team": "RB Leipzig",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166064",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Manchester United",
-        "price": 1.84,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 3.05,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3380923/man.-united-vs-rb-leipzig",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Manchester United",
-        "price": 1.9
-       },
-       {
-        "name": "Draw",
-        "price": 4.2
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 2.9
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/manchester-united-rb-leipzig-m1290932980838400",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Manchester United",
-        "price": 1.92,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 3.38,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.45,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12486296-manchester-united-rb-leipzig",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Manchester United",
-        "price": 1.85,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 3.1,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.0,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.63,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.83,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943194",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Manchester United",
-        "price": 1.85,
-        "link": null
-       },
-       {
-        "name": "RB Leipzig",
-        "price": 2.95,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.66,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.92,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
  "8742d72bd33f03a724809542a766f7d4": {
   "id": "8742d72bd33f03a724809542a766f7d4",
   "sport_key": "soccer_uefa_champs_league",
@@ -1382,23 +10,28 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381212/betis-séville-vs-como-1907",
     "markets": [
      {
       "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
       "outcomes": [
        {
+        "name": "Como",
+        "price": 2.5,
+        "link": null
+       },
+       {
         "name": "Real Betis",
-        "price": 2.4
+        "price": 2.35,
+        "link": null
        },
        {
         "name": "Draw",
-        "price": 3.7
-       },
-       {
-        "name": "Como",
-        "price": 2.35
+        "price": 3.55,
+        "link": null
        }
       ]
      }
@@ -1407,22 +40,22 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
+    "last_update": "2026-12-09T06:30:54Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/74166068",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
         "name": "Como",
-        "price": 2.35,
+        "price": 2.4,
         "link": null
        },
        {
         "name": "Real Betis",
-        "price": 2.4,
+        "price": 2.35,
         "link": null
        },
        {
@@ -1437,22 +70,22 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
+    "last_update": "2026-12-09T06:29:16Z",
     "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/betis-côme-m1290932936790016",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
         "name": "Como",
-        "price": 2.37,
+        "price": 2.55,
         "link": null
        },
        {
         "name": "Real Betis",
-        "price": 2.57,
+        "price": 2.55,
         "link": null
        },
        {
@@ -1467,34 +100,34 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
+    "last_update": "2026-12-09T06:31:09Z",
     "link": "https://www.netbet.fr/evenement/12486320-betis-come",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
         "name": "Como",
-        "price": 2.32,
+        "price": 2.45,
         "link": null
        },
        {
         "name": "Real Betis",
-        "price": 2.5,
+        "price": 2.4,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.6,
+        "price": 3.55,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
@@ -1516,22 +149,22 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
+    "last_update": "2026-12-09T06:30:36Z",
     "link": "https://www.pmu.fr/sport/#event/1028943188",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Como",
-        "price": 2.17,
+        "price": 2.48,
         "link": null
        },
        {
         "name": "Real Betis",
-        "price": 2.48,
+        "price": 2.28,
         "link": null
        },
        {
@@ -1543,7 +176,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -1564,8 +197,8 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "02ef18ded1d7ed2c53c83802f1b260a4": {
   "id": "02ef18ded1d7ed2c53c83802f1b260a4",
@@ -1578,17 +211,17 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
+    "last_update": "2026-12-09T06:30:54Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/74166070",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
         "name": "Shakhtar Donetsk",
-        "price": 1.54,
+        "price": 1.56,
         "link": null
        },
        {
@@ -1598,7 +231,7 @@
        },
        {
         "name": "Draw",
-        "price": 4.0,
+        "price": 3.9,
         "link": null
        }
       ]
@@ -1608,72 +241,17 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381211/slo.bratislava-vs-shakht.donetsk",
     "markets": [
      {
       "key": "h2h",
-      "outcomes": [
-       {
-        "name": "ŠK Slovan Bratislava",
-        "price": 4.8
-       },
-       {
-        "name": "Draw",
-        "price": 3.85
-       },
-       {
-        "name": "Shakhtar Donetsk",
-        "price": 1.54
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/slovan-bratislava-shakhtar-donetsk-m1290930294386688",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
+      "last_update": "2026-12-09T06:30:53Z",
       "link": null,
       "outcomes": [
        {
         "name": "Shakhtar Donetsk",
         "price": 1.56,
-        "link": null
-       },
-       {
-        "name": "ŠK Slovan Bratislava",
-        "price": 4.95,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.25,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12486414-slovan-bratislava-shakhtar-donetsk",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Shakhtar Donetsk",
-        "price": 1.55,
         "link": null
        },
        {
@@ -1683,26 +261,7 @@
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.47,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.12,
-        "point": 2.5,
+        "price": 3.9,
         "link": null
        }
       ]
@@ -1710,337 +269,24 @@
     ]
    },
    {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943170",
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/slovan-bratislava-shakhtar-donetsk-m1290930294386688",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
         "name": "Shakhtar Donetsk",
-        "price": 1.56,
+        "price": 1.67,
         "link": null
        },
        {
         "name": "ŠK Slovan Bratislava",
-        "price": 4.4,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.5,
-        "point": 2.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 2.2,
-        "point": 2.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "90941f0ac4b961cf3e119d5dce65ccfa": {
-  "id": "90941f0ac4b961cf3e119d5dce65ccfa",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-09T20:00:00Z",
-  "home_team": "Arsenal",
-  "away_team": "Real Madrid",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166072",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Arsenal",
-        "price": 2.05,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.65,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.1,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381226/arsenal-vs-real-madrid",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "Arsenal",
-        "price": 2.1
-       },
-       {
-        "name": "Draw",
-        "price": 4.0
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.85
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/arsenal-real-madrid-m1290932864450560",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Arsenal",
-        "price": 2.1,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.77,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 4.15,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485772-arsenal-real-madrid",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Arsenal",
-        "price": 2.05,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.8,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.8,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.12,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.45,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943172",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Arsenal",
-        "price": 2.0,
-        "link": null
-       },
-       {
-        "name": "Real Madrid",
-        "price": 2.85,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.45,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.1,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.54,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "30e99708798a975dc6d3c7ae8f72062f": {
-  "id": "30e99708798a975dc6d3c7ae8f72062f",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-09T20:00:00Z",
-  "home_team": "PSV Eindhoven",
-  "away_team": "Atlético Madrid",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166080",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atlético Madrid",
-        "price": 1.9,
-        "link": null
-       },
-       {
-        "name": "PSV Eindhoven",
-        "price": 3.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.85,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381222/psv-eindhoven-vs-atl.-madrid",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "PSV Eindhoven",
-        "price": 3.15
-       },
-       {
-        "name": "Draw",
-        "price": 3.8
-       },
-       {
-        "name": "Atlético Madrid",
-        "price": 1.88
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/psv-eindhoven-atlético-madrid-m1290932596019200",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atlético Madrid",
-        "price": 1.92,
-        "link": null
-       },
-       {
-        "name": "PSV Eindhoven",
-        "price": 3.27,
+        "price": 5.0,
         "link": null
        },
        {
@@ -2055,12 +301,384 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12486751-psv-eindhoven-atletico-madrid",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12486414-slovan-bratislava-shakhtar-donetsk",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Shakhtar Donetsk",
+        "price": 1.58,
+        "link": null
+       },
+       {
+        "name": "ŠK Slovan Bratislava",
+        "price": 4.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.53,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.0,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:36Z",
+    "link": "https://www.pmu.fr/sport/#event/1028943170",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Shakhtar Donetsk",
+        "price": 1.57,
+        "link": null
+       },
+       {
+        "name": "ŠK Slovan Bratislava",
+        "price": 4.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.55,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.1,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_champs_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "90941f0ac4b961cf3e119d5dce65ccfa": {
+  "id": "90941f0ac4b961cf3e119d5dce65ccfa",
+  "sport_key": "soccer_uefa_champs_league",
+  "sport_title": "UEFA Champions League",
+  "commence_time": "2026-12-09T20:00:00Z",
+  "home_team": "Arsenal",
+  "away_team": "Real Madrid",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:30:54Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74166072",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:54Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Arsenal",
+        "price": 2.05,
+        "link": null
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.1,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:53Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381226/arsenal-vs-real-madrid",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Arsenal",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/arsenal-real-madrid-m1290932864450560",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:16Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Arsenal",
+        "price": 2.35,
+        "link": null
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.73,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.88,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12485772-arsenal-real-madrid",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Arsenal",
+        "price": 2.17,
+        "link": null
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.75,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.55,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.55,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.99,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:36Z",
+    "link": "https://www.pmu.fr/sport/#event/1028943172",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Arsenal",
+        "price": 2.16,
+        "link": null
+       },
+       {
+        "name": "Real Madrid",
+        "price": 2.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.45,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.55,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.36,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_champs_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "30e99708798a975dc6d3c7ae8f72062f": {
+  "id": "30e99708798a975dc6d3c7ae8f72062f",
+  "sport_key": "soccer_uefa_champs_league",
+  "sport_title": "UEFA Champions League",
+  "commence_time": "2026-12-09T20:00:00Z",
+  "home_team": "PSV Eindhoven",
+  "away_team": "Atlético Madrid",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:30:54Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74166080",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:54Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.8,
+        "link": null
+       },
+       {
+        "name": "PSV Eindhoven",
+        "price": 3.3,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.85,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:53Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381222/psv-eindhoven-vs-atl.-madrid",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.83,
+        "link": null
+       },
+       {
+        "name": "PSV Eindhoven",
+        "price": 3.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/psv-eindhoven-atlético-madrid-m1290932596019200",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
@@ -2070,7 +688,37 @@
        },
        {
         "name": "PSV Eindhoven",
-        "price": 3.15,
+        "price": 3.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.1,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12486751-psv-eindhoven-atletico-madrid",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.78,
+        "link": null
+       },
+       {
+        "name": "PSV Eindhoven",
+        "price": 3.45,
         "link": null
        },
        {
@@ -2082,7 +730,208 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.93,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.58,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:36Z",
+    "link": "https://www.pmu.fr/sport/#event/1028943184",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Atlético Madrid",
+        "price": 1.79,
+        "link": null
+       },
+       {
+        "name": "PSV Eindhoven",
+        "price": 3.35,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.85,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:36Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.93,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.65,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_champs_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "a0b196dc9126e2ff5b24e07f0b7cbad1": {
+  "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
+  "sport_key": "soccer_uefa_champs_league",
+  "sport_title": "UEFA Champions League",
+  "commence_time": "2026-12-09T20:00:00Z",
+  "home_team": "RC Lens",
+  "away_team": "Bodø/Glimt",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:30:54Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74166082",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:54Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bodø/Glimt",
+        "price": 2.5,
+        "link": null
+       },
+       {
+        "name": "RC Lens",
+        "price": 2.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.85,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:53Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381228/lens-vs-bodø/glimt",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bodø/Glimt",
+        "price": 2.6,
+        "link": null
+       },
+       {
+        "name": "RC Lens",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.1,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/rc-lens-bodø/glimt-m1290932671508480",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:16Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bodø/Glimt",
+        "price": 2.6,
+        "link": null
+       },
+       {
+        "name": "RC Lens",
+        "price": 2.28,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.4,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12485771-lens-bodo-glimt",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bodø/Glimt",
+        "price": 2.55,
+        "link": null
+       },
+       {
+        "name": "RC Lens",
+        "price": 2.25,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.7,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
@@ -2104,74 +953,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943184",
+    "last_update": "2026-12-09T06:30:36Z",
+    "link": "https://www.pmu.fr/sport/#event/1028943185",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Atlético Madrid",
-        "price": 1.82,
-        "link": null
-       },
-       {
-        "name": "PSV Eindhoven",
-        "price": 3.05,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.75,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.91,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.67,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
- },
- "a0b196dc9126e2ff5b24e07f0b7cbad1": {
-  "id": "a0b196dc9126e2ff5b24e07f0b7cbad1",
-  "sport_key": "soccer_uefa_champs_league",
-  "sport_title": "UEFA Champions League",
-  "commence_time": "2026-12-09T20:00:00Z",
-  "home_team": "RC Lens",
-  "away_team": "Bodø/Glimt",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166082",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -2181,141 +968,7 @@
        },
        {
         "name": "RC Lens",
-        "price": 2.1,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.9,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
-    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381228/lens-vs-bodø/glimt",
-    "markets": [
-     {
-      "key": "h2h",
-      "outcomes": [
-       {
-        "name": "RC Lens",
-        "price": 2.2
-       },
-       {
-        "name": "Draw",
-        "price": 4.05
-       },
-       {
-        "name": "Bodø/Glimt",
-        "price": 2.65
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/rc-lens-bodø/glimt-m1290932671508480",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bodø/Glimt",
-        "price": 2.77,
-        "link": null
-       },
-       {
-        "name": "RC Lens",
-        "price": 2.15,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.95,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485771-lens-bodo-glimt",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bodø/Glimt",
-        "price": 2.65,
-        "link": null
-       },
-       {
-        "name": "RC Lens",
-        "price": 2.17,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.7,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.8,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.68,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943185",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bodø/Glimt",
-        "price": 2.63,
-        "link": null
-       },
-       {
-        "name": "RC Lens",
-        "price": 2.08,
+        "price": 2.2,
         "link": null
        },
        {
@@ -2327,18 +980,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.81,
+        "price": 1.87,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.75,
+        "price": 1.7,
         "point": 3.5,
         "link": null
        }
@@ -2348,8 +1001,8 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "035ff956c73ea2a9700fef5aaa880268": {
   "id": "035ff956c73ea2a9700fef5aaa880268",
@@ -2362,12 +1015,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
+    "last_update": "2026-12-09T06:30:54Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/74166074",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
@@ -2392,23 +1045,28 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381224/dortmund-vs-inter-milan",
     "markets": [
      {
       "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.35
-       },
-       {
-        "name": "Draw",
-        "price": 3.7
+        "price": 2.3,
+        "link": null
        },
        {
         "name": "Inter Milan",
-        "price": 2.4
+        "price": 2.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.65,
+        "link": null
        }
       ]
      }
@@ -2417,27 +1075,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
+    "last_update": "2026-12-09T06:29:16Z",
     "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/borussia-dortmund-inter-milan-m1290932461785088",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.4,
+        "price": 2.47,
         "link": null
        },
        {
         "name": "Inter Milan",
-        "price": 2.53,
+        "price": 2.6,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.73,
+        "price": 3.85,
         "link": null
        }
       ]
@@ -2447,45 +1105,45 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
+    "last_update": "2026-12-09T06:31:09Z",
     "link": "https://www.netbet.fr/evenement/12485777-borussia-dortmund-inter-milan",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.35,
+        "price": 2.37,
         "link": null
        },
        {
         "name": "Inter Milan",
-        "price": 2.45,
+        "price": 2.5,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.55,
+        "price": 3.5,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.85,
+        "price": 1.95,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.63,
+        "price": 1.57,
         "point": 3.5,
         "link": null
        }
@@ -2496,12 +1154,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
+    "last_update": "2026-12-09T06:30:36Z",
     "link": "https://www.pmu.fr/sport/#event/1028943177",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -2511,30 +1169,30 @@
        },
        {
         "name": "Inter Milan",
-        "price": 2.35,
+        "price": 2.43,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.4,
+        "price": 3.5,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.92,
+        "price": 1.97,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.66,
+        "price": 1.61,
         "point": 3.5,
         "link": null
        }
@@ -2544,8 +1202,8 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "1acb765b628f5ee04071df556d5fe842": {
   "id": "1acb765b628f5ee04071df556d5fe842",
@@ -2558,23 +1216,28 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381223/lask-linz-vs-fenerbahce",
     "markets": [
      {
       "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
       "outcomes": [
        {
+        "name": "Fenerbahce",
+        "price": 2.15,
+        "link": null
+       },
+       {
         "name": "LASK",
-        "price": 2.7
+        "price": 2.7,
+        "link": null
        },
        {
         "name": "Draw",
-        "price": 3.6
-       },
-       {
-        "name": "Fenerbahce",
-        "price": 2.15
+        "price": 3.65,
+        "link": null
        }
       ]
      }
@@ -2583,12 +1246,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
+    "last_update": "2026-12-09T06:30:54Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/74166076",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
@@ -2603,7 +1266,7 @@
        },
        {
         "name": "Draw",
-        "price": 3.55,
+        "price": 3.6,
         "link": null
        }
       ]
@@ -2613,12 +1276,91 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
+    "last_update": "2026-12-09T06:31:09Z",
     "link": "https://www.netbet.fr/evenement/12485775-lask-fenerbahce",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Fenerbahce",
+        "price": 2.17,
+        "link": null
+       },
+       {
+        "name": "LASK",
+        "price": 2.7,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.91,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.58,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/lask-linz-fenerbahçe-m1290932751192064",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:16Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Fenerbahce",
+        "price": 2.22,
+        "link": null
+       },
+       {
+        "name": "LASK",
+        "price": 2.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.93,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:36Z",
+    "link": "https://www.pmu.fr/sport/#event/1028943179",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -2628,7 +1370,7 @@
        },
        {
         "name": "LASK",
-        "price": 2.7,
+        "price": 2.65,
         "link": null
        },
        {
@@ -2640,91 +1382,12 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 2.0,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.53,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/lask-linz-fenerbahçe-m1290932751192064",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Fenerbahce",
-        "price": 2.18,
-        "link": null
-       },
-       {
-        "name": "LASK",
-        "price": 2.83,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.73,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
-    "link": "https://www.pmu.fr/sport/#event/1028943179",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Fenerbahce",
-        "price": 2.12,
-        "link": null
-       },
-       {
-        "name": "LASK",
-        "price": 2.63,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 3.45,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 2.04,
+        "price": 2.02,
         "point": 3.5,
         "link": null
        },
@@ -2740,8 +1403,8 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "2de9daab886f1298c62e23c7439b5a81": {
   "id": "2de9daab886f1298c62e23c7439b5a81",
@@ -2754,47 +1417,22 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381225/stuttgart-vs-lille",
     "markets": [
      {
       "key": "h2h",
-      "outcomes": [
-       {
-        "name": "VfB Stuttgart",
-        "price": 1.83
-       },
-       {
-        "name": "Draw",
-        "price": 4.1
-       },
-       {
-        "name": "Lille",
-        "price": 3.5
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/74166084",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:53Z",
       "link": null,
       "outcomes": [
        {
         "name": "Lille",
-        "price": 3.6,
+        "price": 3.8,
         "link": null
        },
        {
         "name": "VfB Stuttgart",
-        "price": 1.7,
+        "price": 1.87,
         "link": null
        },
        {
@@ -2807,29 +1445,29 @@
     ]
    },
    {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
-    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/stuttgart-lille-m1290932825657344",
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:30:54Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74166084",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
         "name": "Lille",
-        "price": 3.93,
+        "price": 3.25,
         "link": null
        },
        {
         "name": "VfB Stuttgart",
-        "price": 1.71,
+        "price": 1.84,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 4.15,
+        "price": 3.85,
         "link": null
        }
       ]
@@ -2837,14 +1475,14 @@
     ]
    },
    {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
-    "link": "https://www.netbet.fr/evenement/12485779-stuttgart-lille",
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:16Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/stuttgart-lille-m1290932825657344",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
@@ -2854,19 +1492,49 @@
        },
        {
         "name": "VfB Stuttgart",
-        "price": 1.7,
+        "price": 1.88,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.9,
+        "price": 3.98,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12485779-stuttgart-lille",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lille",
+        "price": 3.45,
+        "link": null
+       },
+       {
+        "name": "VfB Stuttgart",
+        "price": 1.82,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
@@ -2888,45 +1556,45 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
+    "last_update": "2026-12-09T06:30:36Z",
     "link": "https://www.pmu.fr/sport/#event/1028943191",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:58Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Lille",
-        "price": 3.7,
+        "price": 3.55,
         "link": null
        },
        {
         "name": "VfB Stuttgart",
-        "price": 1.65,
+        "price": 1.76,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.8,
+        "price": 3.75,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:58Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 2.08,
+        "price": 2.12,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.55,
+        "price": 1.54,
         "point": 3.5,
         "link": null
        }
@@ -2936,8 +1604,8 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "d4ac366d8f949adc772695474ea5487e": {
   "id": "d4ac366d8f949adc772695474ea5487e",
@@ -2950,17 +1618,17 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-08T06:30:32Z",
+    "last_update": "2026-12-09T06:30:54Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/74166078",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:32Z",
+      "last_update": "2026-12-09T06:30:54Z",
       "link": null,
       "outcomes": [
        {
         "name": "Liverpool",
-        "price": 1.4,
+        "price": 1.41,
         "link": null
        },
        {
@@ -2970,7 +1638,7 @@
        },
        {
         "name": "Draw",
-        "price": 4.6,
+        "price": 4.5,
         "link": null
        }
       ]
@@ -2980,23 +1648,28 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-08T06:31:17Z",
+    "last_update": "2026-12-09T06:30:53Z",
     "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-des-champions/3381227/liverpool-vs-fc-porto",
     "markets": [
      {
       "key": "h2h",
+      "last_update": "2026-12-09T06:30:53Z",
+      "link": null,
       "outcomes": [
        {
         "name": "Liverpool",
-        "price": 1.41
-       },
-       {
-        "name": "Draw",
-        "price": 4.5
+        "price": 1.44,
+        "link": null
        },
        {
         "name": "Porto",
-        "price": 5.6
+        "price": 5.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.3,
+        "link": null
        }
       ]
      }
@@ -3005,17 +1678,17 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-08T06:30:13Z",
+    "last_update": "2026-12-09T06:29:16Z",
     "link": "https://www.betclic.fr/football-sfootball/ligue-des-champions-c8/liverpool-fc-porto-m1290932571897856",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:13Z",
+      "last_update": "2026-12-09T06:29:16Z",
       "link": null,
       "outcomes": [
        {
         "name": "Liverpool",
-        "price": 1.4,
+        "price": 1.48,
         "link": null
        },
        {
@@ -3025,7 +1698,7 @@
        },
        {
         "name": "Draw",
-        "price": 4.95,
+        "price": 4.75,
         "link": null
        }
       ]
@@ -3035,12 +1708,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-08T06:30:20Z",
+    "last_update": "2026-12-09T06:31:09Z",
     "link": "https://www.netbet.fr/evenement/12486293-liverpool-fc-porto",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
@@ -3050,7 +1723,7 @@
        },
        {
         "name": "Porto",
-        "price": 5.5,
+        "price": 5.8,
         "link": null
        },
        {
@@ -3062,18 +1735,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:20Z",
+      "last_update": "2026-12-09T06:31:09Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 2.02,
+        "price": 2.1,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.51,
+        "price": 1.47,
         "point": 3.5,
         "link": null
        }
@@ -3084,12 +1757,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-08T06:30:59Z",
+    "last_update": "2026-12-09T06:30:36Z",
     "link": "https://www.pmu.fr/sport/#event/1028943174",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-08T06:30:59Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -3099,19 +1772,19 @@
        },
        {
         "name": "Porto",
-        "price": 5.2,
+        "price": 5.6,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 4.2,
+        "price": 4.35,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-08T06:30:59Z",
+      "last_update": "2026-12-09T06:30:36Z",
       "link": null,
       "outcomes": [
        {
@@ -3132,8 +1805,3626 @@
    }
   ],
   "sport": "soccer_uefa_champs_league",
-  "fetched_at": "2026-12-08T18:31:02.584050+00:00",
-  "full_at": "2026-12-08T06:31:11.182207+00:00"
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "29b7977e60b22e9a6f53559a55d5c4e9": {
+  "id": "29b7977e60b22e9a6f53559a55d5c4e9",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "AZ Alkmaar",
+  "away_team": "SK Sturm Graz",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173096",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:07Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AZ Alkmaar",
+        "price": 1.35,
+        "link": null
+       },
+       {
+        "name": "SK Sturm Graz",
+        "price": 5.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.9,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381603/az-alkmaar-vs-sturm-graz",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AZ Alkmaar",
+        "price": 1.34,
+        "link": null
+       },
+       {
+        "name": "SK Sturm Graz",
+        "price": 6.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.7,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/az-sturm-graz-m1291949606735872",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AZ Alkmaar",
+        "price": 1.37,
+        "link": null
+       },
+       {
+        "name": "SK Sturm Graz",
+        "price": 6.6,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492111-az-alkmaar-sturm-graz",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AZ Alkmaar",
+        "price": 1.33,
+        "link": null
+       },
+       {
+        "name": "SK Sturm Graz",
+        "price": 6.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.8,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.95,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.51,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946538",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AZ Alkmaar",
+        "price": 1.33,
+        "link": null
+       },
+       {
+        "name": "SK Sturm Graz",
+        "price": 6.25,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.6,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.96,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.62,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "62756acb4634f1b47e135cca1ca7f96e": {
+  "id": "62756acb4634f1b47e135cca1ca7f96e",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Anderlecht",
+  "away_team": "TSG Hoffenheim",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173108",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Anderlecht",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "TSG Hoffenheim",
+        "price": 2.35,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381597/anderlecht-vs-hoffenheim",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Anderlecht",
+        "price": 2.45,
+        "link": null
+       },
+       {
+        "name": "TSG Hoffenheim",
+        "price": 2.35,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/anderlecht-hoffenheim-m1291918986203136",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Anderlecht",
+        "price": 2.57,
+        "link": null
+       },
+       {
+        "name": "TSG Hoffenheim",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.68,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492092-anderlecht-hoffenheim",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Anderlecht",
+        "price": 2.45,
+        "link": null
+       },
+       {
+        "name": "TSG Hoffenheim",
+        "price": 2.37,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.05,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.48,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946568",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Anderlecht",
+        "price": 2.43,
+        "link": null
+       },
+       {
+        "name": "TSG Hoffenheim",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.35,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.15,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.51,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "2e5ea90c709ce99730ba75eede871274": {
+  "id": "2e5ea90c709ce99730ba75eede871274",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Marseille",
+  "away_team": "Celta Vigo",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173104",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celta Vigo",
+        "price": 2.9,
+        "link": null
+       },
+       {
+        "name": "Marseille",
+        "price": 2.15,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381593/marseille-vs-celta-vigo",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celta Vigo",
+        "price": 3.1,
+        "link": null
+       },
+       {
+        "name": "Marseille",
+        "price": 2.15,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/marseille-celta-vigo-m1291918788038656",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celta Vigo",
+        "price": 3.07,
+        "link": null
+       },
+       {
+        "name": "Marseille",
+        "price": 2.15,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.48,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492025-marseille-celta-vigo",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celta Vigo",
+        "price": 2.87,
+        "link": null
+       },
+       {
+        "name": "Marseille",
+        "price": 2.12,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.35,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.62,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.82,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946567",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celta Vigo",
+        "price": 2.88,
+        "link": null
+       },
+       {
+        "name": "Marseille",
+        "price": 2.14,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.2,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.76,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.8,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "b6223a8630a2bb549b8b0b92db3a673d": {
+  "id": "b6223a8630a2bb549b8b0b92db3a673d",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Omonoia FC",
+  "away_team": "Celtic",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173106",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celtic",
+        "price": 2.1,
+        "link": null
+       },
+       {
+        "name": "Omonoia FC",
+        "price": 2.8,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.55,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381589/omonia-nicosie-vs-celtic",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celtic",
+        "price": 2.05,
+        "link": null
+       },
+       {
+        "name": "Omonoia FC",
+        "price": 2.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/omonia-nicosie-celtic-glasgow-m1291918735597568",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celtic",
+        "price": 2.13,
+        "link": null
+       },
+       {
+        "name": "Omonoia FC",
+        "price": 3.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492195-omonia-nicosie-celtic",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celtic",
+        "price": 2.07,
+        "link": null
+       },
+       {
+        "name": "Omonoia FC",
+        "price": 2.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.42,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.17,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1029243122",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Celtic",
+        "price": 2.0,
+        "link": null
+       },
+       {
+        "name": "Omonoia FC",
+        "price": 2.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.45,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.23,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.48,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "7a3ee787c3b9e721e3198a75f1c73f6c": {
+  "id": "7a3ee787c3b9e721e3198a75f1c73f6c",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Jagiellonia Białystok",
+  "away_team": "Crystal Palace",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173102",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:07Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Crystal Palace",
+        "price": 1.6,
+        "link": null
+       },
+       {
+        "name": "Jagiellonia Białystok",
+        "price": 4.1,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381588/jagiellonia-vs-crystal-palace",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Crystal Palace",
+        "price": 1.56,
+        "link": null
+       },
+       {
+        "name": "Jagiellonia Białystok",
+        "price": 4.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/jagiellonia-bialystok-crystal-palace-m1291949659148288",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Crystal Palace",
+        "price": 1.62,
+        "link": null
+       },
+       {
+        "name": "Jagiellonia Białystok",
+        "price": 4.55,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.15,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492232-jagiellonia-bialystok-crystal-palace",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Crystal Palace",
+        "price": 1.55,
+        "link": null
+       },
+       {
+        "name": "Jagiellonia Białystok",
+        "price": 4.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.1,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.45,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946564",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Crystal Palace",
+        "price": 1.54,
+        "link": null
+       },
+       {
+        "name": "Jagiellonia Białystok",
+        "price": 4.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.16,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.51,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "8db8757f07e81f9737b3023f4f23a6c7": {
+  "id": "8db8757f07e81f9737b3023f4f23a6c7",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Rennes",
+  "away_team": "Dinamo Zagreb",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173110",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Dinamo Zagreb",
+        "price": 4.0,
+        "link": null
+       },
+       {
+        "name": "Rennes",
+        "price": 1.68,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381598/rennes-vs-dinamo-zagreb",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Dinamo Zagreb",
+        "price": 3.9,
+        "link": null
+       },
+       {
+        "name": "Rennes",
+        "price": 1.68,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.7,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/rennes-dinamo-zagreb-m1291918709395456",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Dinamo Zagreb",
+        "price": 4.25,
+        "link": null
+       },
+       {
+        "name": "Rennes",
+        "price": 1.69,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.98,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492009-rennes-gnk-dinamo-zagreb",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Dinamo Zagreb",
+        "price": 4.0,
+        "link": null
+       },
+       {
+        "name": "Rennes",
+        "price": 1.65,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.8,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.48,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.02,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946545",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Dinamo Zagreb",
+        "price": 3.85,
+        "link": null
+       },
+       {
+        "name": "Rennes",
+        "price": 1.68,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.65,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.57,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.04,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "edbdd61fe8779811320eb3fccbaa7c04": {
+  "id": "edbdd61fe8779811320eb3fccbaa7c04",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "FC Ararat-Armenia",
+  "away_team": "NEC Nijmegen",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173098",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:07Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "FC Ararat-Armenia",
+        "price": 5.4,
+        "link": null
+       },
+       {
+        "name": "NEC Nijmegen",
+        "price": 1.37,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381587/ararat-armenia-vs-nec-nimègue",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "FC Ararat-Armenia",
+        "price": 6.1,
+        "link": null
+       },
+       {
+        "name": "NEC Nijmegen",
+        "price": 1.32,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/ararat-armenia-nec-nimègue-m1291949105508353",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "FC Ararat-Armenia",
+        "price": 6.1,
+        "link": null
+       },
+       {
+        "name": "NEC Nijmegen",
+        "price": 1.39,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.1,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492114-fc-ararat-armenia-nec-nimegue",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "FC Ararat-Armenia",
+        "price": 5.9,
+        "link": null
+       },
+       {
+        "name": "NEC Nijmegen",
+        "price": 1.33,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.1,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.77,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.67,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946540",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "FC Ararat-Armenia",
+        "price": 6.25,
+        "link": null
+       },
+       {
+        "name": "NEC Nijmegen",
+        "price": 1.3,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.1,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.77,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.79,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "0a39ca511dc2a00eddcfdbdef9235655": {
+  "id": "0a39ca511dc2a00eddcfdbdef9235655",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "Hapoel Be'er Sheva",
+  "away_team": "Juventus",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173100",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:07Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Hapoel Be'er Sheva",
+        "price": 8.75,
+        "link": null
+       },
+       {
+        "name": "Juventus",
+        "price": 1.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381592/hap.beer-sheva-vs-juventus-turin",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Hapoel Be'er Sheva",
+        "price": 8.5,
+        "link": null
+       },
+       {
+        "name": "Juventus",
+        "price": 1.21,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.7,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/hapoel-beer-sheva-juventus-m1291918626541568",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Hapoel Be'er Sheva",
+        "price": 9.0,
+        "link": null
+       },
+       {
+        "name": "Juventus",
+        "price": 1.25,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492026-hapoel-be-er-sheva-juventus",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Hapoel Be'er Sheva",
+        "price": 8.75,
+        "link": null
+       },
+       {
+        "name": "Juventus",
+        "price": 1.21,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.8,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.85,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.6,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946561",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Hapoel Be'er Sheva",
+        "price": 8.0,
+        "link": null
+       },
+       {
+        "name": "Juventus",
+        "price": 1.23,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.87,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.7,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "d53edd76832cb10e01dc73412241d3f4": {
+  "id": "d53edd76832cb10e01dc73412241d3f4",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T17:45:00Z",
+  "home_team": "NK Celje",
+  "away_team": "Olympiakos Piraeus",
+  "bookmakers": [
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173122",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "NK Celje",
+        "price": 5.1,
+        "link": null
+       },
+       {
+        "name": "Olympiakos Piraeus",
+        "price": 1.47,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.2,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381666/nk-celje-vs-olympiakos",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:22Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "NK Celje",
+        "price": 5.2,
+        "link": null
+       },
+       {
+        "name": "Olympiakos Piraeus",
+        "price": 1.47,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/nk-celje-olympiakos-m1291919006142464",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "NK Celje",
+        "price": 5.6,
+        "link": null
+       },
+       {
+        "name": "Olympiakos Piraeus",
+        "price": 1.49,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.35,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492185-nk-cm-celje-olympiakos",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "NK Celje",
+        "price": 5.5,
+        "link": null
+       },
+       {
+        "name": "Olympiakos Piraeus",
+        "price": 1.45,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.1,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.48,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.0,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946528",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "NK Celje",
+        "price": 5.25,
+        "link": null
+       },
+       {
+        "name": "Olympiakos Piraeus",
+        "price": 1.47,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.9,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.53,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.12,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "53e8fe5cddc0274fa5b093aa1c31b239": {
+  "id": "53e8fe5cddc0274fa5b093aa1c31b239",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "AC Milan",
+  "away_team": "Sunderland",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/milan-ac-sunderland-m1291918446202880",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AC Milan",
+        "price": 1.71,
+        "link": null
+       },
+       {
+        "name": "Sunderland",
+        "price": 4.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.73,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381671/milan-ac-vs-sunderland",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AC Milan",
+        "price": 1.66,
+        "link": null
+       },
+       {
+        "name": "Sunderland",
+        "price": 4.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492091-milan-ac-sunderland",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AC Milan",
+        "price": 1.65,
+        "link": null
+       },
+       {
+        "name": "Sunderland",
+        "price": 4.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.67,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.75,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173112",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AC Milan",
+        "price": 1.66,
+        "link": null
+       },
+       {
+        "name": "Sunderland",
+        "price": 4.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946547",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "AC Milan",
+        "price": 1.68,
+        "link": null
+       },
+       {
+        "name": "Sunderland",
+        "price": 4.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.71,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.85,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "125a811d4892638eccd0ef01051664c9": {
+  "id": "125a811d4892638eccd0ef01051664c9",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Bayer Leverkusen",
+  "away_team": "Besiktas JK",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/bayer-leverkusen-besiktas-m1291918843613184",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.46,
+        "link": null
+       },
+       {
+        "name": "Besiktas JK",
+        "price": 5.4,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.8,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381664/leverkusen-vs-besiktas",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.44,
+        "link": null
+       },
+       {
+        "name": "Besiktas JK",
+        "price": 5.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.4,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492090-bayer-leverkusen-besiktas",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.43,
+        "link": null
+       },
+       {
+        "name": "Besiktas JK",
+        "price": 5.1,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.8,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.63,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173116",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.44,
+        "link": null
+       },
+       {
+        "name": "Besiktas JK",
+        "price": 4.9,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946550",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayer Leverkusen",
+        "price": 1.47,
+        "link": null
+       },
+       {
+        "name": "Besiktas JK",
+        "price": 4.75,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 4.25,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.85,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.7,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "1d860010d70f018a5ea87b50f00d44de": {
+  "id": "1d860010d70f018a5ea87b50f00d44de",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Benfica",
+  "away_team": "OFI Crete",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/benfica-ofi-crête-m1291919100510208",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Benfica",
+        "price": 1.1,
+        "link": null
+       },
+       {
+        "name": "OFI Crete",
+        "price": 16.25,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 9.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381655/benfica-vs-ofi-crète",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Benfica",
+        "price": 1.09,
+        "link": null
+       },
+       {
+        "name": "OFI Crete",
+        "price": 14.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492019-benfica-ofi-crete",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Benfica",
+        "price": 1.07,
+        "link": null
+       },
+       {
+        "name": "OFI Crete",
+        "price": 15.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 8.75,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.48,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.0,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173130",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Benfica",
+        "price": 1.09,
+        "link": null
+       },
+       {
+        "name": "OFI Crete",
+        "price": 14.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 9.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946542",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Benfica",
+        "price": 1.08,
+        "link": null
+       },
+       {
+        "name": "OFI Crete",
+        "price": 15.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 8.0,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.53,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.12,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "d62405187df08a62c8248b1e99618f92": {
+  "id": "d62405187df08a62c8248b1e99618f92",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Bournemouth",
+  "away_team": "Viktoria Plzeň",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/bournemouth-fc-viktoria-plzen-m1292035594158080",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bournemouth",
+        "price": 1.19,
+        "link": null
+       },
+       {
+        "name": "Viktoria Plzeň",
+        "price": 10.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.75,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381670/bournemouth-vs-viktoria-plzen",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bournemouth",
+        "price": 1.15,
+        "link": null
+       },
+       {
+        "name": "Viktoria Plzeň",
+        "price": 10.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492245-bournemouth-viktoria-plzen",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bournemouth",
+        "price": 1.15,
+        "link": null
+       },
+       {
+        "name": "Viktoria Plzeň",
+        "price": 10.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.71,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.71,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173114",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bournemouth",
+        "price": 1.17,
+        "link": null
+       },
+       {
+        "name": "Viktoria Plzeň",
+        "price": 9.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946549",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bournemouth",
+        "price": 1.15,
+        "link": null
+       },
+       {
+        "name": "Viktoria Plzeň",
+        "price": 11.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 6.1,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.74,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.82,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "6c9201a6b009c1ef18018ccbaf9c8e58": {
+  "id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Lech Poznań",
+  "away_team": "Ferencváros TC",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/lech-poznan-ferencvárosi-tc-m1291949656010752",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Ferencváros TC",
+        "price": 2.35,
+        "link": null
+       },
+       {
+        "name": "Lech Poznań",
+        "price": 2.75,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.42,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381659/lech-poznan-vs-ferencvaros",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Ferencváros TC",
+        "price": 2.3,
+        "link": null
+       },
+       {
+        "name": "Lech Poznań",
+        "price": 2.65,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.3,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492109-lech-poznan-ferencvaros",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Ferencváros TC",
+        "price": 2.32,
+        "link": null
+       },
+       {
+        "name": "Lech Poznań",
+        "price": 2.6,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.3,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.55,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.93,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173120",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Ferencváros TC",
+        "price": 2.3,
+        "link": null
+       },
+       {
+        "name": "Lech Poznań",
+        "price": 2.6,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.35,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946557",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Ferencváros TC",
+        "price": 2.4,
+        "link": null
+       },
+       {
+        "name": "Lech Poznań",
+        "price": 2.45,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.25,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.6,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 2.0,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "6e75fd0183488ce2a880e4f6d750f38a": {
+  "id": "6e75fd0183488ce2a880e4f6d750f38a",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "PFC Levski Sofia",
+  "away_team": "Lillestrom",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/levski-sofia-lillestrøm-sk-m1291919155040256",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lillestrom",
+        "price": 4.55,
+        "link": null
+       },
+       {
+        "name": "PFC Levski Sofia",
+        "price": 1.68,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.75,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381667/levski-sofia-vs-lillestrøm",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lillestrom",
+        "price": 4.4,
+        "link": null
+       },
+       {
+        "name": "PFC Levski Sofia",
+        "price": 1.62,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492020-levski-sofia-lillestrom",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lillestrom",
+        "price": 4.5,
+        "link": null
+       },
+       {
+        "name": "PFC Levski Sofia",
+        "price": 1.62,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.67,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.77,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173126",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lillestrom",
+        "price": 4.2,
+        "link": null
+       },
+       {
+        "name": "PFC Levski Sofia",
+        "price": 1.66,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.65,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946532",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lillestrom",
+        "price": 4.35,
+        "link": null
+       },
+       {
+        "name": "PFC Levski Sofia",
+        "price": 1.62,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.55,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.7,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.87,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "41c7087b2fc732932a7f4fb1fbe9c949": {
+  "id": "41c7087b2fc732932a7f4fb1fbe9c949",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Lyon",
+  "away_team": "Union Saint-Gilloise",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/lyon-union-saint-gilloise-m1291918900219904",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lyon",
+        "price": 2.15,
+        "link": null
+       },
+       {
+        "name": "Union Saint-Gilloise",
+        "price": 3.1,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.42,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381654/lyon-vs-saint-gilloise",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lyon",
+        "price": 2.1,
+        "link": null
+       },
+       {
+        "name": "Union Saint-Gilloise",
+        "price": 3.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.2,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492236-lyon-union-saint-gilloise",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lyon",
+        "price": 2.1,
+        "link": null
+       },
+       {
+        "name": "Union Saint-Gilloise",
+        "price": 2.97,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.3,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.62,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.82,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173124",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lyon",
+        "price": 2.15,
+        "link": null
+       },
+       {
+        "name": "Union Saint-Gilloise",
+        "price": 2.95,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.4,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946531",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Lyon",
+        "price": 2.02,
+        "link": null
+       },
+       {
+        "name": "Union Saint-Gilloise",
+        "price": 2.95,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.4,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.64,
+        "point": 2.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.93,
+        "point": 2.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "e0e928315b7daa85f25d40219a120598": {
+  "id": "e0e928315b7daa85f25d40219a120598",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Real Sociedad",
+  "away_team": "Torreense",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/real-sociedad-torreense-m1291918576209920",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Real Sociedad",
+        "price": 1.14,
+        "link": null
+       },
+       {
+        "name": "Torreense",
+        "price": 13.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.75,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381661/real-sociedad-vs-torreense",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Real Sociedad",
+        "price": 1.11,
+        "link": null
+       },
+       {
+        "name": "Torreense",
+        "price": 12.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.2,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12492227-real-sociedad-torreense",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Real Sociedad",
+        "price": 1.09,
+        "link": null
+       },
+       {
+        "name": "Torreense",
+        "price": 14.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.5,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.6,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.85,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173128",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Real Sociedad",
+        "price": 1.13,
+        "link": null
+       },
+       {
+        "name": "Torreense",
+        "price": 14.0,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.0,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946533",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Real Sociedad",
+        "price": 1.12,
+        "link": null
+       },
+       {
+        "name": "Torreense",
+        "price": 11.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 7.0,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.64,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.93,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
+ },
+ "ab3c975c1f43f7ba6b479dc06b2d2394": {
+  "id": "ab3c975c1f43f7ba6b479dc06b2d2394",
+  "sport_key": "soccer_uefa_europa_league",
+  "sport_title": "UEFA Europa League",
+  "commence_time": "2026-12-10T20:00:00Z",
+  "home_team": "Salzburg",
+  "away_team": "Sparta Prague",
+  "bookmakers": [
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-09T06:29:06Z",
+    "link": "https://www.betclic.fr/football-sfootball/ligue-europa-c3453/salzbourg-sparta-prague-m1291882520940544",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:29:06Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Salzburg",
+        "price": 1.96,
+        "link": null
+       },
+       {
+        "name": "Sparta Prague",
+        "price": 3.37,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.68,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "unibet_fr",
+    "title": "Unibet (FR)",
+    "last_update": "2026-12-09T06:30:23Z",
+    "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381665/salzbourg-vs-sparta-prague",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:23Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Salzburg",
+        "price": 1.84,
+        "link": null
+       },
+       {
+        "name": "Sparta Prague",
+        "price": 3.3,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-09T06:31:09Z",
+    "link": "https://www.netbet.fr/evenement/12491671-rb-salzbourg-sparta-prague",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Salzburg",
+        "price": 1.87,
+        "link": null
+       },
+       {
+        "name": "Sparta Prague",
+        "price": 3.2,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.7,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:31:09Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.07,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.45,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "winamax_fr",
+    "title": "Winamax (FR)",
+    "last_update": "2026-12-09T06:31:08Z",
+    "link": "https://www.winamax.fr/paris-sportifs/match/74173118",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:31:08Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Salzburg",
+        "price": 1.92,
+        "link": null
+       },
+       {
+        "name": "Sparta Prague",
+        "price": 3.15,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.6,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-09T06:30:51Z",
+    "link": "https://www.pmu.fr/sport/#event/1028946551",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Salzburg",
+        "price": 1.88,
+        "link": null
+       },
+       {
+        "name": "Sparta Prague",
+        "price": 3.05,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 3.65,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-09T06:30:51Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 2.15,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.51,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "sport": "soccer_uefa_europa_league",
+  "fetched_at": "2026-12-09T06:31:04.589009+00:00",
+  "full_at": "2026-12-09T06:31:04.589009+00:00"
  },
  "47bfe91f9fbf172b58a05ba2416f2f32": {
   "id": "47bfe91f9fbf172b58a05ba2416f2f32",

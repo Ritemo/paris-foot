@@ -388,6 +388,60 @@
     "alt": true,
     "settled_at": "2026-12-08T22:01:19.794308+00:00"
    }
+  },
+  "perso|2026-12-10|53e8fe5cddc0274fa5b093aa1c31b239:1|6c9201a6b009c1ef18018ccbaf9c8e58:2": {
+   "mise": 2,
+   "odds": 3.98,
+   "t": 1796926003,
+   "snap": {
+    "id": "perso|2026-12-10|53e8fe5cddc0274fa5b093aa1c31b239:1|6c9201a6b009c1ef18018ccbaf9c8e58:2",
+    "day": "2026-12-10",
+    "kind": "perso",
+    "legs": [
+     {
+      "match_id": "53e8fe5cddc0274fa5b093aa1c31b239",
+      "league": "Ligue Europa",
+      "kickoff": "2026-12-10T20:00:00Z",
+      "home": "AC Milan",
+      "away": "Sunderland",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "EL",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381671/milan-ac-vs-sunderland",
+      "market": "1",
+      "label": "Victoire AC Milan",
+      "odds": 1.77,
+      "src": "unibet",
+      "p": 0.5173,
+      "ev": -0.0947
+     },
+     {
+      "match_id": "6c9201a6b009c1ef18018ccbaf9c8e58",
+      "league": "Ligue Europa",
+      "kickoff": "2026-12-10T20:00:00Z",
+      "home": "Lech Poznań",
+      "away": "Ferencváros TC",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "EL",
+      "sport": "foot",
+      "link": "https://www.unibet.fr/paris-football/coupes-d'europe/ligue-europa/3381659/lech-poznan-vs-ferencvaros",
+      "market": "2",
+      "label": "Victoire Ferencváros TC",
+      "odds": 2.25,
+      "src": "unibet",
+      "p": 0.4061,
+      "ev": -0.0863
+     }
+    ],
+    "odds": 3.98,
+    "p": 0.21007553,
+    "cost": 0.17282739000000003,
+    "stars": 0,
+    "stake": 1,
+    "status": "en attente"
+   }
   }
  },
  "kick_sent": {

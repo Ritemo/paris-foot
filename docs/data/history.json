@@ -116,7 +116,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-10T06:31:03.480834+00:00"
+   "proposed_at": "2026-12-10T06:31:03.480834+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-11|nba-401937109:2|nba-401937113:2",
@@ -167,6 +168,56 @@
    "stake": 3,
    "status": "en attente",
    "proposed_at": "2026-12-10T06:31:03.480834+00:00"
+  },
+  {
+   "id": "2026-12-11|nba-401937108:1|nba-401937114:2",
+   "day": "2026-12-11",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401937108",
+     "league": "NBA",
+     "kickoff": "2026-12-11T00:00:00Z",
+     "home": "Orlando Magic",
+     "away": "Chicago Bulls",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404847/orl-magic-vs-chi-bulls",
+     "market": "1",
+     "label": "Victoire Orlando Magic",
+     "odds": 1.25,
+     "src": "unibet",
+     "p": 0.7478,
+     "ev": -0.0652
+    },
+    {
+     "match_id": "nba-401937114",
+     "league": "NBA",
+     "kickoff": "2026-12-11T03:00:00Z",
+     "home": "Golden State Warriors",
+     "away": "Denver Nuggets",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3404856/gs-warriors-vs-den-nuggets",
+     "market": "2",
+     "label": "Victoire Denver Nuggets",
+     "odds": 1.74,
+     "src": "unibet",
+     "p": 0.5164,
+     "ev": -0.1015
+    }
+   ],
+   "odds": 2.18,
+   "p": 0.3862,
+   "cost": 0.1601,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-10T18:31:09.753623+00:00"
   },
   {
    "id": "2026-12-10|29b7977e60b22e9a6f53559a55d5c4e9:1|2e5ea90c709ce99730ba75eede871274:N2",
@@ -19237,5 +19288,5 @@
   "bilan_mise_suggeree": -78.24,
   "mise_suggeree_totale": 331
  },
- "updated": "2026-12-10T15:31:24.251048+00:00"
+ "updated": "2026-12-10T18:31:09.753623+00:00"
 }

@@ -370,15 +370,50 @@
    "key": "foot|dc|estimee",
    "est": 1.22,
    "real": 1.21
+  },
+  {
+   "id": "Iut0dkSFvEsl",
+   "t": 1796925683,
+   "key": "foot|dc|estimee",
+   "est": 1.58,
+   "real": 1.26
+  },
+  {
+   "id": "cELsspXOxwNz",
+   "t": 1796925702,
+   "key": "foot|dc|estimee",
+   "est": 1.38,
+   "real": 1.32
+  },
+  {
+   "id": "NInECIBivyuB",
+   "t": 1796925721,
+   "key": "foot|total|estimee",
+   "est": 1.34,
+   "real": 1.3
+  },
+  {
+   "id": "goL5PlP6AJJ9",
+   "t": 1796925742,
+   "key": "foot|dc|estimee",
+   "est": 1.28,
+   "real": 1.26
+  },
+  {
+   "id": "USuvfFRi5Eu0",
+   "t": 1796925841,
+   "key": "foot|dc|estimee",
+   "est": 1.58,
+   "real": 1.49
   }
  ],
  "adj": {
   "basket|total|estimee": 0.966,
   "foot|total|pmu": 0.958,
   "foot|hcp|estimee": 0.986,
-  "foot|total|estimee": 0.992,
+  "foot|total|estimee": 0.985,
   "foot|btts|estimee": 0.955,
-  "foot|dc|estimee": 0.992
+  "foot|dc|estimee": 0.984
  },
  "counts": {
   "basket|1n2|estimee": 1,
@@ -386,10 +421,10 @@
   "basket|hcpts|estimee": 2,
   "foot|total|pmu": 8,
   "foot|hcp|estimee": 5,
-  "foot|total|estimee": 7,
+  "foot|total|estimee": 8,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
-  "foot|dc|estimee": 13,
+  "foot|dc|estimee": 17,
   "basket|autre|estimee": 2,
   "foot|1n2|betclic": 1
  }

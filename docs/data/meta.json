@@ -1,7 +1,7 @@
 {
  "credits_remaining": 420,
- "credits_used_last_run": 11,
- "last_run": "2026-12-10T06:31:03.480834+00:00",
+ "credits_used_last_run": 0,
+ "last_run": "2026-12-10T15:31:24.251048+00:00",
  "frozen_days": [
   "2026-12-03",
   "2026-12-04",
@@ -22,7 +22,7 @@
   "Ligue Europa"
  ],
  "last_results_run": "2026-12-09T22:01:15.798060+00:00",
- "last_odds_run": "2026-12-10T06:31:03.480834+00:00",
+ "last_odds_run": "2026-12-10T15:31:24.251048+00:00",
  "played": {
   "2026-12-03|0c1ccc010b185ada698661a21316696c:-3.5|nba-401910077:2|nba-401910079:2": {
    "mise": 1,
@@ -405,7 +405,7 @@
  "closing_backfill": "2026-12-10",
  "oddspapi": {
   "month": "2026-12",
-  "used": 18
+  "used": 19
  },
  "names_checked": "2026-12-10"
 }

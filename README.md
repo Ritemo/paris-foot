@@ -116,6 +116,8 @@ Améliorations du 26/11 :
 
 Handicap NBA : Unibet n'a pas de lignes en ,5. Son « 1N2 Handicap » se joue sur le temps réglementaire, avec des lignes entières, et l'égalité fait perdre. Le robot propose donc directement la ligne Unibet équivalente (-1,5 devient [-1], +3,5 devient [+4]), corrige la chance pour la prolongation (environ 6 % des matchs) et règle ces paris sur le score après 4 quart-temps.
 
+Caler sur Unibet (Bilan, carte Bankroll) : tu tapes le solde disponible affiché par Unibet ; l'appli enregistre l'écart (cote arrondie, gain mal saisi, ticket oublié) comme « Calage sur le solde Unibet ». Il compte dans le résultat, pas dans l'apport, et un nouveau calage remplace l'ancien.
+
 Paris ajoutés à distance : `docs/data/ajouts.json` contient des paris chiffrés avec le code de récupération (par exemple un ticket validé sur Unibet mais oublié dans l'appli). À l'ouverture, l'appli les ajoute une seule fois dans En cours, puis les envoie au robot comme les autres. Un ajout peut aussi remplacer un pari mal enregistré (correction).
 
 ## Confidentialité

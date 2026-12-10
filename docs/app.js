@@ -130,7 +130,9 @@ function bankroll() {
   const B = bank();
   if (!B) return null;
   // tous tes paris comptent, depuis ton dépôt de départ
-  const moves = B.moves.reduce((x, m) => x + m.amount, 0);
+  // ajustement : écart constaté avec le solde Unibet (cote arrondie, gain mal saisi...). Il compte dans le résultat, pas dans l'apport.
+  const ajust = B.moves.filter((m) => m.kind === "ajust").reduce((x, m) => x + m.amount, 0);
+  const moves = B.moves.filter((m) => m.kind !== "ajust").reduce((x, m) => x + m.amount, 0);
   let gains = 0, pertes = 0, engaged = 0;
   for (const [id, b] of Object.entries(bets())) {
     const c = findCombo(id);
@@ -140,7 +142,7 @@ function bankroll() {
     else pertes += b.mise;
   }
   const first = B.moves.find((m) => m.kind === "depart");
-  return { value: moves + gains - pertes - engaged, engaged, gains, pertes, result: gains - pertes, moves,
+  return { value: moves + gains - pertes + ajust - engaged, engaged, gains, pertes, ajust, result: gains - pertes + ajust, moves,
     depart: first ? first.amount : 0, flows: moves - (first ? first.amount : 0), start: B.start };
 }
 function addBankMove(kind, amount, note) {
@@ -532,11 +534,12 @@ function bankCard() {
     ${br.flows ? row("Dépôts et retraits ensuite", `${br.flows > 0 ? "+" : "−"}${fmt(Math.abs(br.flows))} €`) : ""}
     ${row("Gains", `+${fmt(br.gains)} €`, "pos")}
     ${row("Pertes", `−${fmt(br.pertes)} €`, "neg")}
+    ${br.ajust ? row("Calage sur le solde Unibet", `${br.ajust > 0 ? "+" : "−"}${fmt(Math.abs(br.ajust))} €`) : ""}
     ${br.engaged ? row("En jeu", `−${fmt(br.engaged)} €`) : ""}
     ${row("Résultat", `${eur(br.result)}${br.moves ? ` (${roiTxt(br.result / br.moves)})` : ""}`, br.result >= 0 ? "pos" : "neg")}
     <div class="bank-btns">
       <button class="btn ghost" data-bank="depot">Dépôt</button><button class="btn ghost" data-bank="retrait">Retrait</button>
-      <button class="btn ghost" data-bank="init">Départ</button></div>
+      <button class="btn ghost" data-bank="init">Départ</button><button class="btn ghost" data-bank="cale">Caler sur Unibet</button></div>
   </div>`;
 }
 
@@ -1046,6 +1049,15 @@ document.addEventListener("click", async (e) => {
       const firstBet = Object.values(bets()).map((b) => b.date).filter(Boolean).sort()[0] || isoDay(new Date());
       const others = B ? B.moves.filter((m) => m.kind !== "depart" && m.kind !== "ajust") : [];
       LS.set("pf_bank", { start: firstBet, moves: [{ date: firstBet, kind: "depart", amount: +v.toFixed(2), note: "Dépôt de départ" }, ...others] });
+    } else if (k === "cale") {
+      const B = bank(), sans = br.value - (br.ajust || 0);
+      const v = await ask("Solde disponible sur Unibet", "Le montant affiché en haut de Mes Paris sur Unibet. L'appli enregistre l'écart pour que ta bankroll tombe juste.", fmt(br.value));
+      if (v === null || isNaN(v) || v < 0) return;
+      B.moves = B.moves.filter((m) => m.kind !== "ajust");
+      const d = +(v - sans).toFixed(2);
+      if (Math.abs(d) >= 0.01) B.moves.push({ date: isoDay(new Date()), kind: "ajust", amount: d, note: "Calage sur le solde Unibet" });
+      LS.set("pf_bank", B);
+      toast(Math.abs(d) < 0.01 ? "Ta bankroll correspond déjà à Unibet." : `Écart de ${d > 0 ? "+" : "−"}${fmt(Math.abs(d))} € enregistré : ta bankroll affiche maintenant ${fmt(v)} €.`, 5000);
     } else if (k === "depot" || k === "retrait") {
       const v = await ask(k === "depot" ? "Dépôt sur Unibet" : "Retrait d'Unibet", "Montant en euros.", "");
       if (!v || isNaN(v) || v <= 0) return;

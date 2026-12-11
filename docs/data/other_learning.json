@@ -1948,6 +1948,15 @@
    "p": 0.2277,
    "odds": 3.13,
    "won": false
+  },
+  "nba-401909456": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-12T01:00:00Z",
+   "home": "Boston Celtics",
+   "away": "San Antonio Spurs",
+   "p": 0.4573,
+   "odds": 1.89
   }
  },
  "summary": {
@@ -2011,5 +2020,5 @@
    ]
   }
  },
- "updated": "2026-12-11T06:15:44.429277+00:00"
+ "updated": "2026-12-11T06:31:04.311324+00:00"
 }

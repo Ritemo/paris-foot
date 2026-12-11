@@ -968,7 +968,9 @@
      "p": 0.6943,
      "ev": -0.1182,
      "raw_odds": 1.29,
-     "adj": 0.985
+     "adj": 0.985,
+     "score": "1-3",
+     "won": false
     }
    ],
    "odds": 2.26,
@@ -976,8 +978,9 @@
    "cost": 0.1999,
    "stars": 2,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-11T06:31:04.311324+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-11T06:31:04.311324+00:00",
+   "settled_at": "2026-12-11T21:31:06.515666+00:00"
   },
   {
    "id": "2026-12-11|1b63a3566be0565c98f62582f98a34e3:2|47bfe91f9fbf172b58a05ba2416f2f32:1N",
@@ -20123,13 +20126,13 @@
   }
  ],
  "bilan": {
-  "n": 136,
+  "n": 137,
   "gagnes": 45,
   "x2": {
-   "n": 120,
+   "n": 121,
    "gagnes": 42,
    "reussite_annoncee": 0.357,
-   "bilan": -62.79
+   "bilan": -65.79
   },
   "x3": {
    "n": 16,
@@ -20143,12 +20146,12 @@
    "reussite_annoncee": 0.034,
    "bilan": -18
   },
-  "reussite_reelle": 0.331,
+  "reussite_reelle": 0.328,
   "reussite_annoncee": 0.351,
-  "bilan_2eur": -59.68,
-  "mise_2eur": 272,
-  "bilan_mise_suggeree": -82.59,
-  "mise_suggeree_totale": 349
+  "bilan_2eur": -61.68,
+  "mise_2eur": 274,
+  "bilan_mise_suggeree": -85.59,
+  "mise_suggeree_totale": 352
  },
- "updated": "2026-12-11T18:31:01.840784+00:00"
+ "updated": "2026-12-11T21:31:06.515666+00:00"
 }

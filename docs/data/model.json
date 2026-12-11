@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:31:04.311324+00:00",
+ "updated": "2026-12-11T15:31:06.179374+00:00",
  "params": {
   "w_model": 0.025,
   "w_prior": 0.2,
@@ -11,7 +11,7 @@
    "ext": 0.0,
    "buts": 0.0,
    "btts": 0.0,
-   "hcp": 0.0
+   "hcp": -0.105
   }
  },
  "counts": {
@@ -688,7 +688,7 @@
     "ext": 0.0,
     "buts": 0.0,
     "btts": 0.0,
-    "hcp": 0.0
+    "hcp": -0.105
    }
   }
  ],
@@ -828,7 +828,7 @@
    "annonce": 0.199,
    "reel": 0.181,
    "z": -1.98,
-   "offset": 0.0
+   "offset": -0.105
   }
  ],
  "months": [
@@ -947,7 +947,7 @@
   "Le robot et les bookmakers voient juste à peu près aussi souvent : l'écart entre eux reste dans la marge du hasard. C'est normal, les cotes intègrent déjà presque toute l'information.",
   "Seul, le modèle maison prévoit nettement moins bien que les bookmakers sur ces matchs.",
   "Le poids du modèle maison est passé de 20 % à 2 % du mélange, car il apporte moins que prévu sur les matchs récents.",
-  "Aucun type de pari n'est durablement mal estimé : pas de correction appliquée.",
+  "Victoire par 2 buts ou + : le robot surestimait ce type de pari (20 % annoncés pour 18 % réels), il le corrige désormais.",
   "Tickets proposés : 45 gagnés sur 136 pour 47,8 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
  ]
 }

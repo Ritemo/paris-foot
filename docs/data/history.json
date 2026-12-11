@@ -321,7 +321,58 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-11T15:31:06.179374+00:00"
+   "proposed_at": "2026-12-11T15:31:06.179374+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-12|a8e014bd2e0d084e5f8aacd32f7e046f:1|b98705db1a69c7166527803c3fb333fb:1",
+   "day": "2026-12-12",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "a8e014bd2e0d084e5f8aacd32f7e046f",
+     "league": "Ligue 1",
+     "kickoff": "2026-12-12T19:45:00Z",
+     "home": "Brest",
+     "away": "Troyes",
+     "fd_home": "Brest",
+     "fd_away": "Troyes",
+     "div": "F1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3402798/brest-vs-troyes",
+     "market": "1",
+     "label": "Victoire Brest",
+     "odds": 1.7,
+     "src": "unibet",
+     "p": 0.5339,
+     "ev": -0.0924
+    },
+    {
+     "match_id": "b98705db1a69c7166527803c3fb333fb",
+     "league": "Liga",
+     "kickoff": "2026-12-12T15:15:00Z",
+     "home": "Villarreal",
+     "away": "Rayo Vallecano",
+     "fd_home": "Villarreal",
+     "fd_away": "Vallecano",
+     "div": "SP1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/espagne/laliga/3382495/villarreal-vs-rayo-vallecano",
+     "market": "1",
+     "label": "Victoire Villarreal",
+     "odds": 1.59,
+     "src": "unibet",
+     "p": 0.5672,
+     "ev": -0.0982
+    }
+   ],
+   "odds": 2.7,
+   "p": 0.3028,
+   "cost": 0.1815,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-11T18:31:01.840784+00:00"
   },
   {
    "id": "2026-12-12|0ee7d2de961840b4b4d87dbb1ba3655f:1|bec1ad503aced23244a12656112a1292:2|d99f5a9ff1888d50bbdd89c9f4ea22b2:1|e7d99229906cb5415e41b96f3e1319bc:1",
@@ -494,7 +545,94 @@
    "stars": 0,
    "stake": 1,
    "status": "en attente",
-   "proposed_at": "2026-12-11T15:31:06.179374+00:00"
+   "proposed_at": "2026-12-11T15:31:06.179374+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-12|3a0779ac46ba3e73bb7dda80861e555d:2|719efb642d4e7a8c77f8eb9bd37e0039:2|bec1ad503aced23244a12656112a1292:2|e7d99229906cb5415e41b96f3e1319bc:1",
+   "day": "2026-12-12",
+   "kind": "folie",
+   "legs": [
+    {
+     "match_id": "bec1ad503aced23244a12656112a1292",
+     "league": "Ligue 1",
+     "kickoff": "2026-12-12T19:45:00Z",
+     "home": "Nice",
+     "away": "RC Lens",
+     "fd_home": "Nice",
+     "fd_away": "Lens",
+     "div": "F1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3402792/nice-vs-lens",
+     "market": "2",
+     "label": "Victoire RC Lens",
+     "odds": 2.8,
+     "src": "unibet",
+     "p": 0.337,
+     "ev": -0.0564
+    },
+    {
+     "match_id": "e7d99229906cb5415e41b96f3e1319bc",
+     "league": "Serie A",
+     "kickoff": "2026-12-12T14:00:00Z",
+     "home": "Cagliari",
+     "away": "Venezia",
+     "fd_home": "Cagliari",
+     "fd_away": "Venezia",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396239/cagliari-vs-venezia-fc",
+     "market": "1",
+     "label": "Victoire Cagliari",
+     "odds": 2.75,
+     "src": "unibet",
+     "p": 0.3394,
+     "ev": -0.0667
+    },
+    {
+     "match_id": "3a0779ac46ba3e73bb7dda80861e555d",
+     "league": "Ligue 1",
+     "kickoff": "2026-12-12T19:45:00Z",
+     "home": "Le Havre",
+     "away": "Le Mans FC",
+     "fd_home": "Le Havre",
+     "fd_away": "Le Mans",
+     "div": "F1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/ligue-1-mcdonalds/3402796/le-havre-vs-le-mans",
+     "market": "2",
+     "label": "Victoire Le Mans FC",
+     "odds": 2.35,
+     "src": "unibet",
+     "p": 0.3909,
+     "ev": -0.0814
+    },
+    {
+     "match_id": "719efb642d4e7a8c77f8eb9bd37e0039",
+     "league": "Premier League",
+     "kickoff": "2026-12-12T15:00:00Z",
+     "home": "Ipswich Town",
+     "away": "Newcastle United",
+     "fd_home": "Ipswich",
+     "fd_away": "Newcastle",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3403703/ipswich-vs-newcastle",
+     "market": "2",
+     "label": "Victoire Newcastle United",
+     "odds": 1.93,
+     "src": "unibet",
+     "p": 0.4738,
+     "ev": -0.0856
+    }
+   ],
+   "odds": 34.92,
+   "p": 0.0212,
+   "cost": 0.2603,
+   "stars": 0,
+   "stake": 1,
+   "status": "en attente",
+   "proposed_at": "2026-12-11T18:31:01.840784+00:00"
   },
   {
    "id": "2026-12-11|nba-401937112:2|nba-401937115:1|nba-401937117:2",
@@ -20012,5 +20150,5 @@
   "bilan_mise_suggeree": -82.59,
   "mise_suggeree_totale": 349
  },
- "updated": "2026-12-11T15:31:06.179374+00:00"
+ "updated": "2026-12-11T18:31:01.840784+00:00"
 }

@@ -839,7 +839,9 @@
      "odds": 2.7,
      "src": "unibet",
      "p": 0.3381,
-     "ev": -0.0871
+     "ev": -0.0871,
+     "score": "2-2",
+     "won": false
     },
     {
      "match_id": "e7d99229906cb5415e41b96f3e1319bc",
@@ -20698,5 +20700,5 @@
   "bilan_mise_suggeree": -84.83,
   "mise_suggeree_totale": 355
  },
- "updated": "2026-12-12T18:31:01.701822+00:00"
+ "updated": "2026-12-12T19:31:01.177336+00:00"
 }

@@ -381,7 +381,9 @@
      "odds": 1.38,
      "src": "unibet",
      "p": 0.6532,
-     "ev": -0.0986
+     "ev": -0.0986,
+     "score": "1-1",
+     "won": false
     },
     {
      "match_id": "86f732609723b7b8d7aceda97a57073f",
@@ -431,8 +433,9 @@
    "cost": 0.2632,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-11T15:31:06.179374+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-11T15:31:06.179374+00:00",
+   "settled_at": "2026-12-12T22:01:14.961663+00:00"
   },
   {
    "id": "2026-12-12|8355d2b362515c39c6512b7ae68a9ee1:1|b98705db1a69c7166527803c3fb333fb:1",
@@ -20711,7 +20714,7 @@
   }
  ],
  "bilan": {
-  "n": 141,
+  "n": 142,
   "gagnes": 47,
   "x2": {
    "n": 125,
@@ -20720,10 +20723,10 @@
    "bilan": -65.19
   },
   "x3": {
-   "n": 16,
+   "n": 17,
    "gagnes": 3,
-   "reussite_annoncee": 0.31,
-   "bilan": -19.8
+   "reussite_annoncee": 0.312,
+   "bilan": -21.8
   },
   "folie": {
    "n": 19,
@@ -20731,12 +20734,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -19
   },
-  "reussite_reelle": 0.333,
+  "reussite_reelle": 0.331,
   "reussite_annoncee": 0.351,
-  "bilan_2eur": -57.32,
-  "mise_2eur": 282,
-  "bilan_mise_suggeree": -84.99,
-  "mise_suggeree_totale": 360
+  "bilan_2eur": -59.32,
+  "mise_2eur": 284,
+  "bilan_mise_suggeree": -86.99,
+  "mise_suggeree_totale": 362
  },
- "updated": "2026-12-12T21:45:40.529315+00:00"
+ "updated": "2026-12-12T22:01:14.961663+00:00"
 }

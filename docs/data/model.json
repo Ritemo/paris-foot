@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-12T15:31:01.131626+00:00",
+ "updated": "2026-12-12T18:31:01.701822+00:00",
  "params": {
   "w_model": 0.025,
   "w_prior": 0.2,
   "w_opt": 0.0,
-  "n_w": 2082,
+  "n_w": 2083,
   "offsets": {
    "dom": 0.0,
    "nul": 0.0,
@@ -15,10 +15,10 @@
   }
  },
  "counts": {
-  "settled": 2224,
-  "last_year": 1808,
-  "live": 298,
-  "pending": 91,
+  "settled": 2234,
+  "last_year": 1818,
+  "live": 308,
+  "pending": 81,
   "backtest": 1926,
   "since": "2025-09-30",
   "live_since": "2026-11-05"
@@ -705,31 +705,31 @@
   }
  ],
  "scores": {
-  "n": 1808,
+  "n": 1818,
   "robot": {
-   "brier": 0.5847,
-   "logloss": 0.9824,
+   "brier": 0.5842,
+   "logloss": 0.9817,
    "acc": 0.532
   },
   "marche": {
-   "brier": 0.5846,
-   "logloss": 0.9821,
-   "acc": 0.533
+   "brier": 0.5841,
+   "logloss": 0.9815,
+   "acc": 0.534
   },
   "modele": {
-   "brier": 0.5902,
-   "logloss": 0.9909,
+   "brier": 0.5898,
+   "logloss": 0.9902,
    "acc": 0.525
   },
-  "n_modele": 1667,
+  "n_modele": 1677,
   "marche_sur_modele": {
-   "brier": 0.582,
-   "logloss": 0.9784,
+   "brier": 0.5815,
+   "logloss": 0.9777,
    "acc": 0.536
   },
   "gain_vs_marche": -0.0002,
-  "z_vs_marche": -1.07,
-  "z_modele_vs_marche": -3.41
+  "z_vs_marche": -1.09,
+  "z_modele_vs_marche": -3.46
  },
  "calibration": [
   {
@@ -742,43 +742,43 @@
    "lo": 0.1,
    "p": 0.159,
    "f": 0.149,
-   "n": 743
+   "n": 747
   },
   {
    "lo": 0.2,
    "p": 0.253,
    "f": 0.261,
-   "n": 2185
+   "n": 2198
   },
   {
    "lo": 0.3,
    "p": 0.348,
-   "f": 0.33,
-   "n": 886
+   "f": 0.329,
+   "n": 890
   },
   {
    "lo": 0.4,
    "p": 0.452,
    "f": 0.469,
-   "n": 1160
+   "n": 1165
   },
   {
    "lo": 0.5,
    "p": 0.548,
-   "f": 0.549,
-   "n": 1123
+   "f": 0.548,
+   "n": 1129
   },
   {
    "lo": 0.6,
    "p": 0.643,
    "f": 0.641,
-   "n": 666
+   "n": 672
   },
   {
    "lo": 0.7,
    "p": 0.74,
-   "f": 0.74,
-   "n": 254
+   "f": 0.742,
+   "n": 256
   },
   {
    "lo": 0.8,
@@ -791,25 +791,25 @@
   {
    "key": "dom",
    "name": "Victoire à domicile",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.44,
-   "reel": 0.43,
-   "z": -0.89,
+   "reel": 0.431,
+   "z": -0.86,
    "offset": 0.0
   },
   {
    "key": "nul",
    "name": "Match nul",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.241,
    "reel": 0.253,
-   "z": 1.24,
+   "z": 1.22,
    "offset": 0.0
   },
   {
    "key": "ext",
    "name": "Victoire à l'extérieur",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.319,
    "reel": 0.316,
    "z": -0.27,
@@ -818,28 +818,28 @@
   {
    "key": "buts",
    "name": "Nombre de buts",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.554,
    "reel": 0.555,
-   "z": 0.14,
+   "z": 0.09,
    "offset": 0.0
   },
   {
    "key": "btts",
    "name": "Les deux équipes marquent",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.545,
-   "reel": 0.562,
-   "z": 1.49,
+   "reel": 0.561,
+   "z": 1.39,
    "offset": 0.0
   },
   {
    "key": "hcp",
    "name": "Victoire par 2 buts ou +",
-   "n": 1808,
+   "n": 1818,
    "annonce": 0.198,
-   "reel": 0.181,
-   "z": -2.0,
+   "reel": 0.182,
+   "z": -1.9,
    "offset": -0.106
   }
  ],
@@ -906,41 +906,41 @@
   },
   {
    "m": "2026-12",
-   "n": 101,
-   "robot": 0.6395,
-   "marche": 0.6399
+   "n": 111,
+   "robot": 0.6266,
+   "marche": 0.6269
   }
  ],
  "leagues": [
   {
    "name": "Liga",
-   "n": 381,
-   "robot": 0.5702,
-   "marche": 0.57
+   "n": 382,
+   "robot": 0.5695,
+   "marche": 0.5693
   },
   {
    "name": "Serie A",
-   "n": 381,
-   "robot": 0.5552,
-   "marche": 0.5549
+   "n": 382,
+   "robot": 0.5557,
+   "marche": 0.5555
   },
   {
    "name": "Premier League",
-   "n": 370,
-   "robot": 0.6309,
-   "marche": 0.6312
+   "n": 373,
+   "robot": 0.6305,
+   "marche": 0.6308
   },
   {
    "name": "Bundesliga",
-   "n": 298,
-   "robot": 0.5795,
-   "marche": 0.5792
+   "n": 302,
+   "robot": 0.5782,
+   "marche": 0.578
   },
   {
    "name": "Ligue 1",
-   "n": 289,
-   "robot": 0.586,
-   "marche": 0.5859
+   "n": 290,
+   "robot": 0.5846,
+   "marche": 0.5845
   },
   {
    "name": "Ligue Europa",

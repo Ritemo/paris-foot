@@ -73,7 +73,9 @@
      "odds": 1.6,
      "src": "unibet",
      "p": 0.5624,
-     "ev": -0.1002
+     "ev": -0.1002,
+     "score": "2-0",
+     "won": true
     },
     {
      "match_id": "2b8890e5bd604e0c0a81a306d2e26db5",

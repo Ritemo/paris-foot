@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-12-13T19:31:03.494396+00:00",
+ "last_results_run": "2026-12-13T21:45:49.800751+00:00",
  "last_odds_run": "2026-12-13T18:31:05.765470+00:00",
  "played": {
   "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1": {
@@ -430,7 +430,9 @@
       "p": 0.7395,
       "ev": -0.083,
       "raw_odds": 1.26,
-      "adj": 0.984
+      "adj": 0.984,
+      "score": "1-2",
+      "won": true
      }
     ],
     "odds": 2.77,

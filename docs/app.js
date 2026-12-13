@@ -449,9 +449,10 @@ function renderMatchs() {
     const [a, b] = dayTitle(d);
     h += `<div class="day"><h2>${esc(a)}</h2><span>${esc(b)}</span></div>`;
     for (const lg of [...new Set(ms.filter((m) => m.day === d && (!lf || m.league === lf)).map((m) => m.league))]) {
+      if (!ms.some((x) => x.day === d && x.league === lg && new Date(x.kickoff) > new Date())) continue;   // matchs déjà commencés : masqués
       const evs = [...new Set(ms.filter((x) => x.day === d && x.league === lg && x.event).map((x) => x.event))];
       h += `<div class="league" style="--lc:${LEAGUE_COLOR[lg] || "var(--pelouse-2)"}">${SPORT_ICON[ms.find((x) => x.league === lg)?.sport] || ""}${esc(lg)}${evs.length ? ` · ${esc(evs.join(", "))}` : ""}</div>`;
-      for (const m of ms.filter((x) => x.day === d && x.league === lg)) {
+      for (const m of ms.filter((x) => x.day === d && x.league === lg && new Date(x.kickoff) > new Date())) {
         const s = Object.fromEntries(m.sel.map((x) => [x.market, x]));
         const sport = m.sport || "foot";
         const p1 = s["1"]?.p || 0, pN = s["N"]?.p || 0, p2 = s["2"]?.p || 0;
@@ -471,7 +472,7 @@ function renderMatchs() {
         h += `<div class="match ${isOpen ? "open" : ""}">
           <div class="mhead">
             <div class="team">${crest(m.home, "")}<span>${esc(m.home)}</span></div>
-            <div class="kick">${hour(m.kickoff)}<small>${esc(new Date(m.kickoff).toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short", timeZone: "Europe/Paris" }))}</small>${oddsAge(m)}</div>
+            <div class="kick">${hour(m.kickoff)}${oddsAge(m)}</div>
             <div class="team away">${crest(m.away, "")}<span>${esc(m.away)}</span></div>
           </div>
           <div class="tri" role="img" aria-label="Victoire ${esc(m.home)} ${pct(p1)}${s.N ? `, nul ${pct(pN)}` : ""}, victoire ${esc(m.away)} ${pct(p2)}">

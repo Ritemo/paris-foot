@@ -697,5 +697,30 @@ class TestAudit26(unittest.TestCase):
         self.assertEqual(out[0]["odds_at"], "2026-11-26T06:30:00+00:00")          # avec leur heure
 
 
+class TestCorrectionCloture(unittest.TestCase):
+    def test_baisse_si_ecart_net(self):
+        legs = lambda i, close: ({"id": f"c{i}", "kind": "x2", "legs": [{"match_id": f"m{i}", "market": "1", "p": 0.60, "sport": "basket"}]},
+                                 {f"m{i}|1": {"p": close}})
+        h, cp = {"combos": []}, {}
+        for i in range(60):
+            c, k = legs(i, 0.58 + (0.01 if i % 2 else -0.01))   # ~3 % plus bas au coup d'envoi, tres regulier
+            h["combos"].append(c); cp.update(k)
+        f = run.clv_factors(h, cp)
+        self.assertIn("basket|1", f)
+        self.assertLess(f["basket|1"], 1)
+        self.assertGreaterEqual(f["basket|1"], 1 - run.CLV_CAP)
+        m = [{"sport": "basket", "sel": [{"market": "1", "p": 0.6, "odds": 1.7}, {"market": "2", "p": 0.4, "odds": 2.3}]}]
+        run.apply_clv(m, f)
+        self.assertLess(m[0]["sel"][0]["p"], 0.6)
+        self.assertEqual(m[0]["sel"][1]["p"], 0.4)
+
+    def test_rien_si_hasard(self):
+        h, cp = {"combos": []}, {}
+        for i in range(60):
+            h["combos"].append({"id": f"c{i}", "kind": "x2", "legs": [{"match_id": f"m{i}", "market": "1", "p": 0.6, "sport": "foot"}]})
+            cp[f"m{i}|1"] = {"p": 0.6 + (0.05 if i % 2 else -0.05)}
+        self.assertEqual(run.clv_factors(h, cp), {})
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

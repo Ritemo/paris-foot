@@ -153,7 +153,7 @@ async def main():
                 return await r.fulfill(json={"summary": {"basket": {"n": 12, "brier": 0.21, "fav": 0.667, "bins": [{"p": 0.7, "f": 0.75, "n": 8}, {"p": 0.3, "f": 0.25, "n": 4}]}}})
             if "/data/logos.json" in u:
                 return await r.fulfill(json={"Rennes": {"logo": "https://a.espncdn.com/i/teamlogos/soccer/500/169.png", "color": "#e13327"},
-                                             "Nantes": {"logo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png", "color": "#fcd405"}})
+                                             "Nantes": {"logo": "https://a.espncdn.com/i/teamlogos/soccer/500/165.png", "color": "#fcd405"}, "Lens": {"logo": "https://a.espncdn.com/i/teamlogos/soccer/500/175.png", "color": "#fcd405"}})
             if "a.espncdn.com" in u:
                 c = "#e13327" if "169" in u else "#fcd405"
                 return await r.fulfill(body=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><path d="M1 1h8v5l-4 3-4-3z" fill="{c}"/></svg>', content_type="image/svg+xml")

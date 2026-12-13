@@ -1158,6 +1158,53 @@ def apply_adjust(matches, adj):
                 x["adj"] = f
 
 
+# ---------------------------------------------------------------- correction par la valeur de cloture
+# Si, pour un type de selection, la chance donnee par le marche au coup d'envoi est regulierement plus basse que celle
+# annoncee le matin (au moins 40 cas, ecart net : 2 erreurs-types), le robot baisse d'autant ses pourcentages pour ce type,
+# avec prudence (n / (n + 60)) et un plafond de 3 %. Les tickets qui ne tiennent que grace a un prix du matin trop flatteur reculent.
+CLV_MIN_N, CLV_N0, CLV_CAP = 40, 60, 0.03
+
+
+def clv_class(sport, market):
+    m = str(market)
+    if m in ("1", "2", "N", "1N", "N2", "12"):
+        return f"{sport}|{m}"
+    if m[:1] in "+-" and m[1:2].isdigit():
+        return f"{sport}|{'plus' if m[0] == '+' else 'moins'}"
+    return f"{sport}|{m.split(':')[0][:2]}"
+
+
+def clv_factors(history, closing_p):
+    groups = {}
+    for c in history.get("combos", []):
+        if c.get("replaced") or c["kind"] == "folie":
+            continue
+        for l in c["legs"]:
+            x = closing_p.get(f"{l['match_id']}|{l['market']}")
+            if x and l.get("p"):
+                groups.setdefault(clv_class(l.get("sport", "foot"), l["market"]), []).append(x["p"] / l["p"] - 1)
+    out = {}
+    for k, v in groups.items():
+        n = len(v)
+        if n < CLV_MIN_N:
+            continue
+        mean = sum(v) / n
+        sd = (sum((y - mean) ** 2 for y in v) / (n - 1)) ** 0.5
+        if sd and abs(mean) / (sd / n ** 0.5) >= 2:
+            out[k] = round(1 + max(-CLV_CAP, min(CLV_CAP, mean * n / (n + CLV_N0))), 4)
+    return out
+
+
+def apply_clv(matches, factors):
+    for m in matches:
+        for x in m["sel"]:
+            f = factors.get(clv_class(m.get("sport", "foot"), x["market"]))
+            if f:
+                x["p_before_clv"] = x["p"]
+                x["p"] = round(min(0.99, x["p"] * f), 4)
+                x["ev"] = round(x["p"] * x["odds"] - 1, 4)
+
+
 # ---------------------------------------------------------------- valeur de cloture
 # Juste avant chaque match (moins de 25 min), le robot note la chance donnee par le marche (cote de cloture, marge retiree) :
 # foot 1N2 via OddsPapi (cote Unibet), NBA vainqueur via ESPN (cote DraftKings de cloture).
@@ -1870,6 +1917,14 @@ def main():
         apply_adjust(matches, sync_corrections())
     except Exception as e:
         print("corrections", e, file=sys.stderr)
+    try:
+        fx = clv_factors(history, load("closing.json", {"p": {}})["p"])
+        apply_clv(matches, fx)
+        meta["clv_factors"] = fx
+        if fx:
+            print("correction cloture", fx)
+    except Exception as e:
+        print("correction cloture", e, file=sys.stderr)
     if paid:
         meta["other_day"] = today.isoformat()
     matches.sort(key=lambda m: m["kickoff"])

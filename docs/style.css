@@ -706,3 +706,15 @@ body { overscroll-behavior-y: contain; font-variant-numeric: tabular-nums; }
 .board .gauge-note b { text-shadow: 0 1px 3px rgba(0,0,0,.45); }
 .stamp { right: 96px; }
 .b-tags .why.best { background: var(--jaune); color: #14261c; }
+
+/* ---------- carte match compacte (audit du 13/12) : équipes sur une ligne, date dans le titre du jour */
+.match { padding: 10px 12px; margin-bottom: 8px; }
+.team, .team.away { flex-direction: row; gap: 7px; font-size: 13.5px; }
+.team.away { flex-direction: row-reverse; text-align: right; }
+.team .crest { width: 26px; height: 26px; }
+.kick { font-size: 14px; }
+.kick .odds-age { display: block; font: 600 10px var(--texte); margin-top: 1px; }
+.tri { height: 20px; margin: 8px 0 2px; font-size: 11px; line-height: 20px; border-radius: 7px; }
+.match .picks3, .match .picks2 { margin-top: 6px; }
+.more { margin-top: 6px; padding-top: 6px; }
+.team span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

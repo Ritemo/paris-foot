@@ -98,7 +98,8 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-13T06:31:03.320980+00:00"
+   "proposed_at": "2026-12-13T06:31:03.320980+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-14|3687b7421ae896a7d4f204ac3a424207:2|782e788027c3b83404872cc28710d661:-3.5",
@@ -150,7 +151,110 @@
    "stars": 2,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-13T06:31:03.320980+00:00"
+   "proposed_at": "2026-12-13T06:31:03.320980+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-14|3687b7421ae896a7d4f204ac3a424207:2|69e8360e54f526b39c6a48eb5082592d:1",
+   "day": "2026-12-14",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "69e8360e54f526b39c6a48eb5082592d",
+     "league": "Serie A",
+     "kickoff": "2026-12-14T19:45:00Z",
+     "home": "Juventus",
+     "away": "Monza",
+     "fd_home": "Juventus",
+     "fd_away": "Monza",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396268/juventus-turin-vs-ac-monza",
+     "market": "1",
+     "label": "Victoire Juventus",
+     "odds": 1.36,
+     "src": "unibet",
+     "p": 0.6785,
+     "ev": -0.0772
+    },
+    {
+     "match_id": "3687b7421ae896a7d4f204ac3a424207",
+     "league": "Premier League",
+     "kickoff": "2026-12-14T20:00:00Z",
+     "home": "Hull City",
+     "away": "Tottenham Hotspur",
+     "fd_home": "Hull",
+     "fd_away": "Tottenham",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404438/hull-city-vs-tottenham",
+     "market": "2",
+     "label": "Victoire Tottenham Hotspur",
+     "odds": 1.73,
+     "src": "unibet",
+     "p": 0.5248,
+     "ev": -0.0921
+    }
+   ],
+   "odds": 2.35,
+   "p": 0.3561,
+   "cost": 0.1622,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-13T18:31:05.765470+00:00"
+  },
+  {
+   "id": "2026-12-14|69e8360e54f526b39c6a48eb5082592d:-3.5|782e788027c3b83404872cc28710d661:1",
+   "day": "2026-12-14",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "782e788027c3b83404872cc28710d661",
+     "league": "Serie A",
+     "kickoff": "2026-12-14T17:30:00Z",
+     "home": "Atalanta BC",
+     "away": "Genoa",
+     "fd_home": "Atalanta",
+     "fd_away": "Genoa",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396266/atalanta-vs-genoa",
+     "market": "1",
+     "label": "Victoire Atalanta BC",
+     "odds": 1.73,
+     "src": "unibet",
+     "p": 0.5207,
+     "ev": -0.0992
+    },
+    {
+     "match_id": "69e8360e54f526b39c6a48eb5082592d",
+     "league": "Serie A",
+     "kickoff": "2026-12-14T19:45:00Z",
+     "home": "Juventus",
+     "away": "Monza",
+     "fd_home": "Juventus",
+     "fd_away": "Monza",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396268/juventus-turin-vs-ac-monza",
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.4,
+     "src": "estimee",
+     "p": 0.6546,
+     "ev": -0.0836,
+     "raw_odds": 1.42,
+     "adj": 0.985
+    }
+   ],
+   "odds": 2.42,
+   "p": 0.3409,
+   "cost": 0.1745,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-13T18:31:05.765470+00:00"
   },
   {
    "id": "2026-12-13|nba-401910092:1|nba-401910096:2",
@@ -249,7 +353,9 @@
      "odds": 1.68,
      "src": "unibet",
      "p": 0.5414,
-     "ev": -0.0904
+     "ev": -0.0904,
+     "score": "3-1",
+     "won": false
     }
    ],
    "odds": 2.1,
@@ -395,7 +501,9 @@
      "odds": 1.68,
      "src": "unibet",
      "p": 0.5367,
-     "ev": -0.0983
+     "ev": -0.0983,
+     "score": "3-1",
+     "won": false
     },
     {
      "match_id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -423,9 +531,10 @@
    "cost": 0.1762,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-12T15:31:01.131626+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-13T18:31:05.765470+00:00"
   },
   {
    "id": "2026-12-13|nba-401910094:1|nba-401910096:2",
@@ -503,7 +612,9 @@
      "odds": 1.68,
      "src": "unibet",
      "p": 0.5367,
-     "ev": -0.0983
+     "ev": -0.0983,
+     "score": "3-1",
+     "won": false
     },
     {
      "match_id": "1500f530acbfb0418a5b192d23c0fb31",
@@ -533,9 +644,10 @@
    "cost": 0.1754,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-12T18:31:01.701822+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-13T18:31:05.765470+00:00"
   },
   {
    "id": "2026-12-13|6bcb14fbbc5d27f1c5554eacb02fb46e:1|f6f4ca507cfce97686f1805091e6e4d2:2",
@@ -21076,5 +21188,5 @@
   "bilan_mise_suggeree": -89.15,
   "mise_suggeree_totale": 371
  },
- "updated": "2026-12-13T18:15:55.602724+00:00"
+ "updated": "2026-12-13T18:31:05.765470+00:00"
 }

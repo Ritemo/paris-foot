@@ -1,7 +1,7 @@
 {
  "credits_remaining": 370,
- "credits_used_last_run": 10,
- "last_run": "2026-12-13T15:31:04.573606+00:00",
+ "credits_used_last_run": 0,
+ "last_run": "2026-12-13T18:31:05.765470+00:00",
  "frozen_days": [
   "2026-12-06",
   "2026-12-07",
@@ -22,7 +22,7 @@
   "Ligue Europa"
  ],
  "last_results_run": "2026-12-13T18:15:55.602724+00:00",
- "last_odds_run": "2026-12-13T15:31:04.573606+00:00",
+ "last_odds_run": "2026-12-13T18:31:05.765470+00:00",
  "played": {
   "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1": {
    "mise": 2,
@@ -408,7 +408,9 @@
       "odds": 1.77,
       "src": "unibet",
       "p": 0.5144,
-      "ev": -0.0895
+      "ev": -0.0895,
+      "score": "3-1",
+      "won": false
      },
      {
       "match_id": "db66ca98c55cc867b1bec7b9522dd070",
@@ -436,9 +438,10 @@
     "cost": 0.2279,
     "stars": 3,
     "stake": 2,
-    "status": "en attente",
+    "status": "perdu",
     "mix": true,
-    "alt": true
+    "alt": true,
+    "settled_at": "2026-12-13T18:31:05.765470+00:00"
    }
   },
   "2026-12-13|nba-401910099:1|nba-401910100:2": {
@@ -508,7 +511,7 @@
  "closing_backfill": "2026-12-13",
  "oddspapi": {
   "month": "2026-12",
-  "used": 24
+  "used": 25
  },
  "names_checked": "2026-12-13",
  "pm_day": "2026-12-13",

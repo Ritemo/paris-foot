@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-12-13T21:45:49.800751+00:00",
+ "last_results_run": "2026-12-13T22:45:43.850486+00:00",
  "last_odds_run": "2026-12-13T18:31:05.765470+00:00",
  "played": {
   "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1": {
@@ -390,7 +390,9 @@
       "odds": 1.26,
       "src": "unibet",
       "p": 0.7339,
-      "ev": -0.0752
+      "ev": -0.0752,
+      "score": "105-115",
+      "won": true
      },
      {
       "match_id": "5f1e91629baa58dae637cf7083427401",
@@ -497,6 +499,79 @@
     "cost": 0.1492,
     "stars": 3,
     "stake": 2,
+    "status": "en attente",
+    "alt": true
+   }
+  },
+  "2026-12-14|nba-401910101:HR1:+11|nba-401910102:1|nba-401910103:2": {
+   "mise": 1,
+   "odds": 3.38,
+   "t": 1797201305,
+   "snap": {
+    "id": "2026-12-14|nba-401910101:HR1:+11|nba-401910102:1|nba-401910103:2",
+    "day": "2026-12-14",
+    "kind": "x3",
+    "legs": [
+     {
+      "match_id": "nba-401910103",
+      "league": "NBA",
+      "kickoff": "2026-12-14T02:00:00Z",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401913/sac-kings-vs-no-pelicans",
+      "market": "2",
+      "label": "Victoire New Orleans Pelicans",
+      "odds": 1.54,
+      "src": "unibet",
+      "p": 0.616,
+      "ev": -0.0514
+     },
+     {
+      "match_id": "nba-401910102",
+      "league": "NBA",
+      "kickoff": "2026-12-14T00:00:00Z",
+      "home": "San Antonio Spurs",
+      "away": "LA Clippers",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": null,
+      "market": "1",
+      "label": "Victoire San Antonio Spurs",
+      "odds": 1.32,
+      "src": "estimee",
+      "p": 0.7071,
+      "ev": -0.0666
+     },
+     {
+      "match_id": "nba-401910101",
+      "league": "NBA",
+      "kickoff": "2026-12-13T23:00:00Z",
+      "home": "Chicago Bulls",
+      "away": "Houston Rockets",
+      "fd_home": null,
+      "fd_away": null,
+      "div": "NBA",
+      "sport": "basket",
+      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401911/chi-bulls-vs-hou-rockets",
+      "market": "HR1:+11",
+      "label": "Bulls handicap +11 (1N2 Handicap, temps réglementaire)",
+      "odds": 1.73,
+      "src": "estimee",
+      "p": 0.509,
+      "ev": -0.1194
+     }
+    ],
+    "odds": 3.52,
+    "p": 0.2217,
+    "cost": 0.2203,
+    "stars": 2,
+    "stake": 1,
     "status": "en attente",
     "alt": true
    }

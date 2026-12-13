@@ -722,5 +722,29 @@ class TestCorrectionCloture(unittest.TestCase):
         self.assertEqual(run.clv_factors(h, cp), {})
 
 
+class TestNHL(unittest.TestCase):
+    def test_vainqueur_unibet_ou_estime(self):
+        k = (run.NOW + timedelta(hours=10)).isoformat().replace("+00:00", "Z")
+        data = [{"id": "a1", "home_team": "Boston Bruins", "away_team": "Toronto Maple Leafs", "commence_time": k, "bookmakers": [
+                    {"key": "betclic_fr", "markets": [{"outcomes": [{"name": "Boston Bruins", "price": 1.80}, {"name": "Toronto Maple Leafs", "price": 1.95}]}]},
+                    {"key": "unibet_fr", "link": "https://u", "markets": [{"outcomes": [{"name": "Boston Bruins", "price": 1.78}, {"name": "Toronto Maple Leafs", "price": 1.93}]}]}]},
+                {"id": "a2", "home_team": "New York Rangers", "away_team": "Ottawa Senators", "commence_time": k, "bookmakers": [
+                    {"key": "winamax_fr", "markets": [{"outcomes": [{"name": "New York Rangers", "price": 1.60}, {"name": "Ottawa Senators", "price": 2.30}]}]}]}]
+        old = (run.odds_api, dict(run.credits))
+        run.odds_api = lambda path, **kw: data
+        run.credits["remaining"] = 300
+        try:
+            ms = run.nhl_matches(run.NOW + timedelta(days=2))
+        finally:
+            run.odds_api = old[0]; run.credits.clear(); run.credits.update(old[1])
+        self.assertEqual([m["id"] for m in ms], ["nhl-a1", "nhl-a2"])
+        s = {x["market"]: x for x in ms[0]["sel"]}
+        self.assertEqual((s["1"]["odds"], s["1"]["src"]), (1.78, "unibet"))
+        self.assertIn("prolongation", s["1"]["label"])
+        self.assertEqual(ms[1]["sel"][0]["src"], "estimee")
+        self.assertEqual(ms[0]["sport"], "hockey")
+        self.assertEqual(run.ESPN_OTHER["NHL"], "hockey/nhl")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

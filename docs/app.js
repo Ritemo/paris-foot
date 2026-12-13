@@ -35,7 +35,7 @@ const SRC = { unibet: "Unibet", pmu: "PMU, à vérifier", netbet: "NetBet, à v�
   winamax: "Winamax, à vérifier", estimee: "estimée" };
 const LEAGUE_COLOR = { "Ligue 1": "#1a3a8f", "Premier League": "#3d195b", "Liga": "#e0301e", "Serie A": "#008fd7", "Bundesliga": "#d20515",
   "Ligue des champions": "#0b1f6b", "Ligue Europa": "#f26722", NBA: "#c9082a", ATP: "#1d6fb8", WTA: "#7b2d8e" };
-const SPORT_ICON = { basket: "🏀 ", tennis: "🎾 " };
+const SPORT_ICON = { basket: "🏀 ", hockey: "🏒 ", tennis: "🎾 " };
 // nom court pour les boutons (« 76ers », « Sinner ») : le dernier mot
 const short = (n) => { const w = String(n).trim().split(/\s+/); return w.length > 1 ? w[w.length - 1] : n; };
 const KIT = ["#c8102e", "#0057b8", "#e3a400", "#00843d", "#6c1d45", "#26323a", "#e35205", "#0095c8", "#7a2582", "#b5121b", "#1f6f50", "#3949ab"];
@@ -486,7 +486,7 @@ function renderMatchs() {
     }
   }
   el.innerHTML = `<p class="hint" style="margin:16px 4px 0">Touche les cotes pour composer ton propre combiné.</p>` + h
-    + `<p class="hint" style="margin:6px 4px 20px">Foot : cotes Unibet pour la victoire et le nul, PMU pour les buts. NBA et tennis : cote Unibet du vainqueur quand elle est connue, sinon estimée à partir des cotes du marché. * = estimée : vérifie-la sur Unibet en jouant.</p>`;
+    + `<p class="hint" style="margin:6px 4px 20px">Foot : cotes Unibet pour la victoire et le nul, PMU pour les buts. NBA, NHL (prolongation et tirs au but compris) et tennis : cote Unibet du vainqueur quand elle est connue, sinon estimée à partir des cotes du marché. * = estimée : vérifie-la sur Unibet en jouant.</p>`;
 }
 
 /* --------------------------------------------------------------- bilan */
@@ -550,7 +550,7 @@ function bankCard() {
 function timingAdvice() {
   const cs = closing?.summary || {};
   return Object.entries(cs).filter(([, v]) => v.n >= 10).map(([sp, v]) => {
-    const name = sp === "basket" ? "NBA" : sp === "tennis" ? "Tennis" : "Foot";
+    const name = sp === "basket" ? "NBA" : sp === "hockey" ? "NHL" : sp === "tennis" ? "Tennis" : "Foot";
     const ex = fmt(2 / (1 + v.avg), 2);
     const what = v.avg > 0.005 ? `les cotes baissent avant le match (une cote de 2,00 le matin vaut ${ex} au coup d'envoi) : joue dès le matin`
       : v.avg < -0.005 ? `les cotes montent avant le match (une cote de 2,00 le matin vaut ${ex} au coup d'envoi) : attends le plus tard possible`

@@ -261,10 +261,10 @@ document.addEventListener("click", (e) => {
 /* NBA et tennis : les chances de victoire annoncées se vérifient-elles ? (journal du robot, docs/data/other_learning.json) */
 function otherSportsPanel() {
   const S = other?.summary || {};
-  const names = { basket: "NBA", tennis: "Tennis" };
+  const names = { basket: "NBA", hockey: "NHL", tennis: "Tennis" };
   const rows = Object.entries(S).filter(([, v]) => v.n);
-  if (!rows.length) return `<h2 class="section-title">NBA et tennis</h2><div class="panel"><p class="hint" style="margin:0">Le robot note les chances annoncées pour chaque match NBA et de tennis, puis les compare aux résultats. Les premiers chiffres arrivent dès que des matchs suivis sont terminés.</p></div>`;
-  return `<h2 class="section-title">NBA et tennis ${info("Pour chaque match, le robot garde la chance de victoire annoncée (tirée des cotes du marché, marge retirée), puis la compare au résultat. Score de Brier : 0 serait parfait, 0,25 revient à dire 50 % partout. Le tableau regroupe les matchs par chance annoncée et montre combien ont vraiment été gagnés.", "NBA et tennis")}</h2>`
+  if (!rows.length) return `<h2 class="section-title">NBA, NHL et tennis</h2><div class="panel"><p class="hint" style="margin:0">Le robot note les chances annoncées pour chaque match NBA, NHL et de tennis, puis les compare aux résultats. Les premiers chiffres arrivent dès que des matchs suivis sont terminés.</p></div>`;
+  return `<h2 class="section-title">NBA, NHL et tennis ${info("Pour chaque match, le robot garde la chance de victoire annoncée (tirée des cotes du marché, marge retirée), puis la compare au résultat. Score de Brier : 0 serait parfait, 0,25 revient à dire 50 % partout. Le tableau regroupe les matchs par chance annoncée et montre combien ont vraiment été gagnés.", "NBA, NHL et tennis")}</h2>`
     + rows.map(([sp, v]) => `<div class="panel"><h3 style="margin:0 0 6px">${names[sp] || sp} · ${v.n} match${v.n > 1 ? "s" : ""}</h3>
       <p class="hint" style="margin:0 0 8px">Le favori annoncé a gagné ${pct(v.fav)} des matchs. Erreur de prévision ${fmt(v.brier, 3)} : plus bas = mieux, 0,25 revient à dire 50 % partout.</p>
       <table class="months"><thead><tr><th>Annoncé</th><th>Arrivé</th><th>Matchs</th></tr></thead><tbody>${v.bins.map((b) => `<tr><td>${pct(b.p)}</td><td>${pct(b.f)}</td><td>${b.n}</td></tr>`).join("")}</tbody></table>

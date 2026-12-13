@@ -111,6 +111,7 @@ Note sur 10 (compteur, depuis le 26/11) : chaque ticket a un petit compteur à 1
 Améliorations du 13/12 :
 - Correction par la valeur de clôture : pour chaque type de sélection (par exemple « NBA, victoire à domicile »), le robot compare la chance annoncée le matin à celle du marché au coup d'envoi. Si elle baisse régulièrement (au moins 40 cas et un écart net de 2 erreurs-types), il baisse d'autant ses pourcentages pour ce type, avec prudence et un plafond de 3 %. Les coefficients en cours sont dans meta.json (clv_factors).
 - Relevé complet de l'après-midi : vers 16h30, si le budget du mois le permet (même règle que pour garder le relevé du matin jusqu'à la fin du mois), le robot refait un relevé The Odds API complet (1N2 Unibet et cotes de buts PMU, environ 14 crédits). Sinon, il se contente du 1N2 via OddsPapi comme avant.
+- Hockey NHL : vainqueur du match, prolongation et tirs au but compris (1 crédit The Odds API par jour). Chance = moyenne des cotes françaises sans marge ; cote Unibet réelle quand elle existe, sinon estimée (marge Unibet mesurée : 13,3 %). Direct et résultats par ESPN, comme la NBA. Handball : pas de cote Unibet chez The Odds API (seulement Betclic et Winamax, Bundesliga allemande), donc pas ajouté.
 - Onglet Matchs plus compact : équipes sur une ligne, la date n'est plus répétée sur chaque match, les matchs commencés sont masqués.
 - Onglet Modèle : le résumé « En bref » est raccourci.
 

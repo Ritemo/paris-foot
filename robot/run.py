@@ -298,7 +298,8 @@ def extract(e):
 # Chances : cotes peu margees (DraftKings via ESPN pour la NBA, moyenne des bookmakers FR pour le tennis), marge retiree.
 # Cote Unibet : la vraie quand The Odds API la donne (vainqueur), sinon estimee avec la marge habituelle d'unibet.fr,
 # repartie comme le fait le bookmaker (davantage sur l'outsider : methode « puissance »).
-FR_OVERROUND = {"basket": 1.139, "tennis": 1.144}   # mesure du 12/11/2026 : 12,2 % et 12,6 % de marge Unibet
+OTHER_SPORTS = ("basket", "hockey", "tennis")
+FR_OVERROUND = {"basket": 1.139, "tennis": 1.144, "hockey": 1.133}   # marges Unibet mesurees : NBA 12,2 %, tennis 12,6 % (12/11), NHL 13,3 % (13/12)
 OTHER_MAX_TOURNAMENTS = 2                           # tennis : 1 credit par tournoi et par releve
 
 
@@ -410,6 +411,36 @@ def nba_unibet():
     return out
 
 
+def nhl_matches(horizon):
+    """Hockey NHL : vainqueur du match, prolongation et tirs au but compris (1 credit). Chance = moyenne des cotes
+    francaises sans marge ; cote Unibet reelle quand elle existe, sinon estimee."""
+    if (credits["remaining"] or 0) < CREDIT_FLOOR_TOTALS:
+        return []
+    out = []
+    for e in odds_api("/sports/icehockey_nhl/odds", regions="fr", markets="h2h", oddsFormat="decimal", includeLinks="true"):
+        if not (NOW.isoformat() < e["commence_time"] < horizon.isoformat()):
+            continue
+        h, a = e["home_team"], e["away_team"]
+        prs, ub, link = [], None, None
+        for b in e.get("bookmakers", []):
+            o = {y["name"]: y["price"] for y in b["markets"][0]["outcomes"]}
+            if h in o and a in o:
+                prs.append(fair([o[h], o[a]]))
+                if b["key"] == "unibet_fr":
+                    ub, link = (o[h], o[a]), b.get("link")
+        if not prs:
+            continue
+        pf = [sum(q[0] for q in prs) / len(prs), sum(q[1] for q in prs) / len(prs)]
+        est = fr_estimate(pf, FR_OVERROUND["hockey"])
+        lab = " (prolongation et tirs au but compris)"
+        sel = [_sel("1", f"Victoire {h}{lab}", ub[0] if ub else est[0], "unibet" if ub else "estimee", pf[0]),
+               _sel("2", f"Victoire {a}{lab}", ub[1] if ub else est[1], "unibet" if ub else "estimee", pf[1])]
+        sel = [s_ for s_ in sel if 0.03 < s_["p"] < 0.97 and s_["odds"] >= 1.04]
+        out.append(dict(id=f"nhl-{e['id']}", sport="hockey", league="NHL", div="NHL", kickoff=e["commence_time"],
+                        day=paris_day(e["commence_time"]), home=h, away=a, fd_home=None, fd_away=None, sel=sel, link=link, odds_at=NOW.isoformat()))
+    return out
+
+
 def tennis_matches(horizon):
     """Tournois ATP / WTA en cours : vainqueur du match (1 credit par tournoi)."""
     try:
@@ -484,7 +515,7 @@ def other_journal(matches=None):
     limit = (NOW - timedelta(days=400)).isoformat()
     j["items"] = items = {k: v for k, v in items.items() if v["kickoff"] > limit}
     summ = {}
-    for sport in ("basket", "tennis"):
+    for sport in OTHER_SPORTS:
         done = [v for v in items.values() if v["sport"] == sport and "won" in v]
         if not done:
             continue
@@ -503,7 +534,7 @@ def other_journal(matches=None):
 def other_sports(prev_matches, horizon, paid):
     """NBA et tennis. paid=False : on reprend les matchs du releve precedent (aucun credit)."""
     if not paid or (credits["remaining"] or 0) < CREDIT_FLOOR_TOTALS:
-        keep = [m for m in prev_matches if m.get("sport") in ("basket", "tennis") and m["kickoff"] > NOW.isoformat()]
+        keep = [m for m in prev_matches if m.get("sport") in OTHER_SPORTS and m["kickoff"] > NOW.isoformat()]
         if NOW.astimezone(PARIS).hour < NBA_EVENING_HOUR or not any(m.get("div") == "NBA" for m in keep):
             return keep
         # le soir : cotes NBA reactualisees gratuitement (ESPN). Les cotes Unibet du vainqueur relevees le matin sont gardees,
@@ -529,6 +560,10 @@ def other_sports(prev_matches, horizon, paid):
         out += nba_matches(horizon, nba_unibet())
     except Exception as e:
         print("nba", e, file=sys.stderr)
+    try:
+        out += nhl_matches(horizon)
+    except Exception as e:
+        print("nhl", e, file=sys.stderr)
     try:
         out += tennis_matches(horizon)
     except Exception as e:
@@ -811,7 +846,7 @@ def update_logos(history, today_data):
     return True
 
 
-ESPN_OTHER = {"NBA": "basketball/nba", "ATP": "tennis/atp", "WTA": "tennis/wta"}
+ESPN_OTHER = {"NBA": "basketball/nba", "NHL": "hockey/nhl", "ATP": "tennis/atp", "WTA": "tennis/wta"}
 
 
 def _board(path, d, boards):
@@ -1501,7 +1536,7 @@ def check_names(matches, meta):
         if not NOW < k < NOW + timedelta(hours=24):
             continue
         div = m.get("div")
-        path = ESPN_OTHER.get(div) if div == "NBA" else (f"soccer/{ESPN_LEAGUE[div]}" if div in ESPN_LEAGUE else None)
+        path = ESPN_OTHER.get(div) if div in ("NBA", "NHL") else (f"soccer/{ESPN_LEAGUE[div]}" if div in ESPN_LEAGUE else None)
         if not path:
             continue   # tennis : le programme ESPN n'est connu que le jour meme, trop de fausses alertes
         found = False
@@ -1584,7 +1619,7 @@ def find_score_fd(fd, l):
     return None
 
 
-VOID_AFTER = {"tennis": timedelta(hours=36), "basket": timedelta(hours=36), "foot": timedelta(hours=72)}
+VOID_AFTER = {"tennis": timedelta(hours=36), "basket": timedelta(hours=36), "hockey": timedelta(hours=36), "foot": timedelta(hours=72)}
 
 
 def settle(history, fd, api_scores, espn=None):
@@ -1918,7 +1953,7 @@ def main():
     paid = meta.get("other_day") != today.isoformat()
     matches += other_sports(prev, horizon, paid=paid)
     try:
-        other_journal([m for m in matches if m.get("sport") in ("basket", "tennis")])
+        other_journal([m for m in matches if m.get("sport") in OTHER_SPORTS])
     except Exception as e:
         print("journal nba tennis", e, file=sys.stderr)
     try:

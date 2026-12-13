@@ -2,9 +2,9 @@
 const ESPN_LEAGUE = { "Ligue 1": "fra.1", "Premier League": "eng.1", "Liga": "esp.1", "Serie A": "ita.1", "Bundesliga": "ger.1",
   "Ligue des champions": "uefa.champions", "Ligue Europa": "uefa.europa" };
 // NBA et tennis : tableaux ESPN par sport
-const ESPN_OTHER = { NBA: "basketball/nba", ATP: "tennis/atp", WTA: "tennis/wta" };
-const sportOf = (l) => l.sport || (l.div === "NBA" ? "basket" : l.div === "ATP" || l.div === "WTA" ? "tennis" : "foot");
-const UNIT = { foot: ["but", "buts"], basket: ["point", "points"], tennis: ["set", "sets"] };
+const ESPN_OTHER = { NBA: "basketball/nba", NHL: "hockey/nhl", ATP: "tennis/atp", WTA: "tennis/wta" };
+const sportOf = (l) => l.sport || (l.div === "NBA" ? "basket" : l.div === "NHL" ? "hockey" : l.div === "ATP" || l.div === "WTA" ? "tennis" : "foot");
+const UNIT = { foot: ["but", "buts"], basket: ["point", "points"], hockey: ["but", "buts"], tennis: ["set", "sets"] };
 const unit = (l, n) => UNIT[sportOf(l)][n > 1 ? 1 : 0];
 const espnPath = (l) => ESPN_OTHER[l.div] || (ESPN_LEAGUE[l.league] ? `soccer/${ESPN_LEAGUE[l.league]}` : null);
 let LIVE = {};            // match_id -> { h, a, state: "pre" | "in" | "post", clock }
@@ -41,7 +41,7 @@ function liveWindow(legs) {
   const now = Date.now();
   return legs.some((l) => {
     const k = new Date(l.kickoff).getTime();
-    const dur = { foot: 150, basket: 190, tennis: 300 }[sportOf(l)];
+    const dur = { foot: 150, basket: 190, hockey: 200, tennis: 300 }[sportOf(l)];
     return (now > k - 15 * 6e4 && now < k + dur * 6e4) || (l.played && now > k + 105 * 6e4 && now < k + 4 * 864e5);
   });
 }
@@ -54,7 +54,7 @@ async function refreshLive() {
     const p = espnPath(l);
     if (!p) continue;
     wanted.add(`${p}|${ymd(l.kickoff)}`);
-    if (sportOf(l) === "basket") wanted.add(`${p}|${ymd(new Date(new Date(l.kickoff).getTime() - 12 * 36e5).toISOString())}`);   // date américaine
+    if (sportOf(l) === "basket" || sportOf(l) === "hockey") wanted.add(`${p}|${ymd(new Date(new Date(l.kickoff).getTime() - 12 * 36e5).toISOString())}`);   // date américaine
   }
   try {
     const boards = await Promise.all([...wanted].map(async (k) => {

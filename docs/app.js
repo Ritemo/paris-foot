@@ -1,8 +1,22 @@
 /* Combinés Foot : tickets du robot et suivi des paris joués (enregistrés sur le téléphone). */
+/* stockage local avec mémoire : on ne relit (JSON.parse) une clé que si son contenu a changé.
+   Avant, chaque affichage relisait des centaines de fois tes paris et tes cotes : l'appli ramait. */
+let LSV = 0;   // version : change à chaque écriture, sert à invalider les calculs mémorisés
+const LS_MEM = new Map();
 const LS = {
-  get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
+  get(k, d) {
+    try {
+      const raw = localStorage.getItem(k);
+      const m = LS_MEM.get(k);
+      if (m && m.raw === raw) return m.val ?? d;
+      const val = JSON.parse(raw);
+      LS_MEM.set(k, { raw, val });
+      return val ?? d;
+    } catch { return d; }
+  },
+  set(k, v) { LSV++; LS_MEM.delete(k); try { localStorage.setItem(k, JSON.stringify(v)); } catch {} },
 };
+addEventListener("storage", () => { LSV++; LS_MEM.clear(); });
 let today = null, hist = null, meta = null, model = null, other = null, closing = null, freshStamp = null, LOGOS = {};
 const overrides = () => LS.get("pf_overrides", {});
 const bets = () => LS.get("pf_bets", {});
@@ -76,7 +90,15 @@ function setSelOdds(l, v) {
   if (v) all[selKey(l)] = { v, t: Date.now() }; else delete all[selKey(l)];
   LS.set("pf_sel_odds", all);
 }
+const COMBO_MEM = new WeakMap();   // combo(c) mémorisé tant que rien ne change (réglages, cotes saisies, paris)
 function combo(c) {
+  const key = LSV, m = COMBO_MEM.get(c);
+  if (m && m.key === key) return m.val;
+  const val = comboCalc(c);
+  COMBO_MEM.set(c, { key, val });
+  return val;
+}
+function comboCalc(c) {
   let odds = 1, ev = 1;
   c.legs.forEach((l, i) => { const o = legOdds(c, i); odds *= o; ev *= l.p * o; });
   const cost = 1 - ev;

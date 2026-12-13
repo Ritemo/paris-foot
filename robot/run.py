@@ -1779,6 +1779,7 @@ def odds_due(meta):
     return False
 
 
+PM_REFRESH_HOURS = (16, 18)   # fenetre du releve complet de l'apres-midi (heure de Paris)
 RUN_COST = 14  # credits d'un passage avec cotes (environ 10 a 12 pour le foot, plus 1 a 3 le matin pour NBA et tennis)
 
 
@@ -1893,6 +1894,13 @@ def main():
     #    Releves suivants (16h30, ballon) ou credits trop bas : cotes Unibet 1N2 actualisees par OddsPapi, sans credit.
     light = bool(OP_KEY) and (meta.get("full_day") == today.isoformat()
                               or (credits["remaining"] is not None and credits["remaining"] < CREDIT_FLOOR_ODDS))
+    # 16h30 : si le budget du mois le permet, second releve complet (1N2 Unibet ET cotes de buts PMU a jour)
+    hp = NOW.astimezone(PARIS).hour
+    if light and PM_REFRESH_HOURS[0] <= hp < PM_REFRESH_HOURS[1] and meta.get("pm_day") != today.isoformat() \
+            and (credits["remaining"] or 0) >= CREDIT_FLOOR_TOTALS and afternoon_affordable(meta, NOW.astimezone(PARIS)):
+        light = False
+        meta["pm_day"] = today.isoformat()
+        print("releve complet de l'apres-midi (cotes de buts actualisees)")
     events = fetch_odds([] if light else needed, cache)
     if light:
         try:

@@ -2205,7 +2205,8 @@
    "home": "Ottawa Senators",
    "away": "Buffalo Sabres",
    "p": 0.6176,
-   "odds": 1.86
+   "odds": 1.86,
+   "won": false
   },
   "nhl-c4649c4ee56efffa22f0aad2beac71dc": {
    "sport": "hockey",
@@ -2277,6 +2278,18 @@
     }
    ]
   },
+  "hockey": {
+   "n": 1,
+   "brier": 0.3814,
+   "fav": 0.0,
+   "bins": [
+    {
+     "p": 0.618,
+     "f": 0.0,
+     "n": 1
+    }
+   ]
+  },
   "tennis": {
    "n": 19,
    "brier": 0.1387,
@@ -2305,5 +2318,5 @@
    ]
   }
  },
- "updated": "2026-12-14T21:45:43.607138+00:00"
+ "updated": "2026-12-14T22:01:06.657879+00:00"
 }

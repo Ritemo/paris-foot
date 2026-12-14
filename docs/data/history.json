@@ -489,7 +489,9 @@
      "odds": 1.7,
      "src": "unibet",
      "p": 0.5245,
-     "ev": -0.1084
+     "ev": -0.1084,
+     "score": "2-0",
+     "won": false
     },
     {
      "match_id": "782e788027c3b83404872cc28710d661",
@@ -519,9 +521,10 @@
    "cost": 0.2067,
    "stars": 2,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-13T06:31:03.320980+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-14T22:01:06.657879+00:00"
   },
   {
    "id": "2026-12-14|3687b7421ae896a7d4f204ac3a424207:2|69e8360e54f526b39c6a48eb5082592d:1",
@@ -564,7 +567,9 @@
      "odds": 1.73,
      "src": "unibet",
      "p": 0.5248,
-     "ev": -0.0921
+     "ev": -0.0921,
+     "score": "2-0",
+     "won": false
     }
    ],
    "odds": 2.35,
@@ -656,7 +661,9 @@
      "p": 0.6205,
      "ev": -0.1189,
      "raw_odds": 1.44,
-     "adj": 0.984
+     "adj": 0.984,
+     "score": "1-1",
+     "won": true
     },
     {
      "match_id": "782e788027c3b83404872cc28710d661",
@@ -686,8 +693,9 @@
    "cost": 0.2504,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-14T06:31:06.013992+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-14T06:31:06.013992+00:00",
+   "settled_at": "2026-12-14T22:01:06.657879+00:00"
   },
   {
    "id": "2026-12-13|nba-401910092:1|nba-401910096:2",
@@ -21607,13 +21615,13 @@
   }
  ],
  "bilan": {
-  "n": 149,
-  "gagnes": 50,
+  "n": 150,
+  "gagnes": 51,
   "x2": {
-   "n": 132,
-   "gagnes": 47,
+   "n": 133,
+   "gagnes": 48,
    "reussite_annoncee": 0.357,
-   "bilan": -67.18
+   "bilan": -64.8
   },
   "x3": {
    "n": 17,
@@ -21627,12 +21635,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -19
   },
-  "reussite_reelle": 0.336,
+  "reussite_reelle": 0.34,
   "reussite_annoncee": 0.352,
-  "bilan_2eur": -59.7,
-  "mise_2eur": 298,
-  "bilan_mise_suggeree": -88.98,
-  "mise_suggeree_totale": 382
+  "bilan_2eur": -57.32,
+  "mise_2eur": 300,
+  "bilan_mise_suggeree": -86.6,
+  "mise_suggeree_totale": 384
  },
- "updated": "2026-12-14T21:45:43.607138+00:00"
+ "updated": "2026-12-14T22:01:06.657879+00:00"
 }

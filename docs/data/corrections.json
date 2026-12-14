@@ -412,27 +412,77 @@
    "key": "foot|dc|estimee",
    "est": 1.26,
    "real": 1.27
+  },
+  {
+   "id": "vhxKZBTbQQVA",
+   "t": 1797201124,
+   "key": "basket|1n2|estimee",
+   "est": 1.32,
+   "real": 1.37
+  },
+  {
+   "id": "dUiDbDtfu9RZ",
+   "t": 1797201162,
+   "key": "basket|autre|estimee",
+   "est": 1.73,
+   "real": 1.7
+  },
+  {
+   "id": "gv0ortwbrM5N",
+   "t": 1797201184,
+   "key": "basket|autre|estimee",
+   "est": 1.86,
+   "real": 1.85
+  },
+  {
+   "id": "tR5YLy2wsohr",
+   "t": 1797201231,
+   "key": "basket|autre|estimee",
+   "est": 1.73,
+   "real": 1.7
+  },
+  {
+   "id": "YVBgWCr6Q1tq",
+   "t": 1797201378,
+   "key": "foot|dc|estimee",
+   "est": 1.93,
+   "real": 1.8
+  },
+  {
+   "id": "EvunqWeEAkV8",
+   "t": 1797201923,
+   "key": "foot|total|estimee",
+   "est": 1.42,
+   "real": 1.36
+  },
+  {
+   "id": "IwCcnWPIqu1a",
+   "t": 1797201954,
+   "key": "foot|hcp|estimee",
+   "est": 2.22,
+   "real": 1.92
   }
  ],
  "adj": {
   "basket|total|estimee": 0.966,
   "foot|total|pmu": 0.958,
-  "foot|hcp|estimee": 0.986,
-  "foot|total|estimee": 0.985,
+  "foot|hcp|estimee": 0.983,
+  "foot|total|estimee": 0.977,
   "foot|btts|estimee": 0.955,
-  "foot|dc|estimee": 0.984
+  "foot|dc|estimee": 0.984,
+  "basket|autre|estimee": 0.995
  },
  "counts": {
-  "basket|1n2|estimee": 1,
+  "basket|1n2|estimee": 2,
   "basket|total|estimee": 5,
   "basket|hcpts|estimee": 2,
   "foot|total|pmu": 8,
-  "foot|hcp|estimee": 5,
-  "foot|total|estimee": 8,
+  "foot|hcp|estimee": 6,
+  "foot|total|estimee": 9,
   "foot|total|netbet": 1,
   "foot|btts|estimee": 8,
-  "foot|dc|estimee": 18,
-  "basket|autre|estimee": 2,
+  "foot|dc|estimee": 19,
+  "basket|autre|estimee": 5,
   "foot|1n2|betclic": 1
  }
 }

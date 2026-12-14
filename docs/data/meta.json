@@ -21,7 +21,7 @@
   "Ligue des champions",
   "Ligue Europa"
  ],
- "last_results_run": "2026-12-14T00:45:48.542866+00:00",
+ "last_results_run": "2026-12-14T03:01:18.108554+00:00",
  "last_odds_run": "2026-12-13T18:31:05.765470+00:00",
  "played": {
   "2026-12-05|378d4432ce400c83859123281c1189de:1|550c0c298df8a95f8c64eba817ec8f55:1": {
@@ -551,7 +551,9 @@
       "odds": 1.32,
       "src": "estimee",
       "p": 0.7071,
-      "ev": -0.0666
+      "ev": -0.0666,
+      "score": "111-106",
+      "won": true
      },
      {
       "match_id": "nba-401910101",

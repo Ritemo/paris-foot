@@ -57,7 +57,9 @@
      "odds": 1.26,
      "src": "unibet",
      "p": 0.7346,
-     "ev": -0.0744
+     "ev": -0.0744,
+     "score": "106-108",
+     "won": false
     }
    ],
    "odds": 2.16,
@@ -65,9 +67,10 @@
    "cost": 0.179,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-14T06:31:06.013992+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-15T02:45:49.734140+00:00"
   },
   {
    "id": "2026-12-15|nba-401910108:2|nba-401910109:1|nba-401910114:1",
@@ -159,7 +162,9 @@
      "odds": 1.26,
      "src": "unibet",
      "p": 0.7438,
-     "ev": -0.0628
+     "ev": -0.0628,
+     "score": "106-108",
+     "won": false
     },
     {
      "match_id": "nba-401910114",
@@ -203,8 +208,9 @@
    "cost": 0.1868,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-14T18:31:00.406260+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-14T18:31:00.406260+00:00",
+   "settled_at": "2026-12-15T02:45:49.734140+00:00"
   },
   {
    "id": "2026-12-15|nba-401910104:1|nba-401910111:1",
@@ -227,7 +233,9 @@
      "odds": 1.94,
      "src": "unibet",
      "p": 0.4748,
-     "ev": -0.0788
+     "ev": -0.0788,
+     "score": "110-99",
+     "won": true
     },
     {
      "match_id": "nba-401910111",
@@ -21615,7 +21623,7 @@
   }
  ],
  "bilan": {
-  "n": 150,
+  "n": 151,
   "gagnes": 51,
   "x2": {
    "n": 133,
@@ -21624,10 +21632,10 @@
    "bilan": -64.8
   },
   "x3": {
-   "n": 17,
+   "n": 18,
    "gagnes": 3,
-   "reussite_annoncee": 0.312,
-   "bilan": -21.8
+   "reussite_annoncee": 0.315,
+   "bilan": -24.8
   },
   "folie": {
    "n": 19,
@@ -21635,12 +21643,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -19
   },
-  "reussite_reelle": 0.34,
+  "reussite_reelle": 0.338,
   "reussite_annoncee": 0.352,
-  "bilan_2eur": -57.32,
-  "mise_2eur": 300,
-  "bilan_mise_suggeree": -86.6,
-  "mise_suggeree_totale": 384
+  "bilan_2eur": -59.32,
+  "mise_2eur": 302,
+  "bilan_mise_suggeree": -89.6,
+  "mise_suggeree_totale": 387
  },
- "updated": "2026-12-14T22:01:06.657879+00:00"
+ "updated": "2026-12-15T02:45:49.734140+00:00"
 }

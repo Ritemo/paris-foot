@@ -2284,7 +2284,8 @@
    "home": "Boston Bruins",
    "away": "Florida Panthers",
    "p": 0.5008,
-   "odds": 2.4
+   "odds": 2.4,
+   "won": true
   },
   "nhl-18590d9ee1c5a859dfbbdd91312f400b": {
    "sport": "hockey",
@@ -2293,7 +2294,8 @@
    "home": "Buffalo Sabres",
    "away": "Calgary Flames",
    "p": 0.5914,
-   "odds": 1.98
+   "odds": 1.98,
+   "won": true
   },
   "nhl-604c77befce2ad3d059baeb4e53a3f6a": {
    "sport": "hockey",
@@ -2322,7 +2324,8 @@
    "home": "Pittsburgh Penguins",
    "away": "Tampa Bay Lightning",
    "p": 0.4569,
-   "odds": 2.55
+   "odds": 2.55,
+   "won": true
   },
   "nhl-6a4e48c120817203a59cedb74fbf37ff": {
    "sport": "hockey",
@@ -2413,9 +2416,9 @@
    ]
   },
   "hockey": {
-   "n": 7,
-   "brier": 0.2753,
-   "fav": 0.429,
+   "n": 10,
+   "brier": 0.2638,
+   "fav": 0.5,
    "bins": [
     {
      "p": 0.303,
@@ -2423,9 +2426,9 @@
      "n": 1
     },
     {
-     "p": 0.512,
-     "f": 0.667,
-     "n": 3
+     "p": 0.514,
+     "f": 0.833,
+     "n": 6
     },
     {
      "p": 0.655,
@@ -2462,5 +2465,5 @@
    ]
   }
  },
- "updated": "2026-12-16T02:45:48.173130+00:00"
+ "updated": "2026-12-16T02:58:09.073641+00:00"
 }

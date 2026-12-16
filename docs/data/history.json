@@ -98,7 +98,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-16T06:31:10.591363+00:00"
+   "proposed_at": "2026-12-16T06:31:10.591363+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-17|nhl-7271b9962406c9e10dd72674d962e942:1|nhl-a49a0cb4d2d6fcae0b51bc1552a1bd5b:1",
@@ -149,6 +150,56 @@
    "stake": 4,
    "status": "en attente",
    "proposed_at": "2026-12-16T06:31:10.591363+00:00"
+  },
+  {
+   "id": "2026-12-17|nba-401910118:1|nba-401910119:1",
+   "day": "2026-12-17",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910119",
+     "league": "NBA",
+     "kickoff": "2026-12-17T00:00:00Z",
+     "home": "Detroit Pistons",
+     "away": "Phoenix Suns",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401897/det-pistons-vs-phx-suns",
+     "market": "1",
+     "label": "Victoire Detroit Pistons",
+     "odds": 1.46,
+     "src": "unibet",
+     "p": 0.6419,
+     "ev": -0.0628
+    },
+    {
+     "match_id": "nba-401910118",
+     "league": "NBA",
+     "kickoff": "2026-12-17T00:00:00Z",
+     "home": "Charlotte Hornets",
+     "away": "LA Clippers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": null,
+     "market": "1",
+     "label": "Victoire Charlotte Hornets",
+     "odds": 1.53,
+     "src": "estimee",
+     "p": 0.5912,
+     "ev": -0.0955
+    }
+   ],
+   "odds": 2.23,
+   "p": 0.3795,
+   "cost": 0.1523,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-16T18:31:07.697849+00:00"
   },
   {
    "id": "2026-12-16|nba-401910115:2|nba-401910116:2",
@@ -21993,5 +22044,5 @@
   "bilan_mise_suggeree": -92.26,
   "mise_suggeree_totale": 402
  },
- "updated": "2026-12-16T15:31:05.543271+00:00"
+ "updated": "2026-12-16T18:31:07.697849+00:00"
 }

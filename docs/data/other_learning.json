@@ -2302,7 +2302,8 @@
    "home": "Columbus Blue Jackets",
    "away": "Carolina Hurricanes",
    "p": 0.3026,
-   "odds": 3.85
+   "odds": 3.85,
+   "won": false
   },
   "nhl-163f3d9c74e7bf5c3fdb08bbd93ce315": {
    "sport": "hockey",
@@ -2311,7 +2312,8 @@
    "home": "New Jersey Devils",
    "away": "New York Rangers",
    "p": 0.6768,
-   "odds": 1.68
+   "odds": 1.68,
+   "won": false
   },
   "nhl-9374d22f89ae34b8218d8c85399c96bf": {
    "sport": "hockey",
@@ -2411,19 +2413,24 @@
    ]
   },
   "hockey": {
-   "n": 5,
-   "brier": 0.2755,
-   "fav": 0.4,
+   "n": 7,
+   "brier": 0.2753,
+   "fav": 0.429,
    "bins": [
+    {
+     "p": 0.303,
+     "f": 0.0,
+     "n": 1
+    },
     {
      "p": 0.512,
      "f": 0.667,
      "n": 3
     },
     {
-     "p": 0.644,
-     "f": 0.5,
-     "n": 2
+     "p": 0.655,
+     "f": 0.333,
+     "n": 3
     }
    ]
   },
@@ -2455,5 +2462,5 @@
    ]
   }
  },
- "updated": "2026-12-16T02:31:02.638911+00:00"
+ "updated": "2026-12-16T02:45:48.173130+00:00"
 }

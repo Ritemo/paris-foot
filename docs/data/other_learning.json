@@ -2558,6 +2558,105 @@
    "p": 0.6808,
    "odds": 1.66,
    "won": false
+  },
+  "nba-401910130": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-18T00:00:00Z",
+   "home": "Indiana Pacers",
+   "away": "Portland Trail Blazers",
+   "p": 0.4684,
+   "odds": 1.98
+  },
+  "nba-401910131": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-18T00:00:00Z",
+   "home": "Philadelphia 76ers",
+   "away": "Dallas Mavericks",
+   "p": 0.7256,
+   "odds": 1.31
+  },
+  "nba-401910132": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-18T02:00:00Z",
+   "home": "Denver Nuggets",
+   "away": "Atlanta Hawks",
+   "p": 0.6296,
+   "odds": 1.45
+  },
+  "nhl-3b3e455113b3bc8dc82fb33d50601d10": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:00:00Z",
+   "home": "Tampa Bay Lightning",
+   "away": "Calgary Flames",
+   "p": 0.6839,
+   "odds": 1.67
+  },
+  "nhl-bda63b60d7d323a16cece54a23287ede": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:10:00Z",
+   "home": "Boston Bruins",
+   "away": "St Louis Blues",
+   "p": 0.5406,
+   "odds": 2.15
+  },
+  "nhl-f36d84cfb242735cb3fb2b8cdf3befea": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:10:00Z",
+   "home": "Columbus Blue Jackets",
+   "away": "Seattle Kraken",
+   "p": 0.6132,
+   "odds": 1.88
+  },
+  "nhl-1ff4f5e390985f6c07a0829fa5ff616e": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:10:00Z",
+   "home": "Washington Capitals",
+   "away": "Detroit Red Wings",
+   "p": 0.6421,
+   "odds": 1.79
+  },
+  "nhl-9f389d3b654443ab556f79e892f6ae37": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:10:00Z",
+   "home": "Pittsburgh Penguins",
+   "away": "Los Angeles Kings",
+   "p": 0.5328,
+   "odds": 2.2
+  },
+  "nhl-c6153628c4406ad7018a23bf1708dc15": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T00:40:00Z",
+   "home": "New Jersey Devils",
+   "away": "Toronto Maple Leafs",
+   "p": 0.6732,
+   "odds": 1.7
+  },
+  "nhl-3c423eb32849c807946625f1a425c92f": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T01:10:00Z",
+   "home": "Edmonton Oilers",
+   "away": "Dallas Stars",
+   "p": 0.4942,
+   "odds": 2.4
+  },
+  "nhl-3bf64a67ae15fbffa53486b06dcd0ffc": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-18T02:10:00Z",
+   "home": "Utah Mammoth",
+   "away": "Carolina Hurricanes",
+   "p": 0.3598,
+   "odds": 3.2
   }
  },
  "summary": {
@@ -2643,5 +2742,5 @@
    ]
   }
  },
- "updated": "2026-12-17T06:15:52.230092+00:00"
+ "updated": "2026-12-17T06:31:03.140222+00:00"
 }

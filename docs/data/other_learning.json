@@ -2415,7 +2415,8 @@
    "home": "Detroit Pistons",
    "away": "Phoenix Suns",
    "p": 0.6348,
-   "odds": 1.46
+   "odds": 1.46,
+   "won": false
   },
   "nba-401910120": {
    "sport": "basket",
@@ -2424,7 +2425,8 @@
    "home": "Indiana Pacers",
    "away": "Golden State Warriors",
    "p": 0.5252,
-   "odds": 1.75
+   "odds": 1.75,
+   "won": true
   },
   "nba-401910121": {
    "sport": "basket",
@@ -2433,7 +2435,8 @@
    "home": "Orlando Magic",
    "away": "Cleveland Cavaliers",
    "p": 0.5918,
-   "odds": 1.59
+   "odds": 1.59,
+   "won": false
   },
   "nba-401910122": {
    "sport": "basket",
@@ -2546,9 +2549,9 @@
  },
  "summary": {
   "basket": {
-   "n": 204,
-   "brier": 0.2273,
-   "fav": 0.642,
+   "n": 207,
+   "brier": 0.2288,
+   "fav": 0.638,
    "bins": [
     {
      "p": 0.159,
@@ -2561,14 +2564,14 @@
      "n": 50
     },
     {
-     "p": 0.508,
-     "f": 0.465,
-     "n": 71
+     "p": 0.509,
+     "f": 0.466,
+     "n": 73
     },
     {
-     "p": 0.707,
-     "f": 0.617,
-     "n": 60
+     "p": 0.706,
+     "f": 0.607,
+     "n": 61
     },
     {
      "p": 0.846,
@@ -2627,5 +2630,5 @@
    ]
   }
  },
- "updated": "2026-12-17T02:15:42.633656+00:00"
+ "updated": "2026-12-17T02:30:59.605467+00:00"
 }

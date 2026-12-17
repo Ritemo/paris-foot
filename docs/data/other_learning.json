@@ -2535,7 +2535,8 @@
    "home": "Anaheim Ducks",
    "away": "Vancouver Canucks",
    "p": 0.7202,
-   "odds": 1.55
+   "odds": 1.55,
+   "won": true
   },
   "nhl-7271b9962406c9e10dd72674d962e942": {
    "sport": "hockey",
@@ -2544,7 +2545,8 @@
    "home": "Colorado Avalanche",
    "away": "New York Islanders",
    "p": 0.7066,
-   "odds": 1.59
+   "odds": 1.59,
+   "won": true
   },
   "nhl-8c681e403be2a64a5d683474c05c3487": {
    "sport": "hockey",
@@ -2590,9 +2592,9 @@
    ]
   },
   "hockey": {
-   "n": 17,
-   "brier": 0.265,
-   "fav": 0.471,
+   "n": 19,
+   "brier": 0.2458,
+   "fav": 0.526,
    "bins": [
     {
      "p": 0.303,
@@ -2605,9 +2607,9 @@
      "n": 11
     },
     {
-     "p": 0.649,
-     "f": 0.4,
-     "n": 5
+     "p": 0.668,
+     "f": 0.571,
+     "n": 7
     }
    ]
   },
@@ -2639,5 +2641,5 @@
    ]
   }
  },
- "updated": "2026-12-17T04:45:51.454766+00:00"
+ "updated": "2026-12-17T05:01:16.218060+00:00"
 }

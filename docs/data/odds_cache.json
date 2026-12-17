@@ -10,22 +10,22 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396270/frosinone-vs-lazio-rome",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
         "name": "Frosinone",
-        "price": 2.75,
+        "price": 2.8,
         "link": null
        },
        {
         "name": "Lazio",
-        "price": 2.1,
+        "price": 2.05,
         "link": null
        },
        {
@@ -40,12 +40,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945492",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -60,7 +60,7 @@
        },
        {
         "name": "Draw",
-        "price": 3.8,
+        "price": 3.85,
         "link": null
        }
       ]
@@ -70,27 +70,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/frosinone-lazio-m1300879466594304",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
         "name": "Frosinone",
-        "price": 2.82,
+        "price": 2.9,
         "link": null
        },
        {
         "name": "Lazio",
-        "price": 2.15,
+        "price": 2.1,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.85,
+        "price": 3.88,
         "link": null
        }
       ]
@@ -100,22 +100,22 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911627",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Frosinone",
-        "price": 2.63,
+        "price": 2.75,
         "link": null
        },
        {
         "name": "Lazio",
-        "price": 2.1,
+        "price": 2.02,
         "link": null
        },
        {
@@ -127,18 +127,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.77,
+        "price": 1.75,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.79,
+        "price": 1.81,
         "point": 3.5,
         "link": null
        }
@@ -149,22 +149,22 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546998-frosinone-lazio-rome",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
         "name": "Frosinone",
-        "price": 2.75,
+        "price": 2.8,
         "link": null
        },
        {
         "name": "Lazio",
-        "price": 2.1,
+        "price": 2.07,
         "link": null
        },
        {
@@ -176,7 +176,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -187,7 +187,7 @@
        },
        {
         "name": "Under",
-        "price": 1.75,
+        "price": 1.77,
         "point": 3.5,
         "link": null
        }
@@ -197,8 +197,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "2d1953b6e59e78fc4fa48b33501f0ed4": {
   "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -211,27 +211,27 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
         "name": "Inter Milan",
-        "price": 1.24,
+        "price": 1.23,
         "link": null
        },
        {
         "name": "Lecce",
-        "price": 8.0,
+        "price": 8.1,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 5.6,
+        "price": 5.7,
         "link": null
        }
       ]
@@ -241,12 +241,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/lecce-inter-milan-m1300879001014272",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -271,12 +271,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945496",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -301,12 +301,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911633",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -321,19 +321,68 @@
        },
        {
         "name": "Draw",
-        "price": 5.25,
+        "price": 5.2,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.88,
+        "price": 1.85,
+        "point": 3.5,
+        "link": null
+       },
+       {
+        "name": "Under",
+        "price": 1.71,
+        "point": 3.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "netbet_fr",
+    "title": "NetBet",
+    "last_update": "2026-12-17T15:31:10Z",
+    "link": "https://www.netbet.fr/evenement/12547003-lecce-inter-milan",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-17T15:31:10Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Inter Milan",
+        "price": 1.22,
+        "link": null
+       },
+       {
+        "name": "Lecce",
+        "price": 8.5,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.7,
+        "link": null
+       }
+      ]
+     },
+     {
+      "key": "totals",
+      "last_update": "2026-12-17T15:31:10Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Over",
+        "price": 1.8,
         "point": 3.5,
         "link": null
        },
@@ -346,60 +395,11 @@
       ]
      }
     ]
-   },
-   {
-    "key": "netbet_fr",
-    "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
-    "link": "https://www.netbet.fr/evenement/12547003-lecce-inter-milan",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Inter Milan",
-        "price": 1.23,
-        "link": null
-       },
-       {
-        "name": "Lecce",
-        "price": 8.25,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 5.7,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 1.8,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.65,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "b857ec611e5bcede079ed808e01ddc22": {
   "id": "b857ec611e5bcede079ed808e01ddc22",
@@ -412,12 +412,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404614/sassuolo-vs-parme",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -442,12 +442,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945502",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -472,27 +472,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/sassuolo-parme-m1300879722446848",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
         "name": "Parma",
-        "price": 3.98,
+        "price": 4.05,
         "link": null
        },
        {
         "name": "Sassuolo",
-        "price": 1.77,
+        "price": 1.81,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.53,
+        "price": 3.58,
         "link": null
        }
       ]
@@ -502,12 +502,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911526",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -529,7 +529,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -551,12 +551,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546997-sassuolo-parme",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -578,7 +578,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -599,8 +599,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "63ec986b44f57f7b3ac8236fcb1f5436": {
   "id": "63ec986b44f57f7b3ac8236fcb1f5436",
@@ -613,12 +613,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404615/milan-ac-vs-como-1907",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -643,12 +643,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/milan-ac-côme-m1300879128920064",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -673,12 +673,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945498",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -693,7 +693,7 @@
        },
        {
         "name": "Draw",
-        "price": 3.4,
+        "price": 3.45,
         "link": null
        }
       ]
@@ -703,12 +703,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911630",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -730,12 +730,12 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.65,
+        "price": 1.66,
         "point": 2.5,
         "link": null
        },
@@ -752,12 +752,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546994-milan-ac-come",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -779,18 +779,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.58,
+        "price": 1.6,
         "point": 2.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.91,
+        "price": 1.9,
         "point": 2.5,
         "link": null
        }
@@ -800,8 +800,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "609b2e14389497dc5d19d823b8afba64": {
   "id": "609b2e14389497dc5d19d823b8afba64",
@@ -814,22 +814,22 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.76,
+        "price": 1.8,
         "link": null
        },
        {
         "name": "Juventus",
-        "price": 3.8,
+        "price": 3.7,
         "link": null
        },
        {
@@ -844,27 +844,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/roma-juventus-m1300878920253440",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.8,
+        "price": 1.84,
         "link": null
        },
        {
         "name": "Juventus",
-        "price": 3.83,
+        "price": 3.68,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.53,
+        "price": 3.5,
         "link": null
        }
       ]
@@ -874,27 +874,27 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945500",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.8,
+        "price": 1.86,
         "link": null
        },
        {
         "name": "Juventus",
-        "price": 3.6,
+        "price": 3.55,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.6,
+        "price": 3.45,
         "link": null
        }
       ]
@@ -904,12 +904,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911527",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -931,7 +931,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -953,34 +953,34 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546993-as-rome-juventus",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
         "name": "AS Roma",
-        "price": 1.78,
+        "price": 1.81,
         "link": null
        },
        {
         "name": "Juventus",
-        "price": 3.9,
+        "price": 3.8,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.4,
+        "price": 3.35,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1001,8 +1001,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "14c4687a6704cdfd2e1fbec6e1830d9d": {
   "id": "14c4687a6704cdfd2e1fbec6e1830d9d",
@@ -1015,12 +1015,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404617/fiorentina-vs-bologne",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -1045,12 +1045,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945490",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -1075,12 +1075,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/fiorentina-bologne-m1300879522168832",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -1105,12 +1105,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911623",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1132,7 +1132,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1154,12 +1154,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546972-fiorentina-bologne",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1181,12 +1181,12 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.77,
+        "price": 1.75,
         "point": 2.5,
         "link": null
        },
@@ -1202,8 +1202,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "e00b62b544ba4129ded230c9b0070d16": {
   "id": "e00b62b544ba4129ded230c9b0070d16",
@@ -1216,12 +1216,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404622/torino-vs-cagliari",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -1246,12 +1246,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945504",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -1276,12 +1276,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/torino-cagliari-m1300879932157952",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -1306,12 +1306,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911524",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1333,18 +1333,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.93,
+        "price": 1.92,
         "point": 2.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.65,
+        "price": 1.66,
         "point": 2.5,
         "link": null
        }
@@ -1355,12 +1355,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546980-torino-cagliari",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1382,7 +1382,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1403,8 +1403,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "3696f180e157affafd42bcf81e2e1f5f": {
   "id": "3696f180e157affafd42bcf81e2e1f5f",
@@ -1417,12 +1417,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404621/venezia-fc-vs-ac-monza",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -1447,12 +1447,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945506",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -1477,12 +1477,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/venezia-monza-m1300879847227392",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -1507,12 +1507,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911523",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1534,7 +1534,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1556,12 +1556,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546981-venise-monza",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1583,7 +1583,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1604,8 +1604,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "2876473402d898662157c4c2fbf7a033": {
   "id": "2876473402d898662157c4c2fbf7a033",
@@ -1618,12 +1618,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404624/genoa-vs-udinese",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -1648,12 +1648,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945494",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -1678,12 +1678,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/genoa-udinese-m1300880288665602",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -1708,12 +1708,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911624",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1735,7 +1735,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1757,12 +1757,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546974-genoa-udinese",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1784,18 +1784,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 2.07,
+        "price": 2.12,
         "point": 2.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.48,
+        "price": 1.47,
         "point": 2.5,
         "link": null
        }
@@ -1805,8 +1805,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "552b63b2a82982737926242c050629ef": {
   "id": "552b63b2a82982737926242c050629ef",
@@ -1819,12 +1819,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404628/atalanta-vs-naples",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -1849,12 +1849,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945488",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -1879,12 +1879,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/atalanta-naples-m1300880583327744",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -1909,12 +1909,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911651",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1924,19 +1924,19 @@
        },
        {
         "name": "Napoli",
-        "price": 2.23,
+        "price": 2.28,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.65,
+        "price": 3.6,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -1958,12 +1958,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:29:48Z",
+    "last_update": "2026-12-17T15:31:10Z",
     "link": "https://www.netbet.fr/evenement/12546979-atalanta-bergame-naples",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -1973,19 +1973,19 @@
        },
        {
         "name": "Napoli",
-        "price": 2.32,
+        "price": 2.35,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.6,
+        "price": 3.65,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:29:48Z",
+      "last_update": "2026-12-17T15:31:10Z",
       "link": null,
       "outcomes": [
        {
@@ -2006,8 +2006,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "af77ba575e7ab544baf7f063b89d1d3c": {
   "id": "af77ba575e7ab544baf7f063b89d1d3c",
@@ -2020,12 +2020,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945510",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2050,12 +2050,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/cagliari-genoa-m1306798553300992",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2080,12 +2080,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404640/cagliari-vs-genoa",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2110,12 +2110,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911522",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2130,14 +2130,14 @@
        },
        {
         "name": "Draw",
-        "price": 2.85,
+        "price": 2.88,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:21Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2158,8 +2158,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "19cd4e77eb4b0ccc0a46af26273d2cc6": {
   "id": "19cd4e77eb4b0ccc0a46af26273d2cc6",
@@ -2172,12 +2172,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945514",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2202,12 +2202,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/fiorentina-lazio-m1306799865069568",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2232,12 +2232,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404641/fiorentina-vs-lazio-rome",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2262,12 +2262,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911519",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2282,25 +2282,25 @@
        },
        {
         "name": "Draw",
-        "price": 3.2,
+        "price": 3.3,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.64,
+        "price": 1.61,
         "point": 2.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.93,
+        "price": 1.97,
         "point": 2.5,
         "link": null
        }
@@ -2310,8 +2310,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "cfbcaad691a9bb0dd489b71b3e36af54": {
   "id": "cfbcaad691a9bb0dd489b71b3e36af54",
@@ -2324,12 +2324,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945524",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2354,12 +2354,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/torino-venezia-m1306800139816963",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2384,12 +2384,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404642/torino-vs-venezia-fc",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2414,45 +2414,45 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911544",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Torino",
-        "price": 2.2,
+        "price": 2.17,
         "link": null
        },
        {
         "name": "Venezia",
-        "price": 2.85,
+        "price": 2.9,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.1,
+        "price": 3.05,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.83,
+        "price": 1.82,
         "point": 2.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.72,
+        "price": 1.74,
         "point": 2.5,
         "link": null
        }
@@ -2462,8 +2462,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "548e3a827dcbe0ca258fc8b87c6cf651": {
   "id": "548e3a827dcbe0ca258fc8b87c6cf651",
@@ -2476,12 +2476,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945522",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2506,12 +2506,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/roma-frosinone-m1306800073740288",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2536,12 +2536,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404643/as-rome-vs-frosinone",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2566,12 +2566,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911546",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2593,7 +2593,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2614,8 +2614,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "c56867f3f674ea9250a42bfb53903091": {
   "id": "c56867f3f674ea9250a42bfb53903091",
@@ -2628,12 +2628,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945518",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2658,12 +2658,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/monza-milan-ac-m1306798614138880",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2688,12 +2688,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404647/ac-monza-vs-milan-ac",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2718,12 +2718,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911520",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2745,7 +2745,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2766,8 +2766,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "4a44ba4af189b53114dec27d2732e98e": {
   "id": "4a44ba4af189b53114dec27d2732e98e",
@@ -2780,12 +2780,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945516",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2810,12 +2810,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/inter-milan-sassuolo-m1306800572878848",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2840,12 +2840,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404648/inter-milan-vs-sassuolo",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -2870,12 +2870,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911518",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2897,7 +2897,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -2918,8 +2918,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "59cacc326bd8d731bcd2319bd9a58cd2": {
   "id": "59cacc326bd8d731bcd2319bd9a58cd2",
@@ -2932,12 +2932,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945526",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -2962,12 +2962,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/udinese-atalanta-m1306800209022976",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -2992,12 +2992,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404649/udinese-vs-atalanta",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -3022,12 +3022,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911540",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3049,7 +3049,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3070,8 +3070,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "e38c9cf0c412a729c225fa2b844f4ee4": {
   "id": "e38c9cf0c412a729c225fa2b844f4ee4",
@@ -3084,12 +3084,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945512",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -3114,12 +3114,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/côme-lecce-m1306799860879360",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -3144,12 +3144,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404650/como-1907-vs-lecce",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -3174,12 +3174,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911521",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3201,7 +3201,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3222,8 +3222,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "a4b6f876d00cf267fe28f4bca33b3f4e": {
   "id": "a4b6f876d00cf267fe28f4bca33b3f4e",
@@ -3236,12 +3236,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945520",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -3266,12 +3266,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/parme-naples-m1306799168815104",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -3296,12 +3296,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404652/parme-vs-naples",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -3326,12 +3326,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911543",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3353,7 +3353,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3374,8 +3374,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "b55726d50de69aed81b7f557d280e5fe": {
   "id": "b55726d50de69aed81b7f557d280e5fe",
@@ -3388,12 +3388,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:31:15Z",
+    "last_update": "2026-12-17T15:30:45Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/71945508",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:15Z",
+      "last_update": "2026-12-17T15:30:45Z",
       "link": null,
       "outcomes": [
        {
@@ -3418,12 +3418,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:31:09Z",
+    "last_update": "2026-12-17T15:30:19Z",
     "link": "https://www.betclic.fr/football-sfootball/italie-serie-a-c6/bologne-juventus-m1306799987757056",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:31:09Z",
+      "last_update": "2026-12-17T15:30:19Z",
       "link": null,
       "outcomes": [
        {
@@ -3448,12 +3448,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:28Z",
+    "last_update": "2026-12-17T15:30:46Z",
     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404654/bologne-vs-juventus-turin",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:28Z",
+      "last_update": "2026-12-17T15:30:46Z",
       "link": null,
       "outcomes": [
        {
@@ -3478,12 +3478,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:22Z",
+    "last_update": "2026-12-17T15:31:08Z",
     "link": "https://www.pmu.fr/sport/#event/1027911525",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3505,7 +3505,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:22Z",
+      "last_update": "2026-12-17T15:31:08Z",
       "link": null,
       "outcomes": [
        {
@@ -3526,8 +3526,8 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "026080c40e97796947786400a5843ec9": {
   "id": "026080c40e97796947786400a5843ec9",
@@ -3540,27 +3540,27 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513382",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:34Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.28,
+        "price": 1.33,
         "link": null
        },
        {
         "name": "Werder Bremen",
-        "price": 6.0,
+        "price": 5.5,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 5.7,
+        "price": 5.3,
         "link": null
        }
       ]
@@ -3570,12 +3570,72 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayern Munich",
+        "price": 1.34,
+        "link": null
+       },
+       {
+        "name": "Werder Bremen",
+        "price": 5.8,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.3,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "betclic_fr",
+    "title": "Betclic (FR)",
+    "last_update": "2026-12-17T15:29:17Z",
+    "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/bayern-munich-werder-brême-m1300879337607168",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-17T15:29:17Z",
+      "link": null,
+      "outcomes": [
+       {
+        "name": "Bayern Munich",
+        "price": 1.37,
+        "link": null
+       },
+       {
+        "name": "Werder Bremen",
+        "price": 6.1,
+        "link": null
+       },
+       {
+        "name": "Draw",
+        "price": 5.5,
+        "link": null
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "key": "pmu_fr",
+    "title": "PMU (FR)",
+    "last_update": "2026-12-17T15:30:59Z",
+    "link": "https://www.pmu.fr/sport/#event/1028230585",
+    "markets": [
+     {
+      "key": "h2h",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -3590,85 +3650,25 @@
        },
        {
         "name": "Draw",
-        "price": 5.6,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
-    "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/bayern-munich-werder-brême-m1300879337607168",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.31,
-        "link": null
-       },
-       {
-        "name": "Werder Bremen",
-        "price": 6.9,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 5.9,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
-    "link": "https://www.pmu.fr/sport/#event/1028230585",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Bayern Munich",
-        "price": 1.25,
-        "link": null
-       },
-       {
-        "name": "Werder Bremen",
-        "price": 7.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 5.6,
+        "price": 5.3,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.5,
+        "price": 1.55,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 2.2,
+        "price": 2.1,
         "point": 3.5,
         "link": null
        }
@@ -3679,45 +3679,45 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546999-bayern-munich-werder-breme",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.25,
+        "price": 1.3,
         "link": null
        },
        {
         "name": "Werder Bremen",
-        "price": 7.0,
+        "price": 6.3,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 5.6,
+        "price": 5.2,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.48,
+        "price": 1.53,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 2.07,
+        "price": 2.0,
         "point": 3.5,
         "link": null
        }
@@ -3727,8 +3727,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "592b678b0f51776333175cc4990ca4fd": {
   "id": "592b678b0f51776333175cc4990ca4fd",
@@ -3741,17 +3741,17 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397735/mayence-vs-cologne",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
         "name": "1. FC Köln",
-        "price": 3.4,
+        "price": 3.5,
         "link": null
        },
        {
@@ -3771,27 +3771,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/mayence-cologne-m1300879077572608",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "1. FC Köln",
-        "price": 3.48,
+        "price": 3.53,
         "link": null
        },
        {
         "name": "FSV Mainz 05",
-        "price": 1.82,
+        "price": 1.88,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.78,
+        "price": 3.8,
         "link": null
        }
       ]
@@ -3801,17 +3801,17 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513392",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
         "name": "1. FC Köln",
-        "price": 3.2,
+        "price": 3.25,
         "link": null
        },
        {
@@ -3831,12 +3831,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230597",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -3858,7 +3858,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -3880,12 +3880,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546990-mayence-cologne",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -3907,7 +3907,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -3928,8 +3928,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "89ba6600a4435ce9f3105249d817181f": {
   "id": "89ba6600a4435ce9f3105249d817181f",
@@ -3942,12 +3942,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397734/augsburg-vs-paderborn",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -3962,7 +3962,7 @@
        },
        {
         "name": "Draw",
-        "price": 4.4,
+        "price": 4.3,
         "link": null
        }
       ]
@@ -3972,27 +3972,27 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/augsbourg-sc-paderborn-07-m1300879277846528",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "Augsburg",
-        "price": 1.54,
+        "price": 1.59,
         "link": null
        },
        {
         "name": "SC Paderborn",
-        "price": 4.4,
+        "price": 4.45,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 4.4,
+        "price": 4.45,
         "link": null
        }
       ]
@@ -4002,12 +4002,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513390",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -4032,45 +4032,45 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230603",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Augsburg",
-        "price": 1.57,
+        "price": 1.55,
         "link": null
        },
        {
         "name": "SC Paderborn",
-        "price": 4.0,
+        "price": 4.2,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 4.0,
+        "price": 4.1,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.77,
+        "price": 1.76,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.79,
+        "price": 1.8,
         "point": 3.5,
         "link": null
        }
@@ -4081,12 +4081,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546986-augsbourg-paderborn",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4108,7 +4108,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4119,7 +4119,7 @@
        },
        {
         "name": "Under",
-        "price": 1.73,
+        "price": 1.75,
         "point": 3.5,
         "link": null
        }
@@ -4129,8 +4129,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "93366399c3dcfe51628430ae56bb543d": {
   "id": "93366399c3dcfe51628430ae56bb543d",
@@ -4143,12 +4143,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513386",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -4158,7 +4158,7 @@
        },
        {
         "name": "Eintracht Frankfurt",
-        "price": 4.6,
+        "price": 4.5,
         "link": null
        },
        {
@@ -4173,12 +4173,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397733/leverkusen-vs-ein.francfort",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -4188,7 +4188,7 @@
        },
        {
         "name": "Eintracht Frankfurt",
-        "price": 5.0,
+        "price": 4.9,
         "link": null
        },
        {
@@ -4203,17 +4203,17 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/bayer-leverkusen-eintracht-francfort-m1300880523554816",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "Bayer Leverkusen",
-        "price": 1.4,
+        "price": 1.44,
         "link": null
        },
        {
@@ -4233,12 +4233,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230590",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -4260,7 +4260,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -4282,12 +4282,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546989-bayer-leverkusen-eintracht-francfort",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4309,7 +4309,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4330,8 +4330,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "49b6a52e56428849ae93399bf72cae75": {
   "id": "49b6a52e56428849ae93399bf72cae75",
@@ -4344,17 +4344,17 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
         "name": "Elversberg",
-        "price": 1.67,
+        "price": 1.68,
         "link": null
        },
        {
@@ -4374,22 +4374,22 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/elversberg-hamburger-sv-m1300879404716032",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "Elversberg",
-        "price": 1.71,
+        "price": 1.77,
         "link": null
        },
        {
         "name": "Hamburger SV",
-        "price": 3.88,
+        "price": 3.85,
         "link": null
        },
        {
@@ -4404,22 +4404,22 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513398",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
         "name": "Elversberg",
-        "price": 1.72,
+        "price": 1.74,
         "link": null
        },
        {
         "name": "Hamburger SV",
-        "price": 3.55,
+        "price": 3.5,
         "link": null
        },
        {
@@ -4434,12 +4434,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230599",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -4461,7 +4461,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -4483,12 +4483,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546988-sv-elversberg-hambourg-sv",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4503,14 +4503,14 @@
        },
        {
         "name": "Draw",
-        "price": 3.75,
+        "price": 3.8,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4531,8 +4531,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "97932228df42d4a81f22f3863058756c": {
   "id": "97932228df42d4a81f22f3863058756c",
@@ -4545,17 +4545,17 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397732/rb-leipzig-vs-dortmund",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.6,
+        "price": 2.65,
         "link": null
        },
        {
@@ -4565,7 +4565,7 @@
        },
        {
         "name": "Draw",
-        "price": 3.9,
+        "price": 3.8,
         "link": null
        }
       ]
@@ -4575,22 +4575,22 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/rb-leipzig-borussia-dortmund-m1300879623876608",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.73,
+        "price": 2.77,
         "link": null
        },
        {
         "name": "RB Leipzig",
-        "price": 2.1,
+        "price": 2.07,
         "link": null
        },
        {
@@ -4605,12 +4605,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513384",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:34Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -4620,7 +4620,7 @@
        },
        {
         "name": "RB Leipzig",
-        "price": 2.05,
+        "price": 2.0,
         "link": null
        },
        {
@@ -4635,45 +4635,45 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230583",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.63,
+        "price": 2.65,
         "link": null
        },
        {
         "name": "RB Leipzig",
-        "price": 2.12,
+        "price": 2.1,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 3.65,
+        "price": 3.6,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.77,
+        "price": 1.78,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.79,
+        "price": 1.78,
         "point": 3.5,
         "link": null
        }
@@ -4684,22 +4684,22 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546992-rb-leipzig-borussia-dortmund",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
         "name": "Borussia Dortmund",
-        "price": 2.67,
+        "price": 2.72,
         "link": null
        },
        {
         "name": "RB Leipzig",
-        "price": 2.07,
+        "price": 2.05,
         "link": null
        },
        {
@@ -4711,18 +4711,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.71,
+        "price": 1.68,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.77,
+        "price": 1.78,
         "point": 3.5,
         "link": null
        }
@@ -4732,8 +4732,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "ee0009f28c6f14f1b2a19ced97417757": {
   "id": "ee0009f28c6f14f1b2a19ced97417757",
@@ -4746,17 +4746,17 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/fribourg-stuttgart-m1300880385114112",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
         "name": "SC Freiburg",
-        "price": 1.85,
+        "price": 1.86,
         "link": null
        },
        {
@@ -4766,7 +4766,7 @@
        },
        {
         "name": "Draw",
-        "price": 3.75,
+        "price": 3.73,
         "link": null
        }
       ]
@@ -4776,17 +4776,17 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3401066/fribourg-vs-stuttgart",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
         "name": "SC Freiburg",
-        "price": 1.8,
+        "price": 1.82,
         "link": null
        },
        {
@@ -4806,12 +4806,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513388",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -4821,7 +4821,7 @@
        },
        {
         "name": "VfB Stuttgart",
-        "price": 3.15,
+        "price": 3.2,
         "link": null
        },
        {
@@ -4836,17 +4836,17 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230587",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "SC Freiburg",
-        "price": 1.85,
+        "price": 1.87,
         "link": null
        },
        {
@@ -4856,25 +4856,25 @@
        },
        {
         "name": "Draw",
-        "price": 3.6,
+        "price": 3.55,
         "link": null
        }
       ]
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.96,
+        "price": 2.02,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.62,
+        "price": 1.6,
         "point": 3.5,
         "link": null
        }
@@ -4885,12 +4885,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546991-fribourg-stuttgart",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -4912,18 +4912,18 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
         "name": "Over",
-        "price": 1.99,
+        "price": 2.05,
         "point": 3.5,
         "link": null
        },
        {
         "name": "Under",
-        "price": 1.55,
+        "price": 1.51,
         "point": 3.5,
         "link": null
        }
@@ -4933,8 +4933,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "2e239394231e332cde58e71075761dab": {
   "id": "2e239394231e332cde58e71075761dab",
@@ -4947,12 +4947,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/union-berlin-hoffenheim-m1300880458547200",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -4977,12 +4977,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397969/union-berlin-vs-hoffenheim",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5007,12 +5007,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513394",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5037,12 +5037,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230595",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -5064,7 +5064,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -5086,12 +5086,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546987-union-berlin-hoffenheim",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -5113,7 +5113,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -5134,8 +5134,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "005d267794d4bac59dfb8b4e7231c828": {
   "id": "005d267794d4bac59dfb8b4e7231c828",
@@ -5148,12 +5148,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397968/schalke-04-vs-m'gladbach",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5178,12 +5178,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/schalke-04-borussia-m'gladbach-m1300880660889600",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5208,12 +5208,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513396",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5238,12 +5238,12 @@
    {
     "key": "pmu_fr",
     "title": "PMU (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:59Z",
     "link": "https://www.pmu.fr/sport/#event/1028230601",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -5265,7 +5265,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:59Z",
       "link": null,
       "outcomes": [
        {
@@ -5287,12 +5287,12 @@
    {
     "key": "netbet_fr",
     "title": "NetBet",
-    "last_update": "2026-12-17T06:30:36Z",
+    "last_update": "2026-12-17T15:31:02Z",
     "link": "https://www.netbet.fr/evenement/12546985-schalke-04-borussia-monchengladbach",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -5314,7 +5314,7 @@
      },
      {
       "key": "totals",
-      "last_update": "2026-12-17T06:30:36Z",
+      "last_update": "2026-12-17T15:31:02Z",
       "link": null,
       "outcomes": [
        {
@@ -5335,8 +5335,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "4c4858db14ce3266a9b1737a2e324590": {
   "id": "4c4858db14ce3266a9b1737a2e324590",
@@ -5349,12 +5349,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513400",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5379,12 +5379,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404103/dortmund-vs-mayence",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5409,12 +5409,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/borussia-dortmund-mayence-m1306797492162561",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5438,8 +5438,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "e89e1193e6959ff67bee0e3abb54038e": {
   "id": "e89e1193e6959ff67bee0e3abb54038e",
@@ -5452,12 +5452,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513412",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5482,12 +5482,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404307/cologne-vs-fribourg",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5512,12 +5512,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/cologne-fribourg-m1306798789251072",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5541,8 +5541,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "4e3ad276c5c0230afccf771317dddbd3": {
   "id": "4e3ad276c5c0230afccf771317dddbd3",
@@ -5555,12 +5555,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513402",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5585,12 +5585,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404302/stuttgart-vs-augsburg",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5615,12 +5615,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/stuttgart-augsbourg-m1306798348828672",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5644,8 +5644,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "3bdf7c83e4ff46b90b26ac63815eebb5": {
   "id": "3bdf7c83e4ff46b90b26ac63815eebb5",
@@ -5658,12 +5658,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513406",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5688,12 +5688,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404305/ein.francfort-vs-schalke-04",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5718,12 +5718,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/eintracht-francfort-schalke-04-m1306798492487680",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5747,8 +5747,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "b197bca8515e1fc39a986bc94d63e357": {
   "id": "b197bca8515e1fc39a986bc94d63e357",
@@ -5761,12 +5761,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513404",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5791,12 +5791,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404304/hoffenheim-vs-sv-elversberg",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5821,12 +5821,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/hoffenheim-elversberg-m1306797542477824",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5850,8 +5850,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "3c4ae8f75fd102f7569b507f11643137": {
   "id": "3c4ae8f75fd102f7569b507f11643137",
@@ -5864,12 +5864,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513416",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -5894,12 +5894,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404308/paderborn-vs-rb-leipzig",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -5924,12 +5924,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/sc-paderborn-07-rb-leipzig-m1306798860533760",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -5953,8 +5953,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "045554c6f8416a70293a35ae85056913": {
   "id": "045554c6f8416a70293a35ae85056913",
@@ -5967,27 +5967,27 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513408",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.28,
+        "price": 1.27,
         "link": null
        },
        {
         "name": "Borussia Monchengladbach",
-        "price": 4.9,
+        "price": 5.0,
         "link": null
        },
        {
         "name": "Draw",
-        "price": 5.1,
+        "price": 5.2,
         "link": null
        }
       ]
@@ -5997,22 +5997,22 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404306/m'gladbach-vs-bayern-munich",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
         "name": "Bayern Munich",
-        "price": 1.3,
+        "price": 1.31,
         "link": null
        },
        {
         "name": "Borussia Monchengladbach",
-        "price": 5.2,
+        "price": 5.1,
         "link": null
        },
        {
@@ -6027,12 +6027,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/borussia-m'gladbach-bayern-munich-m1306798655033344",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -6042,7 +6042,7 @@
        },
        {
         "name": "Borussia Monchengladbach",
-        "price": 6.1,
+        "price": 6.0,
         "link": null
        },
        {
@@ -6056,8 +6056,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "03534eab545cf97fa00c932a7cdad807": {
   "id": "03534eab545cf97fa00c932a7cdad807",
@@ -6070,12 +6070,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513414",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -6100,12 +6100,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404563/werder-brême-vs-union-berlin",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -6130,12 +6130,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/werder-brême-union-berlin-m1306978858061824",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -6159,8 +6159,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "10c6717593c6e1c3e7023272efe3730f": {
   "id": "10c6717593c6e1c3e7023272efe3730f",
@@ -6173,12 +6173,12 @@
    {
     "key": "winamax_fr",
     "title": "Winamax (FR)",
-    "last_update": "2026-12-17T06:30:35Z",
+    "last_update": "2026-12-17T15:30:51Z",
     "link": "https://www.winamax.fr/paris-sportifs/match/72513410",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:35Z",
+      "last_update": "2026-12-17T15:30:51Z",
       "link": null,
       "outcomes": [
        {
@@ -6203,12 +6203,12 @@
    {
     "key": "unibet_fr",
     "title": "Unibet (FR)",
-    "last_update": "2026-12-17T06:30:49Z",
+    "last_update": "2026-12-17T15:30:26Z",
     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3404562/hambourg-vs-leverkusen",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:30:49Z",
+      "last_update": "2026-12-17T15:30:26Z",
       "link": null,
       "outcomes": [
        {
@@ -6233,12 +6233,12 @@
    {
     "key": "betclic_fr",
     "title": "Betclic (FR)",
-    "last_update": "2026-12-17T06:26:04Z",
+    "last_update": "2026-12-17T15:29:17Z",
     "link": "https://www.betclic.fr/football-sfootball/allemagne-bundesliga-c5/hamburger-sv-bayer-leverkusen-m1307440454832128",
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-17T06:26:04Z",
+      "last_update": "2026-12-17T15:29:17Z",
       "link": null,
       "outcomes": [
        {
@@ -6262,8 +6262,8 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-17T06:31:03.140222+00:00",
-  "full_at": "2026-12-17T06:31:03.140222+00:00"
+  "fetched_at": "2026-12-17T15:31:00.912278+00:00",
+  "full_at": "2026-12-17T15:31:00.912278+00:00"
  },
  "fc73f0c76cc7c7d2a4c371486578dddd": {
   "id": "fc73f0c76cc7c7d2a4c371486578dddd",

@@ -153,7 +153,9 @@
      "odds": 1.45,
      "src": "unibet",
      "p": 0.6296,
-     "ev": -0.087
+     "ev": -0.087,
+     "score": "115-122",
+     "won": false
     }
    ],
    "odds": 2.87,
@@ -209,7 +211,9 @@
      "p": 0.5133,
      "ev": -0.1274,
      "raw_odds": 1.71,
-     "adj": 0.995
+     "adj": 0.995,
+     "score": "115-122",
+     "won": true
     }
    ],
    "odds": 2.23,
@@ -217,8 +221,9 @@
    "cost": 0.1536,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-17T18:31:11.663791+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-17T18:31:11.663791+00:00",
+   "settled_at": "2026-12-18T04:30:58.449247+00:00"
   },
   {
    "id": "2026-12-18|nba-401910130:2|nba-401910132:1",
@@ -261,7 +266,9 @@
      "odds": 1.45,
      "src": "unibet",
      "p": 0.6145,
-     "ev": -0.1089
+     "ev": -0.1089,
+     "score": "115-122",
+     "won": false
     }
    ],
    "odds": 2.52,
@@ -269,8 +276,9 @@
    "cost": 0.1291,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-17T18:31:11.663791+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-17T18:31:11.663791+00:00",
+   "settled_at": "2026-12-18T04:30:58.449247+00:00"
   },
   {
    "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|a59c135ff20f24b122d68dc19653f8b5:2",
@@ -22359,13 +22367,13 @@
   }
  ],
  "bilan": {
-  "n": 159,
-  "gagnes": 54,
+  "n": 161,
+  "gagnes": 55,
   "x2": {
-   "n": 141,
-   "gagnes": 51,
+   "n": 143,
+   "gagnes": 52,
    "reussite_annoncee": 0.359,
-   "bilan": -67.62
+   "bilan": -65.93
   },
   "x3": {
    "n": 18,
@@ -22379,12 +22387,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -19
   },
-  "reussite_reelle": 0.34,
+  "reussite_reelle": 0.342,
   "reussite_annoncee": 0.354,
-  "bilan_2eur": -60.5,
-  "mise_2eur": 318,
-  "bilan_mise_suggeree": -92.42,
-  "mise_suggeree_totale": 412
+  "bilan_2eur": -60.04,
+  "mise_2eur": 322,
+  "bilan_mise_suggeree": -90.73,
+  "mise_suggeree_totale": 417
  },
- "updated": "2026-12-18T03:15:47.725101+00:00"
+ "updated": "2026-12-18T04:30:58.449247+00:00"
 }

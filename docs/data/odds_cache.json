@@ -1,419 +1,4 @@
 {
- "cf8deff15fa1c82529ac3ea26c0a79cc": {
-  "id": "cf8deff15fa1c82529ac3ea26c0a79cc",
-  "sport_key": "soccer_france_coupe_de_france",
-  "sport_title": "Coupe de France",
-  "commence_time": "2026-12-18T17:00:00Z",
-  "home_team": "Nîmes Olympique",
-  "away_team": "Cannes",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-18T18:57:38Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/76735544",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:57:38Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Cannes",
-        "price": 50.0,
-        "link": null
-       },
-       {
-        "name": "Nîmes Olympique",
-        "price": 46.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-18T18:54:52Z",
-    "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/l3405368/nîmes-vs-cannes",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:54:52Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Cannes",
-        "price": 11.5,
-        "link": null
-       },
-       {
-        "name": "Nîmes Olympique",
-        "price": 11.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.02,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-18T18:54:08Z",
-    "link": "https://www.betclic.fr/football-sfootball/coupe-de-france-c36/nîmes-olympique-as-cannes-m1296981676802048",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:54:08Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Cannes",
-        "price": 21.0,
-        "link": null
-       },
-       {
-        "name": "Nîmes Olympique",
-        "price": 19.75,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.05,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-18T18:50:31Z",
-    "link": "https://www.pmu.fr/sport/#event/1030055772",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:50:31Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Cannes",
-        "price": 12.0,
-        "link": null
-       },
-       {
-        "name": "Nîmes Olympique",
-        "price": 9.5,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.01,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_france_coupe_de_france",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
-  "full_at": "2026-12-18T19:00:50.236222+00:00"
- },
- "81124b51924f3c37645c39f801e4c687": {
-  "id": "81124b51924f3c37645c39f801e4c687",
-  "sport_key": "soccer_france_coupe_de_france",
-  "sport_title": "Coupe de France",
-  "commence_time": "2026-12-18T17:00:00Z",
-  "home_team": "Stade de Reims",
-  "away_team": "FC Rouen",
-  "bookmakers": [
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-18T18:52:37Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/76735578",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:52:37Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "FC Rouen",
-        "price": 30.0,
-        "link": null
-       },
-       {
-        "name": "Stade de Reims",
-        "price": 17.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.02,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-18T18:52:37Z",
-    "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/l3405334/reims-vs-rouen",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:52:37Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "FC Rouen",
-        "price": 15.5,
-        "link": null
-       },
-       {
-        "name": "Stade de Reims",
-        "price": 8.75,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.02,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-18T18:50:31Z",
-    "link": "https://www.pmu.fr/sport/#event/1030055838",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:50:31Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "FC Rouen",
-        "price": 10.0,
-        "link": null
-       },
-       {
-        "name": "Stade de Reims",
-        "price": 10.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.03,
-        "link": null
-       }
-      ]
-     },
-     {
-      "key": "totals",
-      "last_update": "2026-12-18T18:50:31Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 5.4,
-        "point": 4.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.02,
-        "point": 4.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-18T18:51:51Z",
-    "link": "https://www.betclic.fr/football-sfootball/coupe-de-france-c36/reims-fc-rouen-m1297004824104960",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:51:51Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "FC Rouen",
-        "price": 19.5,
-        "link": null
-       },
-       {
-        "name": "Stade de Reims",
-        "price": 10.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 1.07,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_france_coupe_de_france",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
-  "full_at": "2026-12-18T19:00:50.236222+00:00"
- },
- "4a3565537d396a29ebffa3bfa59b1b41": {
-  "id": "4a3565537d396a29ebffa3bfa59b1b41",
-  "sport_key": "soccer_france_coupe_de_france",
-  "sport_title": "Coupe de France",
-  "commence_time": "2026-12-18T17:00:00Z",
-  "home_team": "Nice",
-  "away_team": "Toulouse",
-  "bookmakers": [
-   {
-    "key": "betclic_fr",
-    "title": "Betclic (FR)",
-    "last_update": "2026-12-18T18:49:30Z",
-    "link": "https://www.betclic.fr/football-sfootball/coupe-de-france-c36/ogc-nice-toulouse-fc-m1296988965453936",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:49:30Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Nice",
-        "price": 1.0,
-        "link": null
-       },
-       {
-        "name": "Toulouse",
-        "price": 250.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 10.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "winamax_fr",
-    "title": "Winamax (FR)",
-    "last_update": "2026-12-18T18:49:09Z",
-    "link": "https://www.winamax.fr/paris-sportifs/match/76735536",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:49:09Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Nice",
-        "price": 1.0,
-        "link": null
-       },
-       {
-        "name": "Toulouse",
-        "price": 500.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 32.0,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "unibet_fr",
-    "title": "Unibet (FR)",
-    "last_update": "2026-12-18T18:48:12Z",
-    "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/l3405359/nice-vs-toulouse",
-    "markets": [
-     {
-      "key": "h2h",
-      "last_update": "2026-12-18T18:48:12Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Nice",
-        "price": 1.01,
-        "link": null
-       },
-       {
-        "name": "Toulouse",
-        "price": 100.0,
-        "link": null
-       },
-       {
-        "name": "Draw",
-        "price": 6.75,
-        "link": null
-       }
-      ]
-     }
-    ]
-   },
-   {
-    "key": "pmu_fr",
-    "title": "PMU (FR)",
-    "last_update": "2026-12-18T18:47:05Z",
-    "link": "https://www.pmu.fr/sport/#event/1030055766",
-    "markets": [
-     {
-      "key": "totals",
-      "last_update": "2026-12-18T18:47:05Z",
-      "link": null,
-      "outcomes": [
-       {
-        "name": "Over",
-        "price": 4.4,
-        "point": 3.5,
-        "link": null
-       },
-       {
-        "name": "Under",
-        "price": 1.07,
-        "point": 3.5,
-        "link": null
-       }
-      ]
-     }
-    ]
-   }
-  ],
-  "sport": "soccer_france_coupe_de_france",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
-  "full_at": "2026-12-18T19:00:50.236222+00:00"
- },
  "5bc94b00c11fbbbb4bb7bc8e4f17685c": {
   "id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
   "sport_key": "soccer_france_coupe_de_france",
@@ -4902,7 +4487,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "f5e520d67f4c776f3b24ba967e835d4c": {
@@ -5098,7 +4683,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "66284619d2539becc21eabc92bcfdc67": {
@@ -5294,7 +4879,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "071f9e0e91b0a046d4ea64ceb0634310": {
@@ -5490,7 +5075,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "6a21bda9a4928a268d1cf1c325cc4c2e": {
@@ -5686,7 +5271,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e659a79df5633ddadf312a6330fbc67b": {
@@ -5882,7 +5467,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "d77966ec6ba0c8de6c15541c939b1485": {
@@ -6078,7 +5663,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4f187b95a94aa710c1110225c05a7313": {
@@ -6274,7 +5859,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "62a071dd8ec7c330800083b0cec9f74c": {
@@ -6470,7 +6055,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "99bda48fd8bed04e7157ac15a1b50a9a": {
@@ -6666,7 +6251,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "9b2b8f1670af8c1e03edf1e9f5e2e2f7": {
@@ -6813,7 +6398,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "0b8ecdf8f5e3a8d2aed9fb8c890c0f25": {
@@ -6960,7 +6545,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "a9308d139486c3c9767c76add61aada4": {
@@ -7107,7 +6692,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e2a2fa09d2bd02cdc67c863c701b4d39": {
@@ -7254,7 +6839,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "7064340b123ba9c9621fc6e531258efa": {
@@ -7401,7 +6986,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "680ffa7384c1137e4ff2049506e55af2": {
@@ -7548,7 +7133,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "ea74062cacb8d0c5b9267b578f2c63db": {
@@ -7695,7 +7280,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "35e5fdddd98872b3c4efe4a58ce46563": {
@@ -7842,7 +7427,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "5b74cd66d034e40568553b0e702b69f1": {
@@ -7989,7 +7574,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "66cb0f1b125af7ca4659af3183762b24": {
@@ -8136,7 +7721,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4e063d889e9d5d8bc623315204500961": {
@@ -8332,7 +7917,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "3e1b08cd98612c721defb58a375b1920": {
@@ -8528,7 +8113,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "031ed5df797e224f00ff459e454c7013": {
@@ -8724,7 +8309,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "c12d606772a0fb6a8391f1fb99b89f91": {
@@ -8920,7 +8505,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "28bfbdee12aebdbb2d7447d3b355f1ef": {
@@ -9116,7 +8701,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "26db0f34cd9185b4ee432fa46b96cbcb": {
@@ -9135,7 +8720,7 @@
       "outcomes": [
        {
         "name": "Celta Vigo",
-        "price": 3.7
+        "price": 3.6
        },
        {
         "name": "Draw",
@@ -9143,7 +8728,7 @@
        },
        {
         "name": "Atlético Madrid",
-        "price": 1.86
+        "price": 1.87
        }
       ]
      }
@@ -9309,7 +8894,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b6df888a4e89e3e431437e7d5bc8c56b": {
@@ -9505,7 +9090,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e37452b3e3fadd50727efd890672c99b": {
@@ -9701,7 +9286,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "f39ad3b2d7ee539f8c661ce41b931a29": {
@@ -9897,7 +9482,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "757d17128db67ba3b3eb351149229ff8": {
@@ -10093,7 +9678,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "ff08e916069f446df13d7d0f27d89022": {
@@ -10237,7 +9822,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "c2478bdbc2c0590f4acf60d1cc4c0f04": {
@@ -10384,7 +9969,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "34def6f4750119856258d02831d6c9ea": {
@@ -10531,7 +10116,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4702c08839779282168d2aa43c5574e3": {
@@ -10678,7 +10263,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "53155e04237a95a51fdf43b877839d10": {
@@ -10825,7 +10410,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "fc024ad509a94c943ee4a8f95afbd47a": {
@@ -10972,7 +10557,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b5903f892ee330960d3215c42390d6af": {
@@ -11119,7 +10704,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b8be5d6fc3274b3e4ab7f0d8b405a186": {
@@ -11266,7 +10851,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "6c6e37e9f543534624f7d133c221021f": {
@@ -11413,7 +10998,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "efabfbb5bd7d70d3ca419c19f0080f97": {
@@ -11560,7 +11145,7 @@
    }
   ],
   "sport": "soccer_spain_la_liga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "2d1953b6e59e78fc4fa48b33501f0ed4": {
@@ -11756,7 +11341,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b857ec611e5bcede079ed808e01ddc22": {
@@ -11952,7 +11537,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "63ec986b44f57f7b3ac8236fcb1f5436": {
@@ -12148,7 +11733,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "609b2e14389497dc5d19d823b8afba64": {
@@ -12344,7 +11929,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "14c4687a6704cdfd2e1fbec6e1830d9d": {
@@ -12540,7 +12125,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e00b62b544ba4129ded230c9b0070d16": {
@@ -12736,7 +12321,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "3696f180e157affafd42bcf81e2e1f5f": {
@@ -12932,7 +12517,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "2876473402d898662157c4c2fbf7a033": {
@@ -13128,7 +12713,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "552b63b2a82982737926242c050629ef": {
@@ -13324,7 +12909,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "af77ba575e7ab544baf7f063b89d1d3c": {
@@ -13471,7 +13056,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "19cd4e77eb4b0ccc0a46af26273d2cc6": {
@@ -13618,7 +13203,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "cfbcaad691a9bb0dd489b71b3e36af54": {
@@ -13765,7 +13350,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "548e3a827dcbe0ca258fc8b87c6cf651": {
@@ -13912,7 +13497,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "c56867f3f674ea9250a42bfb53903091": {
@@ -14059,7 +13644,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4a44ba4af189b53114dec27d2732e98e": {
@@ -14206,7 +13791,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "59cacc326bd8d731bcd2319bd9a58cd2": {
@@ -14353,7 +13938,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e38c9cf0c412a729c225fa2b844f4ee4": {
@@ -14500,7 +14085,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "a4b6f876d00cf267fe28f4bca33b3f4e": {
@@ -14647,7 +14232,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b55726d50de69aed81b7f557d280e5fe": {
@@ -14794,7 +14379,7 @@
    }
   ],
   "sport": "soccer_italy_serie_a",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "026080c40e97796947786400a5843ec9": {
@@ -14990,7 +14575,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "592b678b0f51776333175cc4990ca4fd": {
@@ -15186,7 +14771,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "89ba6600a4435ce9f3105249d817181f": {
@@ -15382,7 +14967,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "93366399c3dcfe51628430ae56bb543d": {
@@ -15578,7 +15163,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "49b6a52e56428849ae93399bf72cae75": {
@@ -15774,7 +15359,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "97932228df42d4a81f22f3863058756c": {
@@ -15970,7 +15555,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "ee0009f28c6f14f1b2a19ced97417757": {
@@ -16166,7 +15751,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "2e239394231e332cde58e71075761dab": {
@@ -16362,7 +15947,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "005d267794d4bac59dfb8b4e7231c828": {
@@ -16558,7 +16143,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4c4858db14ce3266a9b1737a2e324590": {
@@ -16656,7 +16241,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "e89e1193e6959ff67bee0e3abb54038e": {
@@ -16754,7 +16339,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "4e3ad276c5c0230afccf771317dddbd3": {
@@ -16852,7 +16437,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "3bdf7c83e4ff46b90b26ac63815eebb5": {
@@ -16950,7 +16535,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "b197bca8515e1fc39a986bc94d63e357": {
@@ -17048,7 +16633,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "3c4ae8f75fd102f7569b507f11643137": {
@@ -17146,7 +16731,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "045554c6f8416a70293a35ae85056913": {
@@ -17244,7 +16829,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "03534eab545cf97fa00c932a7cdad807": {
@@ -17342,7 +16927,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "10c6717593c6e1c3e7023272efe3730f": {
@@ -17440,7 +17025,7 @@
    }
   ],
   "sport": "soccer_germany_bundesliga",
-  "fetched_at": "2026-12-18T19:00:50.236222+00:00",
+  "fetched_at": "2026-12-18T19:03:44.124431+00:00",
   "full_at": "2026-12-18T15:31:07.176481+00:00"
  },
  "c44277ff0597923c6275930c59af3302": {

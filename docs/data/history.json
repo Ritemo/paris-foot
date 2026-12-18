@@ -98,7 +98,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-18T06:31:02.521943+00:00"
+   "proposed_at": "2026-12-18T06:31:02.521943+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-19|nba-401910135:2|nba-401910142:1",
@@ -148,7 +149,108 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-18T06:31:02.521943+00:00"
+   "proposed_at": "2026-12-18T06:31:02.521943+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-19|nba-401910142:1|nba-401910143:1",
+   "day": "2026-12-19",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910142",
+     "league": "NBA",
+     "kickoff": "2026-12-19T01:00:00Z",
+     "home": "Minnesota Timberwolves",
+     "away": "Los Angeles Lakers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401892/min-twolves-vs-la-lakers",
+     "market": "1",
+     "label": "Victoire Minnesota Timberwolves",
+     "odds": 1.67,
+     "src": "unibet",
+     "p": 0.5896,
+     "ev": -0.0154
+    },
+    {
+     "match_id": "nba-401910143",
+     "league": "NBA",
+     "kickoff": "2026-12-19T01:00:00Z",
+     "home": "New Orleans Pelicans",
+     "away": "Sacramento Kings",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401871/no-pelicans-vs-sac-kings",
+     "market": "1",
+     "label": "Victoire New Orleans Pelicans",
+     "odds": 1.26,
+     "src": "unibet",
+     "p": 0.7254,
+     "ev": -0.0859
+    }
+   ],
+   "odds": 2.1,
+   "p": 0.4277,
+   "cost": 0.1,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-18T18:31:10.081050+00:00"
+  },
+  {
+   "id": "2026-12-19|nba-401910133:2|nba-401910140:2",
+   "day": "2026-12-19",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910140",
+     "league": "NBA",
+     "kickoff": "2026-12-19T01:00:00Z",
+     "home": "Memphis Grizzlies",
+     "away": "Houston Rockets",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401891/mem-grizzlies-vs-hou-rockets",
+     "market": "2",
+     "label": "Victoire Houston Rockets",
+     "odds": 1.51,
+     "src": "unibet",
+     "p": 0.6534,
+     "ev": -0.0134
+    },
+    {
+     "match_id": "nba-401910133",
+     "league": "NBA",
+     "kickoff": "2026-12-19T00:00:00Z",
+     "home": "Charlotte Hornets",
+     "away": "Oklahoma City Thunder",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401882/cha-hornets-vs-okc-thunder",
+     "market": "2",
+     "label": "Victoire Oklahoma City Thunder",
+     "odds": 1.52,
+     "src": "unibet",
+     "p": 0.5986,
+     "ev": -0.0901
+    }
+   ],
+   "odds": 2.3,
+   "p": 0.3911,
+   "cost": 0.1023,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-18T18:31:10.081050+00:00"
   },
   {
    "id": "2026-12-19|49b6a52e56428849ae93399bf72cae75:1|592b678b0f51776333175cc4990ca4fd:1|609b2e14389497dc5d19d823b8afba64:2|89ba6600a4435ce9f3105249d817181f:1",
@@ -321,7 +423,94 @@
    "stars": 0,
    "stake": 1,
    "status": "en attente",
-   "proposed_at": "2026-12-18T15:31:07.176481+00:00"
+   "proposed_at": "2026-12-18T15:31:07.176481+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-19|49b6a52e56428849ae93399bf72cae75:1|592b678b0f51776333175cc4990ca4fd:2|609b2e14389497dc5d19d823b8afba64:2|6a21bda9a4928a268d1cf1c325cc4c2e:1",
+   "day": "2026-12-19",
+   "kind": "folie",
+   "legs": [
+    {
+     "match_id": "609b2e14389497dc5d19d823b8afba64",
+     "league": "Serie A",
+     "kickoff": "2026-12-19T19:45:00Z",
+     "home": "AS Roma",
+     "away": "Juventus",
+     "fd_home": "Roma",
+     "fd_away": "Juventus",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
+     "market": "2",
+     "label": "Victoire Juventus",
+     "odds": 3.6,
+     "src": "unibet",
+     "p": 0.2594,
+     "ev": -0.0662
+    },
+    {
+     "match_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T17:30:00Z",
+     "home": "Liverpool",
+     "away": "Tottenham Hotspur",
+     "fd_home": "Liverpool",
+     "fd_away": "Tottenham",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405515/liverpool-vs-tottenham",
+     "market": "1",
+     "label": "Victoire Liverpool",
+     "odds": 1.78,
+     "src": "unibet",
+     "p": 0.5191,
+     "ev": -0.076
+    },
+    {
+     "match_id": "592b678b0f51776333175cc4990ca4fd",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "FSV Mainz 05",
+     "away": "1. FC Köln",
+     "fd_home": "Mainz",
+     "fd_away": "FC Koln",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397735/mayence-vs-cologne",
+     "market": "2",
+     "label": "Victoire 1. FC Köln",
+     "odds": 3.2,
+     "src": "unibet",
+     "p": 0.2886,
+     "ev": -0.0765
+    },
+    {
+     "match_id": "49b6a52e56428849ae93399bf72cae75",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "Elversberg",
+     "away": "Hamburger SV",
+     "fd_home": "Elversberg",
+     "fd_away": "Hamburg",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
+     "market": "1",
+     "label": "Victoire Elversberg",
+     "odds": 1.66,
+     "src": "unibet",
+     "p": 0.5473,
+     "ev": -0.0915
+    }
+   ],
+   "odds": 34.04,
+   "p": 0.0213,
+   "cost": 0.2761,
+   "stars": 0,
+   "stake": 1,
+   "status": "en attente",
+   "proposed_at": "2026-12-18T18:31:10.081050+00:00"
   },
   {
    "id": "2026-12-18|026080c40e97796947786400a5843ec9:+3.5|2d1953b6e59e78fc4fa48b33501f0ed4:2|a59c135ff20f24b122d68dc19653f8b5:+2.5",
@@ -22843,5 +23032,5 @@
   "bilan_mise_suggeree": -90.73,
   "mise_suggeree_totale": 417
  },
- "updated": "2026-12-18T15:31:07.176481+00:00"
+ "updated": "2026-12-18T18:31:10.081050+00:00"
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:31:10.081050+00:00",
+ "generated_at": "2026-12-18T18:53:22.383626+00:00",
  "credits_remaining": 324,
  "combos": [
   {
@@ -4032,7 +4032,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -4187,7 +4187,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -4627,19 +4627,19 @@
      "label": "Plus de 213,5 points",
      "odds": 1.67,
      "src": "estimee",
-     "p": 0.5087,
-     "ev": -0.1505,
+     "p": 0.5108,
+     "ev": -0.147,
      "raw_odds": 1.73,
      "adj": 0.966
     },
     {
      "market": "-213.5",
      "label": "Moins de 213,5 points",
-     "odds": 1.72,
+     "odds": 1.73,
      "src": "estimee",
-     "p": 0.4913,
-     "ev": -0.155,
-     "raw_odds": 1.78,
+     "p": 0.4892,
+     "ev": -0.1537,
+     "raw_odds": 1.79,
      "adj": 0.966
     }
    ],
@@ -4820,7 +4820,7 @@
     }
    ],
    "link": null,
-   "odds_at": "2026-12-18T18:31:10.081050+00:00"
+   "odds_at": "2026-12-18T18:53:22.383626+00:00"
   },
   {
    "id": "nba-401910140",
@@ -5430,7 +5430,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404976/brentford-vs-newcastle",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -5595,7 +5595,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384241/fc-séville-vs-santander",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -5750,7 +5750,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404614/sassuolo-vs-parme",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -5905,7 +5905,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397735/mayence-vs-cologne",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6060,7 +6060,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397734/augsburg-vs-paderborn",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6215,7 +6215,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397733/leverkusen-vs-ein.francfort",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6370,7 +6370,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6535,7 +6535,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404977/bournemouth-vs-coventry",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6690,7 +6690,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404978/leeds-utd-vs-fulham",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6704,42 +6704,42 @@
    "fd_home": "Man City",
    "fd_away": "Hull",
    "lambdas": [
-    2.646,
-    0.871
+    2.667,
+    0.85
    ],
    "model": true,
    "sel": [
     {
      "market": "1",
      "label": "Victoire Manchester City",
-     "odds": 1.2,
+     "odds": 1.19,
      "src": "unibet",
-     "p": 0.744,
-     "ev": -0.1072
+     "p": 0.7515,
+     "ev": -0.1057
     },
     {
      "market": "N",
      "label": "Match nul",
-     "odds": 6.0,
+     "odds": 6.1,
      "src": "unibet",
-     "p": 0.1591,
-     "ev": -0.0454
+     "p": 0.156,
+     "ev": -0.0484
     },
     {
      "market": "2",
      "label": "Victoire Hull City",
-     "odds": 9.0,
+     "odds": 9.5,
      "src": "unibet",
-     "p": 0.097,
-     "ev": -0.127
+     "p": 0.0925,
+     "ev": -0.1212
     },
     {
      "market": "+3.5",
      "label": "Plus de 3,5 buts",
      "odds": 1.83,
      "src": "pmu",
-     "p": 0.4638,
-     "ev": -0.1512,
+     "p": 0.4637,
+     "ev": -0.1514,
      "raw_odds": 1.91,
      "adj": 0.958
     },
@@ -6748,19 +6748,19 @@
      "label": "Moins de 3,5 buts",
      "odds": 1.6,
      "src": "pmu",
-     "p": 0.5362,
-     "ev": -0.1421,
+     "p": 0.5363,
+     "ev": -0.1419,
      "raw_odds": 1.67,
      "adj": 0.958
     },
     {
      "market": "N2",
      "label": "Hull City ou nul",
-     "odds": 3.46,
+     "odds": 3.57,
      "src": "estimee",
-     "p": 0.256,
-     "ev": -0.1142,
-     "raw_odds": 3.52,
+     "p": 0.2485,
+     "ev": -0.1129,
+     "raw_odds": 3.63,
      "adj": 0.984
     },
     {
@@ -6768,29 +6768,29 @@
      "label": "Pas de match nul",
      "odds": 1.05,
      "src": "estimee",
-     "p": 0.8409,
-     "ev": -0.1171,
+     "p": 0.844,
+     "ev": -0.1138,
      "raw_odds": 1.07,
      "adj": 0.984
     },
     {
      "market": "BTTS",
      "label": "Les deux équipes marquent",
-     "odds": 1.58,
+     "odds": 1.6,
      "src": "estimee",
-     "p": 0.5441,
-     "ev": -0.1403,
-     "raw_odds": 1.65,
+     "p": 0.5366,
+     "ev": -0.1414,
+     "raw_odds": 1.68,
      "adj": 0.955
     },
     {
      "market": "NBTTS",
      "label": "Une équipe au moins ne marque pas",
-     "odds": 1.88,
+     "odds": 1.85,
      "src": "estimee",
-     "p": 0.4559,
-     "ev": -0.1429,
-     "raw_odds": 1.97,
+     "p": 0.4634,
+     "ev": -0.1427,
+     "raw_odds": 1.94,
      "adj": 0.955
     },
     {
@@ -6798,8 +6798,8 @@
      "label": "Plus de 1,5 buts",
      "odds": 1.02,
      "src": "estimee",
-     "p": 0.8682,
-     "ev": -0.1144,
+     "p": 0.8681,
+     "ev": -0.1145,
      "raw_odds": 1.04,
      "adj": 0.977
     },
@@ -6808,19 +6808,19 @@
      "label": "Moins de 1,5 buts",
      "odds": 6.67,
      "src": "estimee",
-     "p": 0.1318,
-     "ev": -0.1209,
+     "p": 0.1319,
+     "ev": -0.1202,
      "raw_odds": 6.83,
      "adj": 0.977
     },
     {
      "market": "+2.5",
      "label": "Plus de 2,5 buts",
-     "odds": 1.29,
+     "odds": 1.3,
      "src": "estimee",
-     "p": 0.6793,
-     "ev": -0.1237,
-     "raw_odds": 1.32,
+     "p": 0.6792,
+     "ev": -0.117,
+     "raw_odds": 1.33,
      "adj": 0.977
     },
     {
@@ -6828,24 +6828,24 @@
      "label": "Moins de 2,5 buts",
      "odds": 2.75,
      "src": "estimee",
-     "p": 0.3207,
-     "ev": -0.1181,
+     "p": 0.3208,
+     "ev": -0.1178,
      "raw_odds": 2.81,
      "adj": 0.977
     },
     {
      "market": "H1",
      "label": "Manchester City gagne par 2 buts ou + (handicap -1)",
-     "odds": 1.73,
+     "odds": 1.7,
      "src": "estimee",
-     "p": 0.5118,
-     "ev": -0.1146,
-     "raw_odds": 1.76,
+     "p": 0.5206,
+     "ev": -0.115,
+     "raw_odds": 1.73,
      "adj": 0.983
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404979/man.-city-vs-hull-city",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7000,7 +7000,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384244/cf-valence-vs-espanyol",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7155,7 +7155,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404615/milan-ac-vs-como-1907",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7310,7 +7310,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405515/liverpool-vs-tottenham",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7465,7 +7465,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384245/osasuna-vs-villarreal",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7479,42 +7479,42 @@
    "fd_home": "RB Leipzig",
    "fd_away": "Dortmund",
    "lambdas": [
-    2.122,
-    1.617
+    2.119,
+    1.62
    ],
    "model": true,
    "sel": [
     {
      "market": "1",
      "label": "Victoire RB Leipzig",
-     "odds": 1.84,
+     "odds": 1.85,
      "src": "unibet",
-     "p": 0.4883,
-     "ev": -0.1015
+     "p": 0.4872,
+     "ev": -0.0987
     },
     {
      "market": "N",
      "label": "Match nul",
      "odds": 4.1,
      "src": "unibet",
-     "p": 0.2192,
-     "ev": -0.1013
+     "p": 0.2193,
+     "ev": -0.1009
     },
     {
      "market": "2",
      "label": "Victoire Borussia Dortmund",
      "odds": 3.1,
      "src": "unibet",
-     "p": 0.2925,
-     "ev": -0.0933
+     "p": 0.2935,
+     "ev": -0.0902
     },
     {
      "market": "+3.5",
      "label": "Plus de 3,5 buts",
      "odds": 1.66,
      "src": "pmu",
-     "p": 0.5107,
-     "ev": -0.1522,
+     "p": 0.5106,
+     "ev": -0.1524,
      "raw_odds": 1.73,
      "adj": 0.958
     },
@@ -7523,19 +7523,19 @@
      "label": "Moins de 3,5 buts",
      "odds": 1.75,
      "src": "pmu",
-     "p": 0.4893,
-     "ev": -0.1437,
+     "p": 0.4894,
+     "ev": -0.1435,
      "raw_odds": 1.83,
      "adj": 0.958
     },
     {
      "market": "1N",
      "label": "RB Leipzig ou nul",
-     "odds": 1.25,
+     "odds": 1.26,
      "src": "estimee",
-     "p": 0.7075,
-     "ev": -0.1156,
-     "raw_odds": 1.27,
+     "p": 0.7065,
+     "ev": -0.1098,
+     "raw_odds": 1.28,
      "adj": 0.984
     },
     {
@@ -7543,19 +7543,19 @@
      "label": "Borussia Dortmund ou nul",
      "odds": 1.73,
      "src": "estimee",
-     "p": 0.5117,
-     "ev": -0.1148,
+     "p": 0.5128,
+     "ev": -0.1129,
      "raw_odds": 1.76,
      "adj": 0.984
     },
     {
      "market": "12",
      "label": "Pas de match nul",
-     "odds": 1.13,
+     "odds": 1.14,
      "src": "estimee",
-     "p": 0.7808,
-     "ev": -0.1177,
-     "raw_odds": 1.15,
+     "p": 0.7807,
+     "ev": -0.11,
+     "raw_odds": 1.16,
      "adj": 0.984
     },
     {
@@ -7563,54 +7563,54 @@
      "label": "Les deux équipes marquent",
      "odds": 1.21,
      "src": "estimee",
-     "p": 0.7085,
-     "ev": -0.1427,
+     "p": 0.7086,
+     "ev": -0.1426,
      "raw_odds": 1.27,
      "adj": 0.955
     },
     {
      "market": "NBTTS",
      "label": "Une équipe au moins ne marque pas",
-     "odds": 2.95,
+     "odds": 2.96,
      "src": "estimee",
-     "p": 0.2915,
-     "ev": -0.1401,
-     "raw_odds": 3.09,
+     "p": 0.2914,
+     "ev": -0.1375,
+     "raw_odds": 3.1,
      "adj": 0.955
     },
     {
      "market": "-1.5",
      "label": "Moins de 1,5 buts",
-     "odds": 8.04,
+     "odds": 8.06,
      "src": "estimee",
      "p": 0.1094,
-     "ev": -0.1204,
-     "raw_odds": 8.23,
+     "ev": -0.1182,
+     "raw_odds": 8.25,
      "adj": 0.977
     },
     {
      "market": "+2.5",
      "label": "Plus de 2,5 buts",
-     "odds": 1.22,
+     "odds": 1.23,
      "src": "estimee",
-     "p": 0.7183,
-     "ev": -0.1237,
-     "raw_odds": 1.25,
+     "p": 0.7182,
+     "ev": -0.1166,
+     "raw_odds": 1.26,
      "adj": 0.977
     },
     {
      "market": "-2.5",
      "label": "Moins de 2,5 buts",
-     "odds": 3.13,
+     "odds": 3.14,
      "src": "estimee",
-     "p": 0.2817,
-     "ev": -0.1183,
-     "raw_odds": 3.2,
+     "p": 0.2818,
+     "ev": -0.1151,
+     "raw_odds": 3.21,
      "adj": 0.977
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397732/rb-leipzig-vs-dortmund",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7765,7 +7765,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7920,7 +7920,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384243/fc-barcelone-vs-real-sociedad",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8075,7 +8075,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404617/fiorentina-vs-bologne",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8240,7 +8240,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384242/rayo-vallecano-vs-malaga",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8395,7 +8395,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404981/brighton-hove-vs-ipswich",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8550,7 +8550,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405255/sunderland-vs-crystal-palace",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8705,7 +8705,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404980/nottingham-f.-vs-everton",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8860,7 +8860,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404622/torino-vs-cagliari",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9015,7 +9015,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404621/venezia-fc-vs-ac-monza",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9170,7 +9170,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3401066/fribourg-vs-stuttgart",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9325,7 +9325,7 @@
     }
    ],
    "link": null,
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9490,7 +9490,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405516/arsenal-vs-man.-united",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9504,42 +9504,42 @@
    "fd_home": "Union Berlin",
    "fd_away": "Hoffenheim",
    "lambdas": [
-    1.384,
-    2.094
+    1.398,
+    2.08
    ],
    "model": true,
    "sel": [
     {
      "market": "1",
      "label": "Victoire Union Berlin",
-     "odds": 3.7,
+     "odds": 3.6,
      "src": "unibet",
-     "p": 0.2476,
-     "ev": -0.0839
+     "p": 0.2523,
+     "ev": -0.0917
     },
     {
      "market": "N",
      "label": "Match nul",
      "odds": 3.9,
      "src": "unibet",
-     "p": 0.2219,
-     "ev": -0.1346
+     "p": 0.2228,
+     "ev": -0.1311
     },
     {
      "market": "2",
      "label": "Victoire TSG Hoffenheim",
-     "odds": 1.69,
+     "odds": 1.7,
      "src": "unibet",
-     "p": 0.5306,
-     "ev": -0.1033
+     "p": 0.5249,
+     "ev": -0.1077
     },
     {
      "market": "+3.5",
      "label": "Plus de 3,5 buts",
      "odds": 1.85,
      "src": "pmu",
-     "p": 0.4558,
-     "ev": -0.1568,
+     "p": 0.4559,
+     "ev": -0.1566,
      "raw_odds": 1.93,
      "adj": 0.958
     },
@@ -9548,19 +9548,19 @@
      "label": "Moins de 3,5 buts",
      "odds": 1.57,
      "src": "pmu",
-     "p": 0.5442,
-     "ev": -0.1456,
+     "p": 0.5441,
+     "ev": -0.1458,
      "raw_odds": 1.64,
      "adj": 0.958
     },
     {
      "market": "1N",
      "label": "Union Berlin ou nul",
-     "odds": 1.87,
+     "odds": 1.85,
      "src": "estimee",
-     "p": 0.4694,
-     "ev": -0.1222,
-     "raw_odds": 1.9,
+     "p": 0.4751,
+     "ev": -0.1211,
+     "raw_odds": 1.88,
      "adj": 0.984
     },
     {
@@ -9568,8 +9568,8 @@
      "label": "TSG Hoffenheim ou nul",
      "odds": 1.17,
      "src": "estimee",
-     "p": 0.7524,
-     "ev": -0.1197,
+     "p": 0.7477,
+     "ev": -0.1252,
      "raw_odds": 1.19,
      "adj": 0.984
     },
@@ -9578,19 +9578,19 @@
      "label": "Pas de match nul",
      "odds": 1.13,
      "src": "estimee",
-     "p": 0.7781,
-     "ev": -0.1207,
+     "p": 0.7772,
+     "ev": -0.1218,
      "raw_odds": 1.15,
      "adj": 0.984
     },
     {
      "market": "BTTS",
      "label": "Les deux équipes marquent",
-     "odds": 1.29,
+     "odds": 1.28,
      "src": "estimee",
-     "p": 0.6609,
-     "ev": -0.1474,
-     "raw_odds": 1.35,
+     "p": 0.6627,
+     "ev": -0.1517,
+     "raw_odds": 1.34,
      "adj": 0.955
     },
     {
@@ -9598,44 +9598,44 @@
      "label": "Une équipe au moins ne marque pas",
      "odds": 2.52,
      "src": "estimee",
-     "p": 0.3391,
-     "ev": -0.1455,
+     "p": 0.3373,
+     "ev": -0.15,
      "raw_odds": 2.64,
      "adj": 0.955
     },
     {
      "market": "-1.5",
      "label": "Moins de 1,5 buts",
-     "odds": 6.5,
+     "odds": 6.48,
      "src": "estimee",
-     "p": 0.1345,
-     "ev": -0.1257,
-     "raw_odds": 6.65,
+     "p": 0.1344,
+     "ev": -0.1291,
+     "raw_odds": 6.63,
      "adj": 0.977
     },
     {
      "market": "+2.5",
      "label": "Plus de 2,5 buts",
-     "odds": 1.3,
+     "odds": 1.29,
      "src": "estimee",
-     "p": 0.6724,
-     "ev": -0.1259,
-     "raw_odds": 1.33,
+     "p": 0.6726,
+     "ev": -0.1323,
+     "raw_odds": 1.32,
      "adj": 0.977
     },
     {
      "market": "-2.5",
      "label": "Moins de 2,5 buts",
-     "odds": 2.67,
+     "odds": 2.66,
      "src": "estimee",
-     "p": 0.3276,
-     "ev": -0.1253,
-     "raw_odds": 2.73,
+     "p": 0.3274,
+     "ev": -0.1291,
+     "raw_odds": 2.72,
      "adj": 0.977
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397969/union-berlin-vs-hoffenheim",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9790,7 +9790,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404624/genoa-vs-udinese",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9945,7 +9945,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384240/alaves-vs-elche",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10100,7 +10100,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384238/getafe-vs-levante",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10255,7 +10255,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397968/schalke-04-vs-m'gladbach",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10410,7 +10410,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404628/atalanta-vs-naples",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10555,7 +10555,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384237/la-corogne-vs-real-madrid",
-   "odds_at": "2026-12-18T18:31:10.081050+00:00",
+   "odds_at": "2026-12-18T18:53:22.383626+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   }
  ]

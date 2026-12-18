@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-18T18:59:43.224160+00:00",
- "credits_remaining": 324,
+ "generated_at": "2026-12-18T19:00:50.236222+00:00",
+ "credits_remaining": 322,
  "combos": [
   {
    "id": "2026-12-18|nba-401910131:1|nba-401910132:HR2:+5",
@@ -391,57 +391,59 @@
    "proposed_at": "2026-12-18T18:31:10.081050+00:00"
   },
   {
-   "id": "2026-12-19|nba-401910133:2|nba-401910140:2",
+   "id": "2026-12-19|6a21bda9a4928a268d1cf1c325cc4c2e:1|a90601b768f09fe6c95f4fbf5ff895cb:+3.5",
    "day": "2026-12-19",
    "kind": "x2",
    "legs": [
     {
-     "match_id": "nba-401910140",
-     "league": "NBA",
-     "kickoff": "2026-12-19T01:00:00Z",
-     "home": "Memphis Grizzlies",
-     "away": "Houston Rockets",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401891/mem-grizzlies-vs-hou-rockets",
-     "market": "2",
-     "label": "Victoire Houston Rockets",
-     "odds": 1.51,
+     "match_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T17:30:00Z",
+     "home": "Liverpool",
+     "away": "Tottenham Hotspur",
+     "fd_home": "Liverpool",
+     "fd_away": "Tottenham",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405515/liverpool-vs-tottenham",
+     "market": "1",
+     "label": "Victoire Liverpool",
+     "odds": 1.78,
      "src": "unibet",
-     "p": 0.6534,
-     "ev": -0.0134
+     "p": 0.5191,
+     "ev": -0.076
     },
     {
-     "match_id": "nba-401910133",
-     "league": "NBA",
-     "kickoff": "2026-12-19T00:00:00Z",
-     "home": "Charlotte Hornets",
-     "away": "Oklahoma City Thunder",
+     "match_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "home": "La Saint-Pierre Milizac",
+     "away": "Paris Saint Germain",
      "fd_home": null,
      "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401882/cha-hornets-vs-okc-thunder",
-     "market": "2",
-     "label": "Victoire Oklahoma City Thunder",
-     "odds": 1.52,
-     "src": "unibet",
-     "p": 0.5986,
-     "ev": -0.0901
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
+     "adj": 0.977
     }
    ],
-   "odds": 2.3,
-   "p": 0.3911,
-   "cost": 0.1023,
+   "odds": 2.24,
+   "p": 0.3813,
+   "cost": 0.1448,
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-18T18:31:10.081050+00:00"
+   "proposed_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
-   "id": "2026-12-19|49b6a52e56428849ae93399bf72cae75:1|592b678b0f51776333175cc4990ca4fd:2|609b2e14389497dc5d19d823b8afba64:2|6a21bda9a4928a268d1cf1c325cc4c2e:1",
+   "id": "2026-12-19|3add2b0849d274730c90f9efa0dbbfcb:1|592b678b0f51776333175cc4990ca4fd:2|609b2e14389497dc5d19d823b8afba64:2|6a21bda9a4928a268d1cf1c325cc4c2e:1",
    "day": "2026-12-19",
    "kind": "folie",
    "legs": [
@@ -500,34 +502,84 @@
      "ev": -0.0765
     },
     {
-     "match_id": "49b6a52e56428849ae93399bf72cae75",
-     "league": "Bundesliga",
+     "match_id": "3add2b0849d274730c90f9efa0dbbfcb",
+     "league": "Coupe de France",
      "kickoff": "2026-12-19T14:30:00Z",
-     "home": "Elversberg",
-     "away": "Hamburger SV",
-     "fd_home": "Elversberg",
-     "fd_away": "Hamburg",
-     "div": "D1",
+     "home": "FC Chambly Oise",
+     "away": "SAS Épinal",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
+     "link": null,
      "market": "1",
-     "label": "Victoire Elversberg",
-     "odds": 1.66,
-     "src": "unibet",
-     "p": 0.5473,
-     "ev": -0.0915
+     "label": "Victoire FC Chambly Oise",
+     "odds": 1.83,
+     "src": "betclic",
+     "p": 0.4979,
+     "ev": -0.0888
     }
    ],
-   "odds": 34.04,
-   "p": 0.0213,
-   "cost": 0.2761,
+   "odds": 37.53,
+   "p": 0.0193,
+   "cost": 0.2739,
    "stars": 0,
    "stake": 1,
    "status": "en attente",
-   "proposed_at": "2026-12-18T18:31:10.081050+00:00"
+   "proposed_at": "2026-12-18T19:00:50.236222+00:00"
   }
  ],
  "alts": [
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    }
+   ],
+   "odds": 1.68,
+   "p": 0.4993,
+   "cost": 0.1628,
+   "stars": 3,
+   "stake": 4,
+   "status": "en attente",
+   "alt": true
+  },
   {
    "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:+2.5",
    "day": "2026-12-18",
@@ -581,9 +633,61 @@
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:-3.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:BTTS|e5c8e722a6d26191d87b28c3da889e9d:2",
    "day": "2026-12-18",
    "kind": "x2",
+   "legs": [
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.38,
+     "src": "estimee",
+     "p": 0.6513,
+     "ev": -0.1012,
+     "raw_odds": 1.45,
+     "adj": 0.955
+    }
+   ],
+   "odds": 1.77,
+   "p": 0.4514,
+   "cost": 0.2028,
+   "stars": 2,
+   "stake": 4,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:2|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x3",
    "legs": [
     {
      "match_id": "026080c40e97796947786400a5843ec9",
@@ -614,21 +718,89 @@
      "div": "I1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "-3.5",
-     "label": "Moins de 3,5 buts",
-     "odds": 1.5,
-     "src": "pmu",
-     "p": 0.5641,
-     "ev": -0.1538,
-     "raw_odds": 1.57,
-     "adj": 0.958
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
     }
    ],
-   "odds": 1.97,
-   "p": 0.4064,
-   "cost": 0.2013,
-   "stars": 2,
+   "odds": 2.06,
+   "p": 0.3645,
+   "cost": 0.2482,
+   "stars": 3,
    "stake": 3,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|2d1953b6e59e78fc4fa48b33501f0ed4:+2.5|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.35,
+     "src": "estimee",
+     "p": 0.6551,
+     "ev": -0.1156,
+     "raw_odds": 1.38,
+     "adj": 0.977
+    }
+   ],
+   "odds": 1.73,
+   "p": 0.454,
+   "cost": 0.2155,
+   "stars": 2,
+   "stake": 4,
    "status": "en attente",
    "alt": true
   },
@@ -685,7 +857,7 @@
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:BTTS",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|aade37a549732a500c410e205ce8acb7:2",
    "day": "2026-12-18",
    "kind": "x2",
    "legs": [
@@ -708,39 +880,123 @@
      "ev": -0.0561
     },
     {
-     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-     "league": "Serie A",
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
      "kickoff": "2026-12-18T19:45:00Z",
-     "home": "Lecce",
-     "away": "Inter Milan",
-     "fd_home": "Lecce",
-     "fd_away": "Inter",
-     "div": "I1",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "BTTS",
-     "label": "Les deux équipes marquent",
-     "odds": 1.61,
-     "src": "estimee",
-     "p": 0.5335,
-     "ev": -0.1411,
-     "raw_odds": 1.69,
-     "adj": 0.955
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
     }
    ],
-   "odds": 2.11,
-   "p": 0.3844,
-   "cost": 0.1893,
+   "odds": 2.55,
+   "p": 0.3257,
+   "cost": 0.1679,
    "stars": 3,
-   "stake": 3,
+   "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:+3.5|2d1953b6e59e78fc4fa48b33501f0ed4:+2.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|13d45bffdf3c58f1504d344e68d2a919:2",
    "day": "2026-12-18",
    "kind": "x2",
    "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "13d45bffdf3c58f1504d344e68d2a919",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "FC Versailles",
+     "away": "Nantes",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407297/versailles-78-vs-nantes",
+     "market": "2",
+     "label": "Victoire Nantes",
+     "odds": 2.1,
+     "src": "unibet",
+     "p": 0.4256,
+     "ev": -0.1062
+    }
+   ],
+   "odds": 2.75,
+   "p": 0.3066,
+   "cost": 0.1563,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:+2.5|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
     {
      "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
      "league": "Serie A",
@@ -760,90 +1016,18 @@
      "ev": -0.1156,
      "raw_odds": 1.38,
      "adj": 0.977
-    },
-    {
-     "match_id": "026080c40e97796947786400a5843ec9",
-     "league": "Bundesliga",
-     "kickoff": "2026-12-18T19:30:00Z",
-     "home": "Bayern Munich",
-     "away": "Werder Bremen",
-     "fd_home": "Bayern Munich",
-     "fd_away": "Werder Bremen",
-     "div": "D1",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "+3.5",
-     "label": "Plus de 3,5 buts",
-     "odds": 1.49,
-     "src": "pmu",
-     "p": 0.5719,
-     "ev": -0.1479,
-     "raw_odds": 1.56,
-     "adj": 0.958
     }
    ],
-   "odds": 2.01,
-   "p": 0.3747,
-   "cost": 0.2464,
-   "stars": 2,
-   "stake": 3,
-   "status": "en attente",
-   "alt": true
-  },
-  {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:NBTTS",
-   "day": "2026-12-18",
-   "kind": "x2",
-   "legs": [
-    {
-     "match_id": "026080c40e97796947786400a5843ec9",
-     "league": "Bundesliga",
-     "kickoff": "2026-12-18T19:30:00Z",
-     "home": "Bayern Munich",
-     "away": "Werder Bremen",
-     "fd_home": "Bayern Munich",
-     "fd_away": "Werder Bremen",
-     "div": "D1",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "1",
-     "label": "Victoire Bayern Munich",
-     "odds": 1.31,
-     "src": "unibet",
-     "p": 0.7205,
-     "ev": -0.0561
-    },
-    {
-     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-     "league": "Serie A",
-     "kickoff": "2026-12-18T19:45:00Z",
-     "home": "Lecce",
-     "away": "Inter Milan",
-     "fd_home": "Lecce",
-     "fd_away": "Inter",
-     "div": "I1",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "NBTTS",
-     "label": "Une équipe au moins ne marque pas",
-     "odds": 1.84,
-     "src": "estimee",
-     "p": 0.4665,
-     "ev": -0.1416,
-     "raw_odds": 1.93,
-     "adj": 0.955
-    }
-   ],
-   "odds": 2.41,
-   "p": 0.3361,
-   "cost": 0.1898,
+   "odds": 2.26,
+   "p": 0.3271,
+   "cost": 0.2595,
    "stars": 3,
    "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|2d1953b6e59e78fc4fa48b33501f0ed4:-3.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|13d45bffdf3c58f1504d344e68d2a919:-2.5",
    "day": "2026-12-18",
    "kind": "x2",
    "legs": [
@@ -858,48 +1042,148 @@
      "div": "D1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "H1",
-     "label": "Bayern Munich gagne par 2 buts ou + (handicap -1)",
-     "odds": 1.85,
-     "src": "estimee",
-     "p": 0.5012,
-     "ev": -0.0728,
-     "raw_odds": 1.88,
-     "adj": 0.983
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
     },
     {
-     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-     "league": "Serie A",
+     "match_id": "13d45bffdf3c58f1504d344e68d2a919",
+     "league": "Coupe de France",
      "kickoff": "2026-12-18T19:45:00Z",
-     "home": "Lecce",
-     "away": "Inter Milan",
-     "fd_home": "Lecce",
-     "fd_away": "Inter",
-     "div": "I1",
+     "home": "FC Versailles",
+     "away": "Nantes",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "-3.5",
-     "label": "Moins de 3,5 buts",
-     "odds": 1.5,
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407297/versailles-78-vs-nantes",
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.65,
      "src": "pmu",
-     "p": 0.5641,
-     "ev": -0.1538,
-     "raw_odds": 1.57,
+     "p": 0.5185,
+     "ev": -0.1445,
+     "raw_odds": 1.72,
      "adj": 0.958
     }
    ],
-   "odds": 2.78,
-   "p": 0.2827,
-   "cost": 0.2154,
+   "odds": 2.16,
+   "p": 0.3736,
+   "cost": 0.1925,
    "stars": 2,
+   "stake": 3,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|e5c8e722a6d26191d87b28c3da889e9d:+2.5",
+   "day": "2026-12-18",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.66,
+     "src": "pmu",
+     "p": 0.5149,
+     "ev": -0.1453,
+     "raw_odds": 1.73,
+     "adj": 0.958
+    }
+   ],
+   "odds": 2.17,
+   "p": 0.371,
+   "cost": 0.1932,
+   "stars": 2,
+   "stake": 3,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|5bc94b00c11fbbbb4bb7bc8e4f17685c:2",
+   "day": "2026-12-18",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+     "market": "2",
+     "label": "Victoire Angers",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.4849,
+     "ev": -0.1272
+    }
+   ],
+   "odds": 2.36,
+   "p": 0.3494,
+   "cost": 0.1762,
+   "stars": 3,
    "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:+3.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:2|5bc94b00c11fbbbb4bb7bc8e4f17685c:2",
    "day": "2026-12-18",
-   "kind": "x2",
+   "kind": "x3",
    "legs": [
     {
      "match_id": "026080c40e97796947786400a5843ec9",
@@ -930,28 +1214,44 @@
      "div": "I1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "+3.5",
-     "label": "Plus de 3,5 buts",
-     "odds": 1.94,
-     "src": "pmu",
-     "p": 0.4359,
-     "ev": -0.1544,
-     "raw_odds": 2.02,
-     "adj": 0.958
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
+    {
+     "match_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+     "market": "2",
+     "label": "Victoire Angers",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.4849,
+     "ev": -0.1272
     }
    ],
-   "odds": 2.54,
-   "p": 0.3141,
-   "cost": 0.2018,
-   "stars": 2,
+   "odds": 2.9,
+   "p": 0.255,
+   "cost": 0.2603,
+   "stars": 3,
    "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:+3.5|2d1953b6e59e78fc4fa48b33501f0ed4:NBTTS",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:2|5bc94b00c11fbbbb4bb7bc8e4f17685c:+2.5",
    "day": "2026-12-18",
-   "kind": "x2",
+   "kind": "x3",
    "legs": [
     {
      "match_id": "026080c40e97796947786400a5843ec9",
@@ -964,14 +1264,12 @@
      "div": "D1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "+3.5",
-     "label": "Plus de 3,5 buts",
-     "odds": 1.49,
-     "src": "pmu",
-     "p": 0.5719,
-     "ev": -0.1479,
-     "raw_odds": 1.56,
-     "adj": 0.958
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
     },
     {
      "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -984,29 +1282,65 @@
      "div": "I1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "NBTTS",
-     "label": "Une équipe au moins ne marque pas",
-     "odds": 1.84,
-     "src": "estimee",
-     "p": 0.4665,
-     "ev": -0.1416,
-     "raw_odds": 1.93,
-     "adj": 0.955
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
+    {
+     "match_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.71,
+     "src": "pmu",
+     "p": 0.5007,
+     "ev": -0.1438,
+     "raw_odds": 1.78,
+     "adj": 0.958
     }
    ],
-   "odds": 2.74,
-   "p": 0.2668,
-   "cost": 0.2686,
+   "odds": 2.76,
+   "p": 0.2634,
+   "cost": 0.2743,
    "stars": 2,
    "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|2d1953b6e59e78fc4fa48b33501f0ed4:+3.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|2d1953b6e59e78fc4fa48b33501f0ed4:2|e5c8e722a6d26191d87b28c3da889e9d:2",
    "day": "2026-12-18",
-   "kind": "x2",
+   "kind": "x3",
    "legs": [
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
     {
      "match_id": "026080c40e97796947786400a5843ec9",
      "league": "Bundesliga",
@@ -1028,39 +1362,73 @@
      "adj": 0.983
     },
     {
-     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-     "league": "Serie A",
-     "kickoff": "2026-12-18T19:45:00Z",
-     "home": "Lecce",
-     "away": "Inter Milan",
-     "fd_home": "Lecce",
-     "fd_away": "Inter",
-     "div": "I1",
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "+3.5",
-     "label": "Plus de 3,5 buts",
-     "odds": 1.94,
-     "src": "pmu",
-     "p": 0.4359,
-     "ev": -0.1544,
-     "raw_odds": 2.02,
-     "adj": 0.958
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
     }
    ],
-   "odds": 3.59,
-   "p": 0.2185,
-   "cost": 0.216,
-   "stars": 1,
-   "stake": 1,
+   "odds": 2.91,
+   "p": 0.2536,
+   "cost": 0.2615,
+   "stars": 3,
+   "stake": 2,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:-3.5|2d1953b6e59e78fc4fa48b33501f0ed4:H2",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:H2|e5c8e722a6d26191d87b28c3da889e9d:2",
    "day": "2026-12-18",
-   "kind": "x2",
+   "kind": "x3",
    "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
     {
      "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
      "league": "Serie A",
@@ -1080,7 +1448,21 @@
      "ev": -0.1117,
      "raw_odds": 1.84,
      "adj": 0.983
-    },
+    }
+   ],
+   "odds": 3.04,
+   "p": 0.2451,
+   "cost": 0.2563,
+   "stars": 3,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:2|aade37a549732a500c410e205ce8acb7:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
     {
      "match_id": "026080c40e97796947786400a5843ec9",
      "league": "Bundesliga",
@@ -1092,26 +1474,60 @@
      "div": "D1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "-3.5",
-     "label": "Moins de 3,5 buts",
-     "odds": 1.98,
-     "src": "pmu",
-     "p": 0.4281,
-     "ev": -0.1524,
-     "raw_odds": 2.07,
-     "adj": 0.958
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
     }
    ],
-   "odds": 3.58,
-   "p": 0.2101,
-   "cost": 0.2471,
-   "stars": 1,
+   "odds": 3.14,
+   "p": 0.2378,
+   "cost": 0.2528,
+   "stars": 2,
    "stake": 1,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:-3.5|2d1953b6e59e78fc4fa48b33501f0ed4:NBTTS",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|aade37a549732a500c410e205ce8acb7:2",
    "day": "2026-12-18",
    "kind": "x2",
    "legs": [
@@ -1126,46 +1542,114 @@
      "div": "D1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "-3.5",
-     "label": "Moins de 3,5 buts",
-     "odds": 1.98,
-     "src": "pmu",
-     "p": 0.4281,
-     "ev": -0.1524,
-     "raw_odds": 2.07,
-     "adj": 0.958
-    },
-    {
-     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
-     "league": "Serie A",
-     "kickoff": "2026-12-18T19:45:00Z",
-     "home": "Lecce",
-     "away": "Inter Milan",
-     "fd_home": "Lecce",
-     "fd_away": "Inter",
-     "div": "I1",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "NBTTS",
-     "label": "Une équipe au moins ne marque pas",
-     "odds": 1.84,
+     "market": "H1",
+     "label": "Bayern Munich gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.85,
      "src": "estimee",
-     "p": 0.4665,
-     "ev": -0.1416,
-     "raw_odds": 1.93,
-     "adj": 0.955
+     "p": 0.5012,
+     "ev": -0.0728,
+     "raw_odds": 1.88,
+     "adj": 0.983
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
     }
    ],
-   "odds": 3.64,
-   "p": 0.1997,
-   "cost": 0.2724,
-   "stars": 1,
+   "odds": 3.61,
+   "p": 0.2266,
+   "cost": 0.1826,
+   "stars": 2,
    "stake": 1,
    "status": "en attente",
    "alt": true
   },
   {
-   "id": "2026-12-18|026080c40e97796947786400a5843ec9:-3.5|2d1953b6e59e78fc4fa48b33501f0ed4:+3.5",
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:+2.5|aade37a549732a500c410e205ce8acb7:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    },
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.35,
+     "src": "estimee",
+     "p": 0.6551,
+     "ev": -0.1156,
+     "raw_odds": 1.38,
+     "adj": 0.977
+    }
+   ],
+   "odds": 3.45,
+   "p": 0.2134,
+   "cost": 0.2641,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|13d45bffdf3c58f1504d344e68d2a919:2",
    "day": "2026-12-18",
    "kind": "x2",
    "legs": [
@@ -1180,14 +1664,150 @@
      "div": "D1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-     "market": "-3.5",
-     "label": "Moins de 3,5 buts",
-     "odds": 1.98,
-     "src": "pmu",
-     "p": 0.4281,
-     "ev": -0.1524,
-     "raw_odds": 2.07,
-     "adj": 0.958
+     "market": "H1",
+     "label": "Bayern Munich gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.85,
+     "src": "estimee",
+     "p": 0.5012,
+     "ev": -0.0728,
+     "raw_odds": 1.88,
+     "adj": 0.983
+    },
+    {
+     "match_id": "13d45bffdf3c58f1504d344e68d2a919",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "FC Versailles",
+     "away": "Nantes",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407297/versailles-78-vs-nantes",
+     "market": "2",
+     "label": "Victoire Nantes",
+     "odds": 2.1,
+     "src": "unibet",
+     "p": 0.4256,
+     "ev": -0.1062
+    }
+   ],
+   "odds": 3.89,
+   "p": 0.2133,
+   "cost": 0.1713,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|aade37a549732a500c410e205ce8acb7:2|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    }
+   ],
+   "odds": 3.27,
+   "p": 0.2257,
+   "cost": 0.2619,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:H2|aade37a549732a500c410e205ce8acb7:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
     },
     {
      "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -1200,20 +1820,298 @@
      "div": "I1",
      "sport": "foot",
      "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-     "market": "+3.5",
-     "label": "Plus de 3,5 buts",
-     "odds": 1.94,
-     "src": "pmu",
-     "p": 0.4359,
-     "ev": -0.1544,
-     "raw_odds": 2.02,
-     "adj": 0.958
+     "market": "H2",
+     "label": "Inter Milan gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.81,
+     "src": "estimee",
+     "p": 0.4908,
+     "ev": -0.1117,
+     "raw_odds": 1.84,
+     "adj": 0.983
     }
    ],
-   "odds": 3.84,
-   "p": 0.1866,
-   "cost": 0.2833,
+   "odds": 4.62,
+   "p": 0.1599,
+   "cost": 0.2608,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|2d1953b6e59e78fc4fa48b33501f0ed4:2|aade37a549732a500c410e205ce8acb7:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "2",
+     "label": "Victoire Inter Milan",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.73,
+     "ev": -0.1021
+    },
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "H1",
+     "label": "Bayern Munich gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.85,
+     "src": "estimee",
+     "p": 0.5012,
+     "ev": -0.0728,
+     "raw_odds": 1.88,
+     "adj": 0.983
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    }
+   ],
+   "odds": 4.44,
+   "p": 0.1654,
+   "cost": 0.266,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|5bc94b00c11fbbbb4bb7bc8e4f17685c:2|aade37a549732a500c410e205ce8acb7:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    },
+    {
+     "match_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+     "market": "2",
+     "label": "Victoire Angers",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.4849,
+     "ev": -0.1272
+    }
+   ],
+   "odds": 4.6,
+   "p": 0.158,
+   "cost": 0.2737,
    "stars": 1,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:H1|aade37a549732a500c410e205ce8acb7:2|e5c8e722a6d26191d87b28c3da889e9d:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "H1",
+     "label": "Bayern Munich gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.85,
+     "src": "estimee",
+     "p": 0.5012,
+     "ev": -0.0728,
+     "raw_odds": 1.88,
+     "adj": 0.983
+    },
+    {
+     "match_id": "e5c8e722a6d26191d87b28c3da889e9d",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T20:00:00Z",
+     "home": "CA Pontarlier",
+     "away": "Saint Etienne",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
+    {
+     "match_id": "aade37a549732a500c410e205ce8acb7",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Clermont",
+     "away": "Red Star",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    }
+   ],
+   "odds": 4.62,
+   "p": 0.157,
+   "cost": 0.2749,
+   "stars": 1,
+   "stake": 1,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-18|026080c40e97796947786400a5843ec9:1|2d1953b6e59e78fc4fa48b33501f0ed4:H2|5bc94b00c11fbbbb4bb7bc8e4f17685c:2",
+   "day": "2026-12-18",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "026080c40e97796947786400a5843ec9",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-18T19:30:00Z",
+     "home": "Bayern Munich",
+     "away": "Werder Bremen",
+     "fd_home": "Bayern Munich",
+     "fd_away": "Werder Bremen",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
+     "market": "1",
+     "label": "Victoire Bayern Munich",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7205,
+     "ev": -0.0561
+    },
+    {
+     "match_id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Aviron Bayonnais FC",
+     "away": "Angers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+     "market": "2",
+     "label": "Victoire Angers",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.4849,
+     "ev": -0.1272
+    },
+    {
+     "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
+     "league": "Serie A",
+     "kickoff": "2026-12-18T19:45:00Z",
+     "home": "Lecce",
+     "away": "Inter Milan",
+     "fd_home": "Lecce",
+     "fd_away": "Inter",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
+     "market": "H2",
+     "label": "Inter Milan gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.81,
+     "src": "estimee",
+     "p": 0.4908,
+     "ev": -0.1117,
+     "raw_odds": 1.84,
+     "adj": 0.983
+    }
+   ],
+   "odds": 4.27,
+   "p": 0.1715,
+   "cost": 0.2682,
+   "stars": 2,
    "stake": 1,
    "status": "en attente",
    "alt": true
@@ -1263,6 +2161,110 @@
    "odds": 1.69,
    "p": 0.5014,
    "cost": 0.1533,
+   "stars": 3,
+   "stake": 4,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-19|a90601b768f09fe6c95f4fbf5ff895cb:+3.5|f5e520d67f4c776f3b24ba967e835d4c:1",
+   "day": "2026-12-19",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "f5e520d67f4c776f3b24ba967e835d4c",
+     "league": "Premier League",
+     "kickoff": "2026-12-19T15:00:00Z",
+     "home": "Bournemouth",
+     "away": "Coventry City",
+     "fd_home": "Bournemouth",
+     "fd_away": "Coventry",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404977/bournemouth-vs-coventry",
+     "market": "1",
+     "label": "Victoire Bournemouth",
+     "odds": 1.34,
+     "src": "unibet",
+     "p": 0.6705,
+     "ev": -0.1015
+    },
+    {
+     "match_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "home": "La Saint-Pierre Milizac",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    }
+   ],
+   "odds": 1.69,
+   "p": 0.4925,
+   "cost": 0.1684,
+   "stars": 3,
+   "stake": 4,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-19|93366399c3dcfe51628430ae56bb543d:1|a90601b768f09fe6c95f4fbf5ff895cb:+3.5",
+   "day": "2026-12-19",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "93366399c3dcfe51628430ae56bb543d",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "Bayer Leverkusen",
+     "away": "Eintracht Frankfurt",
+     "fd_home": "Leverkusen",
+     "fd_away": "Ein Frankfurt",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397733/leverkusen-vs-ein.francfort",
+     "market": "1",
+     "label": "Victoire Bayer Leverkusen",
+     "odds": 1.38,
+     "src": "unibet",
+     "p": 0.6508,
+     "ev": -0.1019
+    },
+    {
+     "match_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "home": "La Saint-Pierre Milizac",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    }
+   ],
+   "odds": 1.74,
+   "p": 0.478,
+   "cost": 0.1688,
    "stars": 3,
    "stake": 4,
    "status": "en attente",
@@ -1419,154 +2421,54 @@
    "alt": true
   },
   {
-   "id": "2026-12-19|c12d606772a0fb6a8391f1fb99b89f91:+3.5|f5e520d67f4c776f3b24ba967e835d4c:1",
+   "id": "2026-12-19|89ba6600a4435ce9f3105249d817181f:1|a90601b768f09fe6c95f4fbf5ff895cb:+3.5",
    "day": "2026-12-19",
    "kind": "x2",
    "legs": [
     {
-     "match_id": "f5e520d67f4c776f3b24ba967e835d4c",
-     "league": "Premier League",
-     "kickoff": "2026-12-19T15:00:00Z",
-     "home": "Bournemouth",
-     "away": "Coventry City",
-     "fd_home": "Bournemouth",
-     "fd_away": "Coventry",
-     "div": "E0",
+     "match_id": "89ba6600a4435ce9f3105249d817181f",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "Augsburg",
+     "away": "SC Paderborn",
+     "fd_home": "Augsburg",
+     "fd_away": "Paderborn",
+     "div": "D1",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404977/bournemouth-vs-coventry",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397734/augsburg-vs-paderborn",
      "market": "1",
-     "label": "Victoire Bournemouth",
-     "odds": 1.34,
+     "label": "Victoire Augsburg",
+     "odds": 1.54,
      "src": "unibet",
-     "p": 0.6705,
-     "ev": -0.1015
+     "p": 0.5876,
+     "ev": -0.0951
     },
     {
-     "match_id": "c12d606772a0fb6a8391f1fb99b89f91",
-     "league": "Liga",
+     "match_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+     "league": "Coupe de France",
      "kickoff": "2026-12-19T20:00:00Z",
-     "home": "Barcelona",
-     "away": "Real Sociedad",
-     "fd_home": "Barcelona",
-     "fd_away": "Sociedad",
-     "div": "SP1",
+     "home": "La Saint-Pierre Milizac",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
      "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384243/fc-barcelone-vs-real-sociedad",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
      "market": "+3.5",
      "label": "Plus de 3,5 buts",
-     "odds": 1.31,
+     "odds": 1.26,
      "src": "estimee",
-     "p": 0.6956,
-     "ev": -0.0888,
-     "raw_odds": 1.34,
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
      "adj": 0.977
     }
    ],
-   "odds": 1.76,
-   "p": 0.4664,
-   "cost": 0.1813,
-   "stars": 3,
-   "stake": 4,
-   "status": "en attente",
-   "alt": true
-  },
-  {
-   "id": "2026-12-19|nba-401910140:2|nba-401910141:2",
-   "day": "2026-12-19",
-   "kind": "x2",
-   "legs": [
-    {
-     "match_id": "nba-401910140",
-     "league": "NBA",
-     "kickoff": "2026-12-19T01:00:00Z",
-     "home": "Memphis Grizzlies",
-     "away": "Houston Rockets",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401891/mem-grizzlies-vs-hou-rockets",
-     "market": "2",
-     "label": "Victoire Houston Rockets",
-     "odds": 1.51,
-     "src": "unibet",
-     "p": 0.6534,
-     "ev": -0.0134
-    },
-    {
-     "match_id": "nba-401910141",
-     "league": "NBA",
-     "kickoff": "2026-12-19T01:00:00Z",
-     "home": "Milwaukee Bucks",
-     "away": "Phoenix Suns",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401890/mil-bucks-vs-phx-suns",
-     "market": "2",
-     "label": "Victoire Phoenix Suns",
-     "odds": 1.34,
-     "src": "unibet",
-     "p": 0.6758,
-     "ev": -0.0945
-    }
-   ],
-   "odds": 2.02,
-   "p": 0.4416,
-   "cost": 0.1066,
+   "odds": 1.94,
+   "p": 0.4316,
+   "cost": 0.1625,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "alt": true
-  },
-  {
-   "id": "2026-12-19|nba-401910135:2|nba-401910140:2",
-   "day": "2026-12-19",
-   "kind": "x2",
-   "legs": [
-    {
-     "match_id": "nba-401910140",
-     "league": "NBA",
-     "kickoff": "2026-12-19T01:00:00Z",
-     "home": "Memphis Grizzlies",
-     "away": "Houston Rockets",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401891/mem-grizzlies-vs-hou-rockets",
-     "market": "2",
-     "label": "Victoire Houston Rockets",
-     "odds": 1.51,
-     "src": "unibet",
-     "p": 0.6534,
-     "ev": -0.0134
-    },
-    {
-     "match_id": "nba-401910135",
-     "league": "NBA",
-     "kickoff": "2026-12-19T00:00:00Z",
-     "home": "Washington Wizards",
-     "away": "New York Knicks",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401884/was-wizards-vs-ny-knicks",
-     "market": "2",
-     "label": "Victoire New York Knicks",
-     "odds": 1.34,
-     "src": "unibet",
-     "p": 0.6912,
-     "ev": -0.0737
-    }
-   ],
-   "odds": 2.02,
-   "p": 0.4516,
-   "cost": 0.0861,
-   "stars": 3,
-   "stake": 4,
    "status": "en attente",
    "alt": true
   },
@@ -1683,6 +2585,58 @@
    "odds": 2.19,
    "p": 0.3625,
    "cost": 0.2059,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "alt": true
+  },
+  {
+   "id": "2026-12-19|095c19f80bd35e205b1282593ac16f21:2|a90601b768f09fe6c95f4fbf5ff895cb:+3.5",
+   "day": "2026-12-19",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "095c19f80bd35e205b1282593ac16f21",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T17:00:00Z",
+     "home": "Racing Club de France",
+     "away": "Le Havre",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405343/racing-cf-vs-le-havre",
+     "market": "2",
+     "label": "Victoire Le Havre",
+     "odds": 1.72,
+     "src": "unibet",
+     "p": 0.5237,
+     "ev": -0.0992
+    },
+    {
+     "match_id": "a90601b768f09fe6c95f4fbf5ff895cb",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T20:00:00Z",
+     "home": "La Saint-Pierre Milizac",
+     "away": "Paris Saint Germain",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    }
+   ],
+   "odds": 2.17,
+   "p": 0.3847,
+   "cost": 0.1663,
    "stars": 3,
    "stake": 3,
    "status": "en attente",
@@ -3465,10 +4419,28 @@
    "alt": true
   },
   {
-   "id": "2026-12-19|609b2e14389497dc5d19d823b8afba64:1|nba-401910140:2|nba-401910143:1",
+   "id": "2026-12-19|nba-401910134:1|nba-401910140:2|nhl-1c55164f2393b8fafa0c786b7a6065c6:1",
    "day": "2026-12-19",
    "kind": "x3",
    "legs": [
+    {
+     "match_id": "nhl-1c55164f2393b8fafa0c786b7a6065c6",
+     "league": "NHL",
+     "kickoff": "2026-12-19T00:10:00Z",
+     "home": "Philadelphia Flyers",
+     "away": "Detroit Red Wings",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NHL",
+     "sport": "hockey",
+     "link": "https://www.unibet.fr/paris-hockey-sur-glace/etats-unis/nhl/3402120/phi-flyers-vs-det-red-wings",
+     "market": "1",
+     "label": "Victoire Philadelphia Flyers (prolongation et tirs au but compris)",
+     "odds": 1.92,
+     "src": "unibet",
+     "p": 0.6074,
+     "ev": 0.1663
+    },
     {
      "match_id": "nba-401910140",
      "league": "NBA",
@@ -3488,47 +4460,29 @@
      "ev": -0.0134
     },
     {
-     "match_id": "nba-401910143",
+     "match_id": "nba-401910134",
      "league": "NBA",
      "kickoff": "2026-12-19T01:00:00Z",
-     "home": "New Orleans Pelicans",
-     "away": "Sacramento Kings",
+     "home": "Miami Heat",
+     "away": "LA Clippers",
      "fd_home": null,
      "fd_away": null,
      "div": "NBA",
      "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401871/no-pelicans-vs-sac-kings",
+     "link": null,
      "market": "1",
-     "label": "Victoire New Orleans Pelicans",
-     "odds": 1.26,
-     "src": "unibet",
-     "p": 0.7254,
-     "ev": -0.0859
-    },
-    {
-     "match_id": "609b2e14389497dc5d19d823b8afba64",
-     "league": "Serie A",
-     "kickoff": "2026-12-19T19:45:00Z",
-     "home": "AS Roma",
-     "away": "Juventus",
-     "fd_home": "Roma",
-     "fd_away": "Juventus",
-     "div": "I1",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
-     "market": "1",
-     "label": "Victoire AS Roma",
-     "odds": 1.85,
-     "src": "unibet",
-     "p": 0.4911,
-     "ev": -0.0915
+     "label": "Victoire Miami Heat",
+     "odds": 1.22,
+     "src": "estimee",
+     "p": 0.776,
+     "ev": -0.0532
     }
    ],
-   "odds": 3.52,
-   "p": 0.2328,
-   "cost": 0.1807,
+   "odds": 3.54,
+   "p": 0.308,
+   "cost": -0.0895,
    "stars": 2,
-   "stake": 1,
+   "stake": 2,
    "status": "en attente",
    "mix": true,
    "alt": true
@@ -3741,6 +4695,75 @@
    "alt": true
   },
   {
+   "id": "2026-12-19|3add2b0849d274730c90f9efa0dbbfcb:1|nba-401910133:2|nba-401910137:2",
+   "day": "2026-12-19",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "nba-401910137",
+     "league": "NBA",
+     "kickoff": "2026-12-19T00:30:00Z",
+     "home": "Brooklyn Nets",
+     "away": "Orlando Magic",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401886/bkn-nets-vs-orl-magic",
+     "market": "2",
+     "label": "Victoire Orlando Magic",
+     "odds": 1.62,
+     "src": "unibet",
+     "p": 0.6131,
+     "ev": -0.0068
+    },
+    {
+     "match_id": "3add2b0849d274730c90f9efa0dbbfcb",
+     "league": "Coupe de France",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "FC Chambly Oise",
+     "away": "SAS Épinal",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "CDF",
+     "sport": "foot",
+     "link": null,
+     "market": "1",
+     "label": "Victoire FC Chambly Oise",
+     "odds": 1.83,
+     "src": "betclic",
+     "p": 0.4979,
+     "ev": -0.0888
+    },
+    {
+     "match_id": "nba-401910133",
+     "league": "NBA",
+     "kickoff": "2026-12-19T00:00:00Z",
+     "home": "Charlotte Hornets",
+     "away": "Oklahoma City Thunder",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401882/cha-hornets-vs-okc-thunder",
+     "market": "2",
+     "label": "Victoire Oklahoma City Thunder",
+     "odds": 1.52,
+     "src": "unibet",
+     "p": 0.5986,
+     "ev": -0.0901
+    }
+   ],
+   "odds": 4.51,
+   "p": 0.1827,
+   "cost": 0.1765,
+   "stars": 2,
+   "stake": 1,
+   "status": "en attente",
+   "mix": true,
+   "alt": true
+  },
+  {
    "id": "2026-12-19|49b6a52e56428849ae93399bf72cae75:1|nba-401910137:2|nba-401910142:1",
    "day": "2026-12-19",
    "kind": "x3",
@@ -3803,75 +4826,6 @@
    "odds": 4.49,
    "p": 0.1954,
    "cost": 0.1224,
-   "stars": 2,
-   "stake": 1,
-   "status": "en attente",
-   "mix": true,
-   "alt": true
-  },
-  {
-   "id": "2026-12-19|fc73f0c76cc7c7d2a4c371486578dddd:1|nba-401910135:2|nhl-0560a52a2b43f4c42160cde3fcf278ab:1",
-   "day": "2026-12-19",
-   "kind": "x3",
-   "legs": [
-    {
-     "match_id": "nhl-0560a52a2b43f4c42160cde3fcf278ab",
-     "league": "NHL",
-     "kickoff": "2026-12-19T01:10:00Z",
-     "home": "Minnesota Wild",
-     "away": "Anaheim Ducks",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NHL",
-     "sport": "hockey",
-     "link": "https://www.unibet.fr/paris-hockey-sur-glace/etats-unis/nhl/3402231/min-wild-vs-ana-ducks",
-     "market": "1",
-     "label": "Victoire Minnesota Wild (prolongation et tirs au but compris)",
-     "odds": 1.8,
-     "src": "unibet",
-     "p": 0.6338,
-     "ev": 0.1409
-    },
-    {
-     "match_id": "nba-401910135",
-     "league": "NBA",
-     "kickoff": "2026-12-19T00:00:00Z",
-     "home": "Washington Wizards",
-     "away": "New York Knicks",
-     "fd_home": null,
-     "fd_away": null,
-     "div": "NBA",
-     "sport": "basket",
-     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401884/was-wizards-vs-ny-knicks",
-     "market": "2",
-     "label": "Victoire New York Knicks",
-     "odds": 1.34,
-     "src": "unibet",
-     "p": 0.6912,
-     "ev": -0.0737
-    },
-    {
-     "match_id": "fc73f0c76cc7c7d2a4c371486578dddd",
-     "league": "Premier League",
-     "kickoff": "2026-12-19T12:30:00Z",
-     "home": "Brentford",
-     "away": "Newcastle United",
-     "fd_home": "Brentford",
-     "fd_away": "Newcastle",
-     "div": "E0",
-     "sport": "foot",
-     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404976/brentford-vs-newcastle",
-     "market": "1",
-     "label": "Victoire Brentford",
-     "odds": 1.87,
-     "src": "unibet",
-     "p": 0.4859,
-     "ev": -0.0914
-    }
-   ],
-   "odds": 4.51,
-   "p": 0.2129,
-   "cost": 0.0398,
    "stars": 2,
    "stake": 1,
    "status": "en attente",
@@ -4032,8 +4986,745 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397537/bayern-munich-vs-werder-brême",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "5bc94b00c11fbbbb4bb7bc8e4f17685c",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "day": "2026-12-18",
+   "home": "Aviron Bayonnais FC",
+   "away": "Angers",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.083,
+    1.594
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Aviron Bayonnais FC",
+     "odds": 3.45,
+     "src": "unibet",
+     "p": 0.2512,
+     "ev": -0.1334
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.4,
+     "src": "unibet",
+     "p": 0.264,
+     "ev": -0.1024
+    },
+    {
+     "market": "2",
+     "label": "Victoire Angers",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.4849,
+     "ev": -0.1272
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.71,
+     "src": "pmu",
+     "p": 0.5007,
+     "ev": -0.1438,
+     "raw_odds": 1.78,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.71,
+     "src": "pmu",
+     "p": 0.4993,
+     "ev": -0.1462,
+     "raw_odds": 1.78,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Aviron Bayonnais FC ou nul",
+     "odds": 1.67,
+     "src": "estimee",
+     "p": 0.5151,
+     "ev": -0.1398,
+     "raw_odds": 1.7,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Angers ou nul",
+     "odds": 1.15,
+     "src": "estimee",
+     "p": 0.7488,
+     "ev": -0.1389,
+     "raw_odds": 1.17,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.17,
+     "src": "estimee",
+     "p": 0.736,
+     "ev": -0.1389,
+     "raw_odds": 1.19,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.57,
+     "src": "estimee",
+     "p": 0.5342,
+     "ev": -0.1613,
+     "raw_odds": 1.64,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.8,
+     "src": "estimee",
+     "p": 0.4658,
+     "ev": -0.1616,
+     "raw_odds": 1.88,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.13,
+     "src": "estimee",
+     "p": 0.7542,
+     "ev": -0.1478,
+     "raw_odds": 1.16,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.49,
+     "src": "estimee",
+     "p": 0.2458,
+     "ev": -0.1422,
+     "raw_odds": 3.57,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.06,
+     "src": "estimee",
+     "p": 0.2808,
+     "ev": -0.1408,
+     "raw_odds": 3.13,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.19,
+     "src": "estimee",
+     "p": 0.7192,
+     "ev": -0.1442,
+     "raw_odds": 1.22,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407295/bayonne-vs-angers",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "aade37a549732a500c410e205ce8acb7",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "day": "2026-12-18",
+   "home": "Clermont",
+   "away": "Red Star",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.094,
+    1.476
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Clermont",
+     "odds": 3.25,
+     "src": "unibet",
+     "p": 0.2732,
+     "ev": -0.1121
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.1,
+     "src": "unibet",
+     "p": 0.2748,
+     "ev": -0.1481
+    },
+    {
+     "market": "2",
+     "label": "Victoire Red Star",
+     "odds": 1.95,
+     "src": "unibet",
+     "p": 0.4521,
+     "ev": -0.1184
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.8,
+     "src": "pmu",
+     "p": 0.4739,
+     "ev": -0.147,
+     "raw_odds": 1.88,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.63,
+     "src": "pmu",
+     "p": 0.5261,
+     "ev": -0.1425,
+     "raw_odds": 1.7,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Clermont ou nul",
+     "odds": 1.57,
+     "src": "estimee",
+     "p": 0.5479,
+     "ev": -0.1398,
+     "raw_odds": 1.6,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Red Star ou nul",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7268,
+     "ev": -0.1424,
+     "raw_odds": 1.2,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.19,
+     "src": "estimee",
+     "p": 0.7252,
+     "ev": -0.137,
+     "raw_odds": 1.21,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.6,
+     "src": "estimee",
+     "p": 0.5205,
+     "ev": -0.1672,
+     "raw_odds": 1.68,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.74,
+     "src": "estimee",
+     "p": 0.4795,
+     "ev": -0.1657,
+     "raw_odds": 1.82,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.16,
+     "src": "estimee",
+     "p": 0.7341,
+     "ev": -0.1484,
+     "raw_odds": 1.19,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.21,
+     "src": "estimee",
+     "p": 0.2659,
+     "ev": -0.1465,
+     "raw_odds": 3.29,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.32,
+     "src": "estimee",
+     "p": 0.2574,
+     "ev": -0.1454,
+     "raw_odds": 3.4,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.15,
+     "src": "estimee",
+     "p": 0.7426,
+     "ev": -0.146,
+     "raw_odds": 1.18,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407296/clermont-vs-red-star",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "13d45bffdf3c58f1504d344e68d2a919",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "day": "2026-12-18",
+   "home": "FC Versailles",
+   "away": "Nantes",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.164,
+    1.436
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire FC Versailles",
+     "odds": 3.0,
+     "src": "unibet",
+     "p": 0.2984,
+     "ev": -0.1048
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.2,
+     "src": "unibet",
+     "p": 0.2759,
+     "ev": -0.1171
+    },
+    {
+     "market": "2",
+     "label": "Victoire Nantes",
+     "odds": 2.1,
+     "src": "unibet",
+     "p": 0.4256,
+     "ev": -0.1062
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.77,
+     "src": "pmu",
+     "p": 0.4815,
+     "ev": -0.1477,
+     "raw_odds": 1.85,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.65,
+     "src": "pmu",
+     "p": 0.5185,
+     "ev": -0.1445,
+     "raw_odds": 1.72,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "FC Versailles ou nul",
+     "odds": 1.53,
+     "src": "estimee",
+     "p": 0.5744,
+     "ev": -0.1212,
+     "raw_odds": 1.55,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Nantes ou nul",
+     "odds": 1.25,
+     "src": "estimee",
+     "p": 0.7016,
+     "ev": -0.123,
+     "raw_odds": 1.27,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.21,
+     "src": "estimee",
+     "p": 0.7241,
+     "ev": -0.1238,
+     "raw_odds": 1.23,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.6,
+     "src": "estimee",
+     "p": 0.5315,
+     "ev": -0.1496,
+     "raw_odds": 1.68,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.81,
+     "src": "estimee",
+     "p": 0.4685,
+     "ev": -0.152,
+     "raw_odds": 1.9,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.17,
+     "src": "estimee",
+     "p": 0.74,
+     "ev": -0.1342,
+     "raw_odds": 1.2,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.35,
+     "src": "estimee",
+     "p": 0.26,
+     "ev": -0.129,
+     "raw_odds": 3.43,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.3,
+     "src": "estimee",
+     "p": 0.2639,
+     "ev": -0.1291,
+     "raw_odds": 3.38,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7361,
+     "ev": -0.1314,
+     "raw_odds": 1.21,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407297/versailles-78-vs-nantes",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "7f4c635944895fdc54597b4189201364",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "day": "2026-12-18",
+   "home": "Stade Bordelais",
+   "away": "Lorient",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.654,
+    2.79
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Stade Bordelais",
+     "odds": 16.0,
+     "src": "unibet",
+     "p": 0.058,
+     "ev": -0.072
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 6.7,
+     "src": "unibet",
+     "p": 0.1299,
+     "ev": -0.1297
+    },
+    {
+     "market": "2",
+     "label": "Victoire Lorient",
+     "odds": 1.1,
+     "src": "unibet",
+     "p": 0.8122,
+     "ev": -0.1066
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.89,
+     "src": "pmu",
+     "p": 0.4511,
+     "ev": -0.1474,
+     "raw_odds": 1.97,
+     "adj": 0.958
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.55,
+     "src": "pmu",
+     "p": 0.5489,
+     "ev": -0.1492,
+     "raw_odds": 1.62,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Stade Bordelais ou nul",
+     "odds": 4.67,
+     "src": "estimee",
+     "p": 0.1878,
+     "ev": -0.123,
+     "raw_odds": 4.75,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.88,
+     "src": "estimee",
+     "p": 0.4539,
+     "ev": -0.1467,
+     "raw_odds": 1.97,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.56,
+     "src": "estimee",
+     "p": 0.5461,
+     "ev": -0.1481,
+     "raw_odds": 1.63,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.02,
+     "src": "estimee",
+     "p": 0.8615,
+     "ev": -0.1213,
+     "raw_odds": 1.04,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 6.29,
+     "src": "estimee",
+     "p": 0.1385,
+     "ev": -0.1288,
+     "raw_odds": 6.44,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.3,
+     "src": "estimee",
+     "p": 0.6685,
+     "ev": -0.131,
+     "raw_odds": 1.33,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 2.63,
+     "src": "estimee",
+     "p": 0.3315,
+     "ev": -0.1282,
+     "raw_odds": 2.69,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Lorient gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.47,
+     "src": "estimee",
+     "p": 0.5932,
+     "ev": -0.128,
+     "raw_odds": 1.5,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407299/st.bordelais-vs-lorient",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "9fb3ab6869cda00e04b83e55ee535a34",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T19:45:00Z",
+   "day": "2026-12-18",
+   "home": "US Oberlauterbach",
+   "away": "Strasbourg",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.256,
+    4.363
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire US Oberlauterbach",
+     "odds": 17.0,
+     "src": "unibet",
+     "p": 0.0532,
+     "ev": -0.0956
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 11.0,
+     "src": "unibet",
+     "p": 0.0773,
+     "ev": -0.1497
+    },
+    {
+     "market": "+5.5",
+     "label": "Plus de 5,5 buts",
+     "odds": 1.74,
+     "src": "pmu",
+     "p": 0.4887,
+     "ev": -0.1497,
+     "raw_odds": 1.82,
+     "adj": 0.958
+    },
+    {
+     "market": "-5.5",
+     "label": "Moins de 5,5 buts",
+     "odds": 1.67,
+     "src": "pmu",
+     "p": 0.5113,
+     "ev": -0.1461,
+     "raw_odds": 1.74,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "US Oberlauterbach ou nul",
+     "odds": 6.61,
+     "src": "estimee",
+     "p": 0.1305,
+     "ev": -0.1374,
+     "raw_odds": 6.72,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7073,
+     "ev": -0.1654,
+     "raw_odds": 1.24,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 2.86,
+     "src": "estimee",
+     "p": 0.2927,
+     "ev": -0.1629,
+     "raw_odds": 3.0,
+     "adj": 0.955
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 10.49,
+     "src": "estimee",
+     "p": 0.0817,
+     "ev": -0.143,
+     "raw_odds": 10.74,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.8105,
+     "ev": -0.1409,
+     "raw_odds": 1.08,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 4.52,
+     "src": "estimee",
+     "p": 0.1895,
+     "ev": -0.1435,
+     "raw_odds": 4.63,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Strasbourg gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7284,
+     "ev": -0.1405,
+     "raw_odds": 1.2,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407300/us-oberlauterbach-vs-strasbourg",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -4187,8 +5878,163 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3396272/lecce-vs-inter-milan",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "e5c8e722a6d26191d87b28c3da889e9d",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-18T20:00:00Z",
+   "day": "2026-12-18",
+   "home": "CA Pontarlier",
+   "away": "Saint Etienne",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.673,
+    2.062
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire CA Pontarlier",
+     "odds": 8.1,
+     "src": "unibet",
+     "p": 0.1047,
+     "ev": -0.1519
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 4.6,
+     "src": "unibet",
+     "p": 0.2023,
+     "ev": -0.0694
+    },
+    {
+     "market": "2",
+     "label": "Victoire Saint Etienne",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.693,
+     "ev": -0.113
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.66,
+     "src": "pmu",
+     "p": 0.5149,
+     "ev": -0.1453,
+     "raw_odds": 1.73,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.75,
+     "src": "pmu",
+     "p": 0.4851,
+     "ev": -0.1511,
+     "raw_odds": 1.83,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "CA Pontarlier ou nul",
+     "odds": 2.85,
+     "src": "estimee",
+     "p": 0.307,
+     "ev": -0.125,
+     "raw_odds": 2.9,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.1,
+     "src": "estimee",
+     "p": 0.7977,
+     "ev": -0.1225,
+     "raw_odds": 1.12,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.97,
+     "src": "estimee",
+     "p": 0.4329,
+     "ev": -0.1472,
+     "raw_odds": 2.06,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.5,
+     "src": "estimee",
+     "p": 0.5671,
+     "ev": -0.1493,
+     "raw_odds": 1.57,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.14,
+     "src": "estimee",
+     "p": 0.763,
+     "ev": -0.1302,
+     "raw_odds": 1.17,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.67,
+     "src": "estimee",
+     "p": 0.237,
+     "ev": -0.1302,
+     "raw_odds": 3.76,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.97,
+     "src": "estimee",
+     "p": 0.2936,
+     "ev": -0.128,
+     "raw_odds": 3.04,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.23,
+     "src": "estimee",
+     "p": 0.7064,
+     "ev": -0.1311,
+     "raw_odds": 1.26,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Saint Etienne gagne par 2 buts ou + (handicap -1)",
+     "odds": 2.06,
+     "src": "estimee",
+     "p": 0.4238,
+     "ev": -0.127,
+     "raw_odds": 2.1,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3407298/ca-pontarlier-vs-st-etienne",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "nba-401910133",
@@ -4820,7 +6666,7 @@
     }
    ],
    "link": null,
-   "odds_at": "2026-12-18T18:59:43.224160+00:00"
+   "odds_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "nba-401910140",
@@ -5279,6 +7125,161 @@
    "odds_at": "2026-12-18T06:31:02.521943+00:00"
   },
   {
+   "id": "981c806c81bee58c0b0f6ee7fa041e1a",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T12:00:00Z",
+   "day": "2026-12-19",
+   "home": "Les Ulis",
+   "away": "Saint-Ouen-l'Aumône",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.189,
+    1.478
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Les Ulis",
+     "odds": 2.95,
+     "src": "unibet",
+     "p": 0.2976,
+     "ev": -0.1221
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.4,
+     "src": "unibet",
+     "p": 0.2715,
+     "ev": -0.0769
+    },
+    {
+     "market": "2",
+     "label": "Victoire Saint-Ouen-l'Aumône",
+     "odds": 2.05,
+     "src": "unibet",
+     "p": 0.4309,
+     "ev": -0.1167
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.71,
+     "src": "pmu",
+     "p": 0.4983,
+     "ev": -0.1479,
+     "raw_odds": 1.79,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.7,
+     "src": "pmu",
+     "p": 0.5017,
+     "ev": -0.1471,
+     "raw_odds": 1.77,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Les Ulis ou nul",
+     "odds": 1.54,
+     "src": "estimee",
+     "p": 0.5691,
+     "ev": -0.1236,
+     "raw_odds": 1.57,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Saint-Ouen-l'Aumône ou nul",
+     "odds": 1.25,
+     "src": "estimee",
+     "p": 0.7024,
+     "ev": -0.122,
+     "raw_odds": 1.27,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.2,
+     "src": "estimee",
+     "p": 0.7285,
+     "ev": -0.1258,
+     "raw_odds": 1.22,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.57,
+     "src": "estimee",
+     "p": 0.5442,
+     "ev": -0.1456,
+     "raw_odds": 1.64,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.87,
+     "src": "estimee",
+     "p": 0.4558,
+     "ev": -0.1477,
+     "raw_odds": 1.96,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.16,
+     "src": "estimee",
+     "p": 0.7526,
+     "ev": -0.127,
+     "raw_odds": 1.19,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.53,
+     "src": "estimee",
+     "p": 0.2474,
+     "ev": -0.1267,
+     "raw_odds": 3.61,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.13,
+     "src": "estimee",
+     "p": 0.2787,
+     "ev": -0.1277,
+     "raw_odds": 3.2,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.21,
+     "src": "estimee",
+     "p": 0.7213,
+     "ev": -0.1272,
+     "raw_odds": 1.24,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405340/les-ulis-vs-st-ouen-aumone",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
    "id": "fc73f0c76cc7c7d2a4c371486578dddd",
    "league": "Premier League",
    "div": "E0",
@@ -5430,7 +7431,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404976/brentford-vs-newcastle",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -5595,7 +7596,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384241/fc-séville-vs-santander",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -5750,8 +7751,648 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404614/sassuolo-vs-parme",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "642cc1cc4af12fd1c035d2032fb9e56b",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "day": "2026-12-19",
+   "home": "FC Limonest",
+   "away": "Annecy FC",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.032,
+    1.761
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire FC Limonest",
+     "odds": 4.1,
+     "src": "unibet",
+     "p": 0.214,
+     "ev": -0.1226
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.7,
+     "src": "unibet",
+     "p": 0.2479,
+     "ev": -0.0828
+    },
+    {
+     "market": "2",
+     "label": "Victoire Annecy FC",
+     "odds": 1.65,
+     "src": "unibet",
+     "p": 0.5381,
+     "ev": -0.1121
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.61,
+     "src": "pmu",
+     "p": 0.5288,
+     "ev": -0.1486,
+     "raw_odds": 1.68,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.8,
+     "src": "pmu",
+     "p": 0.4712,
+     "ev": -0.1518,
+     "raw_odds": 1.88,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "FC Limonest ou nul",
+     "odds": 1.9,
+     "src": "estimee",
+     "p": 0.4619,
+     "ev": -0.1224,
+     "raw_odds": 1.93,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Annecy FC ou nul",
+     "odds": 1.12,
+     "src": "estimee",
+     "p": 0.786,
+     "ev": -0.1197,
+     "raw_odds": 1.14,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.17,
+     "src": "estimee",
+     "p": 0.7521,
+     "ev": -0.12,
+     "raw_odds": 1.19,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.58,
+     "src": "estimee",
+     "p": 0.5397,
+     "ev": -0.1473,
+     "raw_odds": 1.65,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.85,
+     "src": "estimee",
+     "p": 0.4603,
+     "ev": -0.1484,
+     "raw_odds": 1.94,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.12,
+     "src": "estimee",
+     "p": 0.7744,
+     "ev": -0.1327,
+     "raw_odds": 1.15,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.87,
+     "src": "estimee",
+     "p": 0.2256,
+     "ev": -0.1269,
+     "raw_odds": 3.96,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.84,
+     "src": "estimee",
+     "p": 0.3065,
+     "ev": -0.1295,
+     "raw_odds": 2.91,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.6935,
+     "ev": -0.1262,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405353/limonest-vs-annecy-fc",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "3add2b0849d274730c90f9efa0dbbfcb",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "day": "2026-12-19",
+   "home": "FC Chambly Oise",
+   "away": "SAS Épinal",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.689,
+    1.129
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire FC Chambly Oise",
+     "odds": 1.83,
+     "src": "betclic",
+     "p": 0.4979,
+     "ev": -0.0888
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.58,
+     "src": "betclic",
+     "p": 0.2545,
+     "ev": -0.0889
+    },
+    {
+     "market": "2",
+     "label": "Victoire SAS Épinal",
+     "odds": 3.68,
+     "src": "betclic",
+     "p": 0.2476,
+     "ev": -0.0888
+    },
+    {
+     "market": "1N",
+     "label": "FC Chambly Oise ou nul",
+     "odds": 1.19,
+     "src": "estimee",
+     "p": 0.7524,
+     "ev": -0.1046,
+     "raw_odds": 1.21,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "SAS Épinal ou nul",
+     "odds": 1.78,
+     "src": "estimee",
+     "p": 0.5021,
+     "ev": -0.1063,
+     "raw_odds": 1.81,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.2,
+     "src": "estimee",
+     "p": 0.7455,
+     "ev": -0.1054,
+     "raw_odds": 1.22,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.56,
+     "src": "estimee",
+     "p": 0.5585,
+     "ev": -0.1287,
+     "raw_odds": 1.63,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.97,
+     "src": "estimee",
+     "p": 0.4415,
+     "ev": -0.1302,
+     "raw_odds": 2.06,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.14,
+     "src": "estimee",
+     "p": 0.7789,
+     "ev": -0.1121,
+     "raw_odds": 1.17,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 4.03,
+     "src": "estimee",
+     "p": 0.2211,
+     "ev": -0.109,
+     "raw_odds": 4.12,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.66,
+     "src": "estimee",
+     "p": 0.5349,
+     "ev": -0.1121,
+     "raw_odds": 1.7,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.91,
+     "src": "estimee",
+     "p": 0.4651,
+     "ev": -0.1117,
+     "raw_odds": 1.96,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.85,
+     "src": "estimee",
+     "p": 0.3122,
+     "ev": -0.1102,
+     "raw_odds": 2.92,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.29,
+     "src": "estimee",
+     "p": 0.6878,
+     "ev": -0.1127,
+     "raw_odds": 1.32,
+     "adj": 0.977
+    }
+   ],
+   "link": null,
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "07ca7499be5410330e97fdfe8c1006fe",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "day": "2026-12-19",
+   "home": "Saint-Pryvé Saint-Hilaire",
+   "away": "Orléans",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.847,
+    1.756
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Saint-Pryvé Saint-Hilaire",
+     "odds": 4.9,
+     "src": "unibet",
+     "p": 0.1716,
+     "ev": -0.1592
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.9,
+     "src": "unibet",
+     "p": 0.2458,
+     "ev": -0.0414
+    },
+    {
+     "market": "2",
+     "label": "Victoire Orléans",
+     "odds": 1.51,
+     "src": "unibet",
+     "p": 0.5826,
+     "ev": -0.1203
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.77,
+     "src": "pmu",
+     "p": 0.4823,
+     "ev": -0.1463,
+     "raw_odds": 1.85,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.64,
+     "src": "pmu",
+     "p": 0.5177,
+     "ev": -0.151,
+     "raw_odds": 1.71,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Saint-Pryvé Saint-Hilaire ou nul",
+     "odds": 2.1,
+     "src": "estimee",
+     "p": 0.4174,
+     "ev": -0.1235,
+     "raw_odds": 2.13,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Orléans ou nul",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.8284,
+     "ev": -0.1219,
+     "raw_odds": 1.08,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.16,
+     "src": "estimee",
+     "p": 0.7542,
+     "ev": -0.1251,
+     "raw_odds": 1.18,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.78,
+     "src": "estimee",
+     "p": 0.4792,
+     "ev": -0.147,
+     "raw_odds": 1.86,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.63,
+     "src": "estimee",
+     "p": 0.5208,
+     "ev": -0.1511,
+     "raw_odds": 1.71,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.17,
+     "src": "estimee",
+     "p": 0.7398,
+     "ev": -0.1344,
+     "raw_odds": 1.2,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.34,
+     "src": "estimee",
+     "p": 0.2602,
+     "ev": -0.1309,
+     "raw_odds": 3.42,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.29,
+     "src": "estimee",
+     "p": 0.2646,
+     "ev": -0.1295,
+     "raw_odds": 3.37,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7354,
+     "ev": -0.1322,
+     "raw_odds": 1.21,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Orléans gagne par 2 buts ou + (handicap -1)",
+     "odds": 2.79,
+     "src": "estimee",
+     "p": 0.314,
+     "ev": -0.1239,
+     "raw_odds": 2.84,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405335/sp-sthilaire-vs-orléans",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "5bafa1b758a20126ef088dbf3846ab74",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T14:30:00Z",
+   "day": "2026-12-19",
+   "home": "Thaon",
+   "away": "US Quevilly-Rouen",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.112,
+    2.138
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Thaon",
+     "odds": 4.7,
+     "src": "unibet",
+     "p": 0.1837,
+     "ev": -0.1366
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 4.4,
+     "src": "unibet",
+     "p": 0.2136,
+     "ev": -0.0602
+    },
+    {
+     "market": "2",
+     "label": "Victoire US Quevilly-Rouen",
+     "odds": 1.47,
+     "src": "unibet",
+     "p": 0.6027,
+     "ev": -0.114
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.09,
+     "src": "pmu",
+     "p": 0.4086,
+     "ev": -0.146,
+     "raw_odds": 2.18,
+     "adj": 0.958
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.44,
+     "src": "pmu",
+     "p": 0.5914,
+     "ev": -0.1484,
+     "raw_odds": 1.5,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Thaon ou nul",
+     "odds": 2.21,
+     "src": "estimee",
+     "p": 0.3973,
+     "ev": -0.122,
+     "raw_odds": 2.25,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "US Quevilly-Rouen ou nul",
+     "odds": 1.07,
+     "src": "estimee",
+     "p": 0.8163,
+     "ev": -0.1266,
+     "raw_odds": 1.09,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.12,
+     "src": "estimee",
+     "p": 0.7864,
+     "ev": -0.1192,
+     "raw_odds": 1.14,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.42,
+     "src": "estimee",
+     "p": 0.5975,
+     "ev": -0.1515,
+     "raw_odds": 1.49,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 2.12,
+     "src": "estimee",
+     "p": 0.4025,
+     "ev": -0.1467,
+     "raw_odds": 2.22,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.04,
+     "src": "estimee",
+     "p": 0.8407,
+     "ev": -0.1257,
+     "raw_odds": 1.06,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 5.47,
+     "src": "estimee",
+     "p": 0.1593,
+     "ev": -0.1286,
+     "raw_odds": 5.6,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.39,
+     "src": "estimee",
+     "p": 0.6304,
+     "ev": -0.1237,
+     "raw_odds": 1.42,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 2.36,
+     "src": "estimee",
+     "p": 0.3696,
+     "ev": -0.1277,
+     "raw_odds": 2.42,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "US Quevilly-Rouen gagne par 2 buts ou + (handicap -1)",
+     "odds": 2.46,
+     "src": "estimee",
+     "p": 0.3564,
+     "ev": -0.1233,
+     "raw_odds": 2.5,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405358/thaon-vs-quevilly-rouen",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "592b678b0f51776333175cc4990ca4fd",
@@ -5905,7 +8546,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397735/mayence-vs-cologne",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6060,7 +8701,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397734/augsburg-vs-paderborn",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6215,7 +8856,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397733/leverkusen-vs-ein.francfort",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6370,7 +9011,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6535,7 +9176,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404977/bournemouth-vs-coventry",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6690,7 +9331,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404978/leeds-utd-vs-fulham",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -6845,7 +9486,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404979/man.-city-vs-hull-city",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7000,8 +9641,592 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384244/cf-valence-vs-espanyol",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "0fe3f3a0db484ba132d4aa84557f0064",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "day": "2026-12-19",
+   "home": "Cosne UCS",
+   "away": "Auxerre",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.037,
+    3.836
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Cosne UCS",
+     "odds": 18.0,
+     "src": "unibet",
+     "p": 0.0544,
+     "ev": -0.0208
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 8.8,
+     "src": "unibet",
+     "p": 0.0895,
+     "ev": -0.2124
+    },
+    {
+     "market": "+4.5",
+     "label": "Plus de 4,5 buts",
+     "odds": 1.59,
+     "src": "pmu",
+     "p": 0.536,
+     "ev": -0.1478,
+     "raw_odds": 1.66,
+     "adj": 0.958
+    },
+    {
+     "market": "-4.5",
+     "label": "Moins de 4,5 buts",
+     "odds": 1.84,
+     "src": "pmu",
+     "p": 0.464,
+     "ev": -0.1462,
+     "raw_odds": 1.92,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Cosne UCS ou nul",
+     "odds": 5.94,
+     "src": "estimee",
+     "p": 0.1439,
+     "ev": -0.1452,
+     "raw_odds": 6.04,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.31,
+     "src": "estimee",
+     "p": 0.6335,
+     "ev": -0.1701,
+     "raw_odds": 1.37,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 2.26,
+     "src": "estimee",
+     "p": 0.3665,
+     "ev": -0.1717,
+     "raw_odds": 2.37,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 19.68,
+     "src": "estimee",
+     "p": 0.0432,
+     "ev": -0.1498,
+     "raw_odds": 20.14,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 6.24,
+     "src": "estimee",
+     "p": 0.136,
+     "ev": -0.1514,
+     "raw_odds": 6.39,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7161,
+     "ev": -0.155,
+     "raw_odds": 1.21,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 2.99,
+     "src": "estimee",
+     "p": 0.2839,
+     "ev": -0.1511,
+     "raw_odds": 3.06,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Auxerre gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.23,
+     "src": "estimee",
+     "p": 0.6952,
+     "ev": -0.1449,
+     "raw_odds": 1.25,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405356/union-cosnoise-vs-auxerre",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "6017e5d5feed92bce2181b86254d5d53",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "day": "2026-12-19",
+   "home": "Châteaubriant",
+   "away": "Brest",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.816,
+    2.422
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Châteaubriant",
+     "odds": 8.3,
+     "src": "unibet",
+     "p": 0.1024,
+     "ev": -0.1501
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 5.4,
+     "src": "unibet",
+     "p": 0.174,
+     "ev": -0.0604
+    },
+    {
+     "market": "2",
+     "label": "Victoire Brest",
+     "odds": 1.23,
+     "src": "unibet",
+     "p": 0.7236,
+     "ev": -0.11
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.11,
+     "src": "pmu",
+     "p": 0.4061,
+     "ev": -0.1431,
+     "raw_odds": 2.2,
+     "adj": 0.958
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.44,
+     "src": "pmu",
+     "p": 0.5939,
+     "ev": -0.1448,
+     "raw_odds": 1.5,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Châteaubriant ou nul",
+     "odds": 3.18,
+     "src": "estimee",
+     "p": 0.2764,
+     "ev": -0.121,
+     "raw_odds": 3.23,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.826,
+     "ev": -0.1244,
+     "raw_odds": 1.08,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.66,
+     "src": "estimee",
+     "p": 0.5131,
+     "ev": -0.1483,
+     "raw_odds": 1.74,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.76,
+     "src": "estimee",
+     "p": 0.4869,
+     "ev": -0.1431,
+     "raw_odds": 1.84,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.05,
+     "src": "estimee",
+     "p": 0.8384,
+     "ev": -0.1197,
+     "raw_odds": 1.07,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 5.4,
+     "src": "estimee",
+     "p": 0.1616,
+     "ev": -0.1274,
+     "raw_odds": 5.53,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.39,
+     "src": "estimee",
+     "p": 0.6281,
+     "ev": -0.1269,
+     "raw_odds": 1.42,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 2.34,
+     "src": "estimee",
+     "p": 0.3719,
+     "ev": -0.1298,
+     "raw_odds": 2.4,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Brest gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.84,
+     "src": "estimee",
+     "p": 0.4785,
+     "ev": -0.1196,
+     "raw_odds": 1.87,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405347/chateaubriant-vs-brest",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "724a9fdbbc06a202742f814919025c8f",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "day": "2026-12-19",
+   "home": "Lannion FC",
+   "away": "Le Mans FC",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.015,
+    3.829
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Lannion FC",
+     "odds": 17.0,
+     "src": "unibet",
+     "p": 0.0527,
+     "ev": -0.1041
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 9.5,
+     "src": "unibet",
+     "p": 0.0885,
+     "ev": -0.1593
+    },
+    {
+     "market": "+4.5",
+     "label": "Plus de 4,5 buts",
+     "odds": 1.6,
+     "src": "pmu",
+     "p": 0.5308,
+     "ev": -0.1507,
+     "raw_odds": 1.67,
+     "adj": 0.958
+    },
+    {
+     "market": "-4.5",
+     "label": "Moins de 4,5 buts",
+     "odds": 1.81,
+     "src": "pmu",
+     "p": 0.4692,
+     "ev": -0.1507,
+     "raw_odds": 1.89,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Lannion FC ou nul",
+     "odds": 6.03,
+     "src": "estimee",
+     "p": 0.1412,
+     "ev": -0.1486,
+     "raw_odds": 6.13,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.33,
+     "src": "estimee",
+     "p": 0.6255,
+     "ev": -0.1681,
+     "raw_odds": 1.39,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 2.21,
+     "src": "estimee",
+     "p": 0.3745,
+     "ev": -0.1724,
+     "raw_odds": 2.31,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 19.12,
+     "src": "estimee",
+     "p": 0.0443,
+     "ev": -0.153,
+     "raw_odds": 19.57,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 6.11,
+     "src": "estimee",
+     "p": 0.1387,
+     "ev": -0.1525,
+     "raw_odds": 6.25,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.19,
+     "src": "estimee",
+     "p": 0.7118,
+     "ev": -0.153,
+     "raw_odds": 1.22,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 2.94,
+     "src": "estimee",
+     "p": 0.2882,
+     "ev": -0.1527,
+     "raw_odds": 3.01,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Le Mans FC gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.22,
+     "src": "estimee",
+     "p": 0.6986,
+     "ev": -0.1477,
+     "raw_odds": 1.24,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3408095/lannion-vs-le-mans",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "095c19f80bd35e205b1282593ac16f21",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T17:00:00Z",
+   "day": "2026-12-19",
+   "home": "Racing Club de France",
+   "away": "Le Havre",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.088,
+    1.757
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Racing Club de France",
+     "odds": 4.0,
+     "src": "unibet",
+     "p": 0.2278,
+     "ev": -0.0888
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.5,
+     "src": "unibet",
+     "p": 0.2485,
+     "ev": -0.1302
+    },
+    {
+     "market": "2",
+     "label": "Victoire Le Havre",
+     "odds": 1.72,
+     "src": "unibet",
+     "p": 0.5237,
+     "ev": -0.0992
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.57,
+     "src": "pmu",
+     "p": 0.5411,
+     "ev": -0.1505,
+     "raw_odds": 1.64,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.86,
+     "src": "pmu",
+     "p": 0.4589,
+     "ev": -0.1464,
+     "raw_odds": 1.94,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Racing Club de France ou nul",
+     "odds": 1.85,
+     "src": "estimee",
+     "p": 0.4763,
+     "ev": -0.1188,
+     "raw_odds": 1.88,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Le Havre ou nul",
+     "odds": 1.14,
+     "src": "estimee",
+     "p": 0.7722,
+     "ev": -0.1197,
+     "raw_odds": 1.16,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.17,
+     "src": "estimee",
+     "p": 0.7515,
+     "ev": -0.1207,
+     "raw_odds": 1.19,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.54,
+     "src": "estimee",
+     "p": 0.5553,
+     "ev": -0.1448,
+     "raw_odds": 1.61,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.92,
+     "src": "estimee",
+     "p": 0.4447,
+     "ev": -0.1462,
+     "raw_odds": 2.01,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.11,
+     "src": "estimee",
+     "p": 0.7831,
+     "ev": -0.1308,
+     "raw_odds": 1.14,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 4.04,
+     "src": "estimee",
+     "p": 0.2169,
+     "ev": -0.1237,
+     "raw_odds": 4.13,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.76,
+     "src": "estimee",
+     "p": 0.318,
+     "ev": -0.1223,
+     "raw_odds": 2.82,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.28,
+     "src": "estimee",
+     "p": 0.682,
+     "ev": -0.127,
+     "raw_odds": 1.31,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405343/racing-cf-vs-le-havre",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "63ec986b44f57f7b3ac8236fcb1f5436",
@@ -7155,7 +10380,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404615/milan-ac-vs-como-1907",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7310,7 +10535,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405515/liverpool-vs-tottenham",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7465,7 +10690,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384245/osasuna-vs-villarreal",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7610,7 +10835,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397732/rb-leipzig-vs-dortmund",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -7765,8 +10990,147 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "a90601b768f09fe6c95f4fbf5ff895cb",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-19T20:00:00Z",
+   "day": "2026-12-19",
+   "home": "La Saint-Pierre Milizac",
+   "away": "Paris Saint Germain",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.665,
+    4.342
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 33.0,
+     "src": "unibet",
+     "p": 0.0479,
+     "ev": 0.5807
+    },
+    {
+     "market": "+4.5",
+     "label": "Plus de 4,5 buts",
+     "odds": 1.53,
+     "src": "pmu",
+     "p": 0.5584,
+     "ev": -0.1456,
+     "raw_odds": 1.6,
+     "adj": 0.958
+    },
+    {
+     "market": "-4.5",
+     "label": "Moins de 4,5 buts",
+     "odds": 1.94,
+     "src": "pmu",
+     "p": 0.4416,
+     "ev": -0.1433,
+     "raw_odds": 2.02,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "La Saint-Pierre Milizac ou nul",
+     "odds": 14.16,
+     "src": "estimee",
+     "p": 0.0659,
+     "ev": -0.0669,
+     "raw_odds": 14.39,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.89,
+     "src": "estimee",
+     "p": 0.4805,
+     "ev": -0.0919,
+     "raw_odds": 1.98,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.75,
+     "src": "estimee",
+     "p": 0.5195,
+     "ev": -0.0909,
+     "raw_odds": 1.83,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 23.62,
+     "src": "estimee",
+     "p": 0.0392,
+     "ev": -0.0741,
+     "raw_odds": 24.18,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.8753,
+     "ev": -0.0722,
+     "raw_odds": 1.08,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 7.43,
+     "src": "estimee",
+     "p": 0.1247,
+     "ev": -0.0735,
+     "raw_odds": 7.61,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.7345,
+     "ev": -0.0745,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 3.49,
+     "src": "estimee",
+     "p": 0.2655,
+     "ev": -0.0734,
+     "raw_odds": 3.57,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Paris Saint Germain gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.13,
+     "src": "estimee",
+     "p": 0.8243,
+     "ev": -0.0685,
+     "raw_odds": 1.15,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405336/sp-milizac-vs-paris-sg",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "c12d606772a0fb6a8391f1fb99b89f91",
@@ -7920,7 +11284,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384243/fc-barcelone-vs-real-sociedad",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8075,7 +11439,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404617/fiorentina-vs-bologne",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8240,8 +11604,618 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384242/rayo-vallecano-vs-malaga",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "5185e595e213394b9166e2b8d51dd287",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T13:45:00Z",
+   "day": "2026-12-20",
+   "home": "Valenciennes",
+   "away": "Lille",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.758,
+    2.323
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Valenciennes",
+     "odds": 8.3,
+     "src": "unibet",
+     "p": 0.1001,
+     "ev": -0.1692
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 5.2,
+     "src": "unibet",
+     "p": 0.1799,
+     "ev": -0.0645
+    },
+    {
+     "market": "2",
+     "label": "Victoire Lille",
+     "odds": 1.22,
+     "src": "unibet",
+     "p": 0.72,
+     "ev": -0.1216
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.3,
+     "src": "pmu",
+     "p": 0.3709,
+     "ev": -0.1469,
+     "raw_odds": 2.4,
+     "adj": 0.958
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.35,
+     "src": "pmu",
+     "p": 0.6291,
+     "ev": -0.1507,
+     "raw_odds": 1.41,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "Valenciennes ou nul",
+     "odds": 3.1,
+     "src": "estimee",
+     "p": 0.28,
+     "ev": -0.132,
+     "raw_odds": 3.15,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.8201,
+     "ev": -0.1307,
+     "raw_odds": 1.08,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.74,
+     "src": "estimee",
+     "p": 0.4843,
+     "ev": -0.1573,
+     "raw_odds": 1.82,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.63,
+     "src": "estimee",
+     "p": 0.5157,
+     "ev": -0.1594,
+     "raw_odds": 1.71,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.06,
+     "src": "estimee",
+     "p": 0.8175,
+     "ev": -0.1334,
+     "raw_odds": 1.08,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 4.73,
+     "src": "estimee",
+     "p": 0.1825,
+     "ev": -0.1368,
+     "raw_odds": 4.84,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.45,
+     "src": "estimee",
+     "p": 0.5947,
+     "ev": -0.1377,
+     "raw_odds": 1.48,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 2.13,
+     "src": "estimee",
+     "p": 0.4053,
+     "ev": -0.1367,
+     "raw_odds": 2.18,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Lille gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.86,
+     "src": "estimee",
+     "p": 0.4681,
+     "ev": -0.1293,
+     "raw_odds": 1.89,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405350/valenciennes-vs-lille",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "eb74f4925b098c7942bba0bcfea08168",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T13:45:00Z",
+   "day": "2026-12-20",
+   "home": "Lyon",
+   "away": "Nancy",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    2.195,
+    0.791
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Lyon",
+     "odds": 1.28,
+     "src": "unibet",
+     "p": 0.6894,
+     "ev": -0.1176
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 4.7,
+     "src": "unibet",
+     "p": 0.1949,
+     "ev": -0.084
+    },
+    {
+     "market": "2",
+     "label": "Victoire Nancy",
+     "odds": 7.4,
+     "src": "unibet",
+     "p": 0.1157,
+     "ev": -0.1438
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.48,
+     "src": "pmu",
+     "p": 0.5736,
+     "ev": -0.1511,
+     "raw_odds": 1.55,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.99,
+     "src": "pmu",
+     "p": 0.4264,
+     "ev": -0.1515,
+     "raw_odds": 2.08,
+     "adj": 0.958
+    },
+    {
+     "market": "N2",
+     "label": "Nancy ou nul",
+     "odds": 2.8,
+     "src": "estimee",
+     "p": 0.3106,
+     "ev": -0.1303,
+     "raw_odds": 2.85,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.08,
+     "src": "estimee",
+     "p": 0.8051,
+     "ev": -0.1305,
+     "raw_odds": 1.1,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.72,
+     "src": "estimee",
+     "p": 0.4908,
+     "ev": -0.1558,
+     "raw_odds": 1.8,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.66,
+     "src": "estimee",
+     "p": 0.5092,
+     "ev": -0.1547,
+     "raw_odds": 1.74,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.07,
+     "src": "estimee",
+     "p": 0.804,
+     "ev": -0.1397,
+     "raw_odds": 1.1,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 4.42,
+     "src": "estimee",
+     "p": 0.196,
+     "ev": -0.1337,
+     "raw_odds": 4.52,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.47,
+     "src": "estimee",
+     "p": 0.3496,
+     "ev": -0.1365,
+     "raw_odds": 2.53,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.33,
+     "src": "estimee",
+     "p": 0.6504,
+     "ev": -0.135,
+     "raw_odds": 1.36,
+     "adj": 0.977
+    },
+    {
+     "market": "H1",
+     "label": "Lyon gagne par 2 buts ou + (handicap -1)",
+     "odds": 2.02,
+     "src": "estimee",
+     "p": 0.4315,
+     "ev": -0.1284,
+     "raw_odds": 2.05,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405365/lyon-vs-nancy",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "403d730a9de8f9a62d749c1d4e85edfa",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T13:45:00Z",
+   "day": "2026-12-20",
+   "home": "US Castanet",
+   "away": "Marseille",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    0.785,
+    3.288
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire US Castanet",
+     "odds": 17.0,
+     "src": "unibet",
+     "p": 0.0518,
+     "ev": -0.1194
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 9.0,
+     "src": "unibet",
+     "p": 0.1042,
+     "ev": -0.0622
+    },
+    {
+     "market": "2",
+     "label": "Victoire Marseille",
+     "odds": 1.08,
+     "src": "unibet",
+     "p": 0.844,
+     "ev": -0.0885
+    },
+    {
+     "market": "+4.5",
+     "label": "Plus de 4,5 buts",
+     "odds": 2.2,
+     "src": "pmu",
+     "p": 0.3852,
+     "ev": -0.1526,
+     "raw_odds": 2.3,
+     "adj": 0.958
+    },
+    {
+     "market": "-4.5",
+     "label": "Moins de 4,5 buts",
+     "odds": 1.38,
+     "src": "pmu",
+     "p": 0.6148,
+     "ev": -0.1516,
+     "raw_odds": 1.44,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "US Castanet ou nul",
+     "odds": 5.76,
+     "src": "estimee",
+     "p": 0.156,
+     "ev": -0.1014,
+     "raw_odds": 5.85,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.65,
+     "src": "estimee",
+     "p": 0.5263,
+     "ev": -0.1316,
+     "raw_odds": 1.73,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.84,
+     "src": "estimee",
+     "p": 0.4737,
+     "ev": -0.1284,
+     "raw_odds": 1.93,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 10.65,
+     "src": "estimee",
+     "p": 0.0837,
+     "ev": -0.1086,
+     "raw_odds": 10.9,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.15,
+     "src": "estimee",
+     "p": 0.7723,
+     "ev": -0.1119,
+     "raw_odds": 1.18,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 3.92,
+     "src": "estimee",
+     "p": 0.2277,
+     "ev": -0.1074,
+     "raw_odds": 4.01,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.53,
+     "src": "estimee",
+     "p": 0.5805,
+     "ev": -0.1118,
+     "raw_odds": 1.57,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 2.13,
+     "src": "estimee",
+     "p": 0.4195,
+     "ev": -0.1065,
+     "raw_odds": 2.18,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "Marseille gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.37,
+     "src": "estimee",
+     "p": 0.6581,
+     "ev": -0.0984,
+     "raw_odds": 1.39,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405352/us-castanet-vs-marseille",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "a85ed111c9bb30d510c1ad79ca69b038",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T13:45:00Z",
+   "day": "2026-12-20",
+   "home": "Paris FC",
+   "away": "Sochaux",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    2.66,
+    0.805
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire Paris FC",
+     "odds": 1.15,
+     "src": "unibet",
+     "p": 0.7634,
+     "ev": -0.1221
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 6.0,
+     "src": "unibet",
+     "p": 0.1519,
+     "ev": -0.0886
+    },
+    {
+     "market": "2",
+     "label": "Victoire Sochaux",
+     "odds": 10.0,
+     "src": "unibet",
+     "p": 0.0847,
+     "ev": -0.153
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.87,
+     "src": "pmu",
+     "p": 0.4556,
+     "ev": -0.148,
+     "raw_odds": 1.95,
+     "adj": 0.958
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.56,
+     "src": "pmu",
+     "p": 0.5444,
+     "ev": -0.1507,
+     "raw_odds": 1.63,
+     "adj": 0.958
+    },
+    {
+     "market": "N2",
+     "label": "Sochaux ou nul",
+     "odds": 3.66,
+     "src": "estimee",
+     "p": 0.2366,
+     "ev": -0.134,
+     "raw_odds": 3.72,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.02,
+     "src": "estimee",
+     "p": 0.8481,
+     "ev": -0.1349,
+     "raw_odds": 1.04,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.62,
+     "src": "estimee",
+     "p": 0.5181,
+     "ev": -0.1607,
+     "raw_odds": 1.7,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.75,
+     "src": "estimee",
+     "p": 0.4819,
+     "ev": -0.1567,
+     "raw_odds": 1.83,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 6.34,
+     "src": "estimee",
+     "p": 0.1357,
+     "ev": -0.1397,
+     "raw_odds": 6.49,
+     "adj": 0.977
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.28,
+     "src": "estimee",
+     "p": 0.6725,
+     "ev": -0.1392,
+     "raw_odds": 1.31,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 2.63,
+     "src": "estimee",
+     "p": 0.3275,
+     "ev": -0.1387,
+     "raw_odds": 2.69,
+     "adj": 0.977
+    },
+    {
+     "market": "H1",
+     "label": "Paris FC gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.62,
+     "src": "estimee",
+     "p": 0.533,
+     "ev": -0.1365,
+     "raw_odds": 1.65,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405357/paris-fc-vs-sochaux",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "e659a79df5633ddadf312a6330fbc67b",
@@ -8395,7 +12369,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404981/brighton-hove-vs-ipswich",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8550,7 +12524,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405255/sunderland-vs-crystal-palace",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8705,7 +12679,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404980/nottingham-f.-vs-everton",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -8860,7 +12834,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404622/torino-vs-cagliari",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9015,7 +12989,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404621/venezia-fc-vs-ac-monza",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9170,7 +13144,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3401066/fribourg-vs-stuttgart",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9325,8 +13299,455 @@
     }
    ],
    "link": null,
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
+  },
+  {
+   "id": "5dd4f6ee8660a9ec7b9d8589e05269b7",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "day": "2026-12-20",
+   "home": "VSJB FC",
+   "away": "AS Monaco",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.017,
+    3.963
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire VSJB FC",
+     "odds": 26.0,
+     "src": "unibet",
+     "p": 0.0483,
+     "ev": 0.2558
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 8.3,
+     "src": "unibet",
+     "p": 0.0823,
+     "ev": -0.3169
+    },
+    {
+     "market": "+4.5",
+     "label": "Plus de 4,5 buts",
+     "odds": 1.53,
+     "src": "pmu",
+     "p": 0.5548,
+     "ev": -0.1512,
+     "raw_odds": 1.6,
+     "adj": 0.958
+    },
+    {
+     "market": "-4.5",
+     "label": "Moins de 4,5 buts",
+     "odds": 1.92,
+     "src": "pmu",
+     "p": 0.4452,
+     "ev": -0.1452,
+     "raw_odds": 2.0,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "VSJB FC ou nul",
+     "odds": 6.55,
+     "src": "estimee",
+     "p": 0.1306,
+     "ev": -0.1446,
+     "raw_odds": 6.66,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.33,
+     "src": "estimee",
+     "p": 0.6279,
+     "ev": -0.1649,
+     "raw_odds": 1.39,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 2.23,
+     "src": "estimee",
+     "p": 0.3721,
+     "ev": -0.1702,
+     "raw_odds": 2.34,
+     "adj": 0.955
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 21.5,
+     "src": "estimee",
+     "p": 0.0395,
+     "ev": -0.1507,
+     "raw_odds": 22.01,
+     "adj": 0.977
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 6.71,
+     "src": "estimee",
+     "p": 0.1267,
+     "ev": -0.1498,
+     "raw_odds": 6.87,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 1.16,
+     "src": "estimee",
+     "p": 0.7315,
+     "ev": -0.1515,
+     "raw_odds": 1.19,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 3.17,
+     "src": "estimee",
+     "p": 0.2685,
+     "ev": -0.1489,
+     "raw_odds": 3.24,
+     "adj": 0.977
+    },
+    {
+     "market": "H2",
+     "label": "AS Monaco gagne par 2 buts ou + (handicap -1)",
+     "odds": 1.19,
+     "src": "estimee",
+     "p": 0.7172,
+     "ev": -0.1465,
+     "raw_odds": 1.21,
+     "adj": 0.983
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405346/riviera-fc-vs-monaco",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "81ebeb7037c164b17fbe1cc99e0de71b",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "day": "2026-12-20",
+   "home": "FC Fleury 91",
+   "away": "Concarneau",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.335,
+    1.191
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire FC Fleury 91",
+     "odds": 2.2,
+     "src": "unibet",
+     "p": 0.3928,
+     "ev": -0.1358
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.3,
+     "src": "unibet",
+     "p": 0.2828,
+     "ev": -0.0668
+    },
+    {
+     "market": "2",
+     "label": "Victoire Concarneau",
+     "odds": 2.65,
+     "src": "unibet",
+     "p": 0.3244,
+     "ev": -0.1403
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.85,
+     "src": "pmu",
+     "p": 0.4629,
+     "ev": -0.1436,
+     "raw_odds": 1.93,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.58,
+     "src": "pmu",
+     "p": 0.5371,
+     "ev": -0.1514,
+     "raw_odds": 1.65,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "FC Fleury 91 ou nul",
+     "odds": 1.28,
+     "src": "estimee",
+     "p": 0.6756,
+     "ev": -0.1352,
+     "raw_odds": 1.3,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Concarneau ou nul",
+     "odds": 1.43,
+     "src": "estimee",
+     "p": 0.6072,
+     "ev": -0.1317,
+     "raw_odds": 1.45,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.21,
+     "src": "estimee",
+     "p": 0.7172,
+     "ev": -0.1322,
+     "raw_odds": 1.23,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.61,
+     "src": "estimee",
+     "p": 0.5206,
+     "ev": -0.1618,
+     "raw_odds": 1.69,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.76,
+     "src": "estimee",
+     "p": 0.4794,
+     "ev": -0.1563,
+     "raw_odds": 1.84,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.7257,
+     "ev": -0.1437,
+     "raw_odds": 1.21,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.14,
+     "src": "estimee",
+     "p": 0.2743,
+     "ev": -0.1387,
+     "raw_odds": 3.21,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 3.47,
+     "src": "estimee",
+     "p": 0.2481,
+     "ev": -0.1391,
+     "raw_odds": 3.55,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.14,
+     "src": "estimee",
+     "p": 0.7519,
+     "ev": -0.1428,
+     "raw_odds": 1.17,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405370/fleury-91-vs-concarneau",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
+  },
+  {
+   "id": "7856123f02e7647d32815cd008d3967c",
+   "league": "Coupe de France",
+   "div": "CDF",
+   "kickoff": "2026-12-20T16:30:00Z",
+   "day": "2026-12-20",
+   "home": "US Saint-Omer",
+   "away": "Racing Besançon",
+   "fd_home": null,
+   "fd_away": null,
+   "lambdas": [
+    1.255,
+    1.571
+   ],
+   "model": false,
+   "sel": [
+    {
+     "market": "1",
+     "label": "Victoire US Saint-Omer",
+     "odds": 2.95,
+     "src": "unibet",
+     "p": 0.2979,
+     "ev": -0.1212
+    },
+    {
+     "market": "N",
+     "label": "Match nul",
+     "odds": 3.4,
+     "src": "unibet",
+     "p": 0.262,
+     "ev": -0.1092
+    },
+    {
+     "market": "2",
+     "label": "Victoire Racing Besançon",
+     "odds": 2.0,
+     "src": "unibet",
+     "p": 0.4401,
+     "ev": -0.1198
+    },
+    {
+     "market": "+2.5",
+     "label": "Plus de 2,5 buts",
+     "odds": 1.59,
+     "src": "pmu",
+     "p": 0.5366,
+     "ev": -0.1468,
+     "raw_odds": 1.66,
+     "adj": 0.958
+    },
+    {
+     "market": "-2.5",
+     "label": "Moins de 2,5 buts",
+     "odds": 1.84,
+     "src": "pmu",
+     "p": 0.4634,
+     "ev": -0.1473,
+     "raw_odds": 1.92,
+     "adj": 0.958
+    },
+    {
+     "market": "1N",
+     "label": "US Saint-Omer ou nul",
+     "odds": 1.55,
+     "src": "estimee",
+     "p": 0.5599,
+     "ev": -0.1322,
+     "raw_odds": 1.58,
+     "adj": 0.984
+    },
+    {
+     "market": "N2",
+     "label": "Racing Besançon ou nul",
+     "odds": 1.24,
+     "src": "estimee",
+     "p": 0.7021,
+     "ev": -0.1294,
+     "raw_odds": 1.26,
+     "adj": 0.984
+    },
+    {
+     "market": "12",
+     "label": "Pas de match nul",
+     "odds": 1.18,
+     "src": "estimee",
+     "p": 0.738,
+     "ev": -0.1292,
+     "raw_odds": 1.2,
+     "adj": 0.984
+    },
+    {
+     "market": "BTTS",
+     "label": "Les deux équipes marquent",
+     "odds": 1.47,
+     "src": "estimee",
+     "p": 0.5732,
+     "ev": -0.1574,
+     "raw_odds": 1.54,
+     "adj": 0.955
+    },
+    {
+     "market": "NBTTS",
+     "label": "Une équipe au moins ne marque pas",
+     "odds": 1.98,
+     "src": "estimee",
+     "p": 0.4268,
+     "ev": -0.1549,
+     "raw_odds": 2.07,
+     "adj": 0.955
+    },
+    {
+     "market": "+1.5",
+     "label": "Plus de 1,5 buts",
+     "odds": 1.1,
+     "src": "estimee",
+     "p": 0.7802,
+     "ev": -0.1418,
+     "raw_odds": 1.13,
+     "adj": 0.977
+    },
+    {
+     "market": "-1.5",
+     "label": "Moins de 1,5 buts",
+     "odds": 3.93,
+     "src": "estimee",
+     "p": 0.2198,
+     "ev": -0.1362,
+     "raw_odds": 4.02,
+     "adj": 0.977
+    },
+    {
+     "market": "+3.5",
+     "label": "Plus de 3,5 buts",
+     "odds": 2.75,
+     "src": "estimee",
+     "p": 0.3137,
+     "ev": -0.1373,
+     "raw_odds": 2.81,
+     "adj": 0.977
+    },
+    {
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.26,
+     "src": "estimee",
+     "p": 0.6863,
+     "ev": -0.1353,
+     "raw_odds": 1.29,
+     "adj": 0.977
+    }
+   ],
+   "link": "https://www.unibet.fr/paris-football/france/coupe-de-france-fff/3405351/saint-omer-vs-rcf-besancon",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
+   "goals_at": "2026-12-18T19:00:50.236222+00:00"
   },
   {
    "id": "62a071dd8ec7c330800083b0cec9f74c",
@@ -9490,7 +13911,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405516/arsenal-vs-man.-united",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9635,7 +14056,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397969/union-berlin-vs-hoffenheim",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9790,7 +14211,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404624/genoa-vs-udinese",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -9945,7 +14366,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384240/alaves-vs-elche",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10100,7 +14521,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384238/getafe-vs-levante",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10255,7 +14676,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397968/schalke-04-vs-m'gladbach",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10410,7 +14831,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404628/atalanta-vs-naples",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
@@ -10555,7 +14976,7 @@
     }
    ],
    "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384237/la-corogne-vs-real-madrid",
-   "odds_at": "2026-12-18T18:59:43.224160+00:00",
+   "odds_at": "2026-12-18T19:00:50.236222+00:00",
    "goals_at": "2026-12-18T15:31:07.176481+00:00"
   }
  ]

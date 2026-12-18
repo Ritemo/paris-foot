@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:59:43.224160+00:00",
+ "updated": "2026-12-18T19:00:50.236222+00:00",
  "params": {
   "w_model": 0.025,
   "w_prior": 0.2,
@@ -18,7 +18,7 @@
   "settled": 2267,
   "last_year": 1804,
   "live": 341,
-  "pending": 87,
+  "pending": 110,
   "backtest": 1926,
   "since": "2025-09-30",
   "live_since": "2026-11-05"

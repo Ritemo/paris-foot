@@ -693,7 +693,9 @@
      "p": 0.5667,
      "ev": -0.15,
      "raw_odds": 1.57,
-     "adj": 0.958
+     "adj": 0.958,
+     "score": "2-0",
+     "won": false
     },
     {
      "match_id": "a59c135ff20f24b122d68dc19653f8b5",
@@ -723,8 +725,9 @@
    "cost": 0.3315,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-18T06:31:02.521943+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-18T06:31:02.521943+00:00",
+   "settled_at": "2026-12-18T21:31:08.710232+00:00"
   },
   {
    "id": "2026-12-18|nba-401910130:2|nba-401910131:1",
@@ -1027,7 +1030,9 @@
      "odds": 1.36,
      "src": "unibet",
      "p": 0.6834,
-     "ev": -0.0706
+     "ev": -0.0706,
+     "score": "2-0",
+     "won": true
     },
     {
      "match_id": "a59c135ff20f24b122d68dc19653f8b5",
@@ -1055,8 +1060,9 @@
    "cost": 0.1557,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-17T18:31:11.663791+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-17T18:31:11.663791+00:00",
+   "settled_at": "2026-12-18T21:31:08.710232+00:00"
   },
   {
    "id": "2026-12-18|026080c40e97796947786400a5843ec9:BTTS|2d1953b6e59e78fc4fa48b33501f0ed4:-3.5",
@@ -1081,7 +1087,9 @@
      "p": 0.6512,
      "ev": -0.1079,
      "raw_odds": 1.43,
-     "adj": 0.955
+     "adj": 0.955,
+     "score": "2-0",
+     "won": false
     },
     {
      "match_id": "2d1953b6e59e78fc4fa48b33501f0ed4",
@@ -1109,8 +1117,9 @@
    "cost": 0.2383,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-18T06:31:02.521943+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-18T06:31:02.521943+00:00",
+   "settled_at": "2026-12-18T21:31:08.710232+00:00"
   },
   {
    "id": "2026-12-17|nba-401910126:2|nba-401910129:1",
@@ -23149,19 +23158,19 @@
   }
  ],
  "bilan": {
-  "n": 161,
-  "gagnes": 55,
+  "n": 164,
+  "gagnes": 56,
   "x2": {
-   "n": 143,
-   "gagnes": 52,
+   "n": 145,
+   "gagnes": 53,
    "reussite_annoncee": 0.359,
-   "bilan": -65.93
+   "bilan": -64.49
   },
   "x3": {
-   "n": 18,
+   "n": 19,
    "gagnes": 3,
-   "reussite_annoncee": 0.315,
-   "bilan": -24.8
+   "reussite_annoncee": 0.314,
+   "bilan": -26.8
   },
   "folie": {
    "n": 19,
@@ -23169,12 +23178,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -19
   },
-  "reussite_reelle": 0.342,
+  "reussite_reelle": 0.341,
   "reussite_annoncee": 0.354,
-  "bilan_2eur": -60.04,
-  "mise_2eur": 322,
-  "bilan_mise_suggeree": -90.73,
-  "mise_suggeree_totale": 417
+  "bilan_2eur": -60.6,
+  "mise_2eur": 328,
+  "bilan_mise_suggeree": -91.29,
+  "mise_suggeree_totale": 423
  },
- "updated": "2026-12-18T19:30:53.158003+00:00"
+ "updated": "2026-12-18T21:31:08.710232+00:00"
 }

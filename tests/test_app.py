@@ -307,6 +307,8 @@ async def main():
         check("Jauge de jeu" in await pg.inner_text("#budget-strip") and "Budget du mois" not in await pg.inner_text("#budget-strip"), "jauge de jeu à la place du budget")
         print("Logos et navigation")
         await pg.click('.tabs button[data-tab="matchs"]')
+        await pg.evaluate("document.querySelector('#tab-matchs .crest.has-logo')?.scrollIntoView({block: 'center'})")   # images chargees a l'affichage
+        await pg.wait_for_timeout(600)
         n_logo = await pg.evaluate("[...document.querySelectorAll('#tab-matchs .crest.has-logo img')].filter(i => i.complete && i.naturalWidth > 0).length")
         check(n_logo >= 1, f"logos des clubs affichés ({n_logo})")
         check(await pg.locator("#tab-matchs .crest:not(.has-logo)").count() >= 1, "initiales pour les clubs sans logo")

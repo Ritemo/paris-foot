@@ -2595,7 +2595,8 @@
    "home": "Tampa Bay Lightning",
    "away": "Calgary Flames",
    "p": 0.6839,
-   "odds": 1.67
+   "odds": 1.67,
+   "won": true
   },
   "nhl-bda63b60d7d323a16cece54a23287ede": {
    "sport": "hockey",
@@ -2634,7 +2635,8 @@
    "home": "Pittsburgh Penguins",
    "away": "Los Angeles Kings",
    "p": 0.5328,
-   "odds": 2.2
+   "odds": 2.2,
+   "won": false
   },
   "nhl-c6153628c4406ad7018a23bf1708dc15": {
    "sport": "hockey",
@@ -2698,9 +2700,9 @@
    ]
   },
   "hockey": {
-   "n": 23,
-   "brier": 0.2603,
-   "fav": 0.478,
+   "n": 25,
+   "brier": 0.2548,
+   "fav": 0.48,
    "bins": [
     {
      "p": 0.303,
@@ -2709,13 +2711,13 @@
     },
     {
      "p": 0.528,
-     "f": 0.583,
-     "n": 12
+     "f": 0.538,
+     "n": 13
     },
     {
-     "p": 0.661,
-     "f": 0.5,
-     "n": 10
+     "p": 0.663,
+     "f": 0.545,
+     "n": 11
     }
    ]
   },
@@ -2747,5 +2749,5 @@
    ]
   }
  },
- "updated": "2026-12-18T02:45:46.148211+00:00"
+ "updated": "2026-12-18T03:01:12.899791+00:00"
 }

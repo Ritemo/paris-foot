@@ -746,5 +746,33 @@ class TestNHL(unittest.TestCase):
         self.assertEqual(run.ESPN_OTHER["NHL"], "hockey/nhl")
 
 
+class TestCoupe(unittest.TestCase):
+    def test_coupe_de_france_declaree(self):
+        self.assertEqual(run.LEAGUES["soccer_france_coupe_de_france"][0], "CDF")
+        self.assertEqual(run.ESPN_LEAGUE["CDF"], "fra.coupe_de_france")
+
+    def test_prolongation_reglee_a_90_minutes(self):
+        k = (run.NOW - timedelta(hours=5)).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        ev = lambda st, h, a: [{"id": "9", "date": k, "status": {"type": {"state": "post", "name": st}}, "competitions": [{"competitors": [
+            {"homeAway": "home", "score": h, "team": {"id": "1", "displayName": "Lyon"}},
+            {"homeAway": "away", "score": a, "team": {"id": "2", "displayName": "Nice"}}]}]}]
+        def fake(url, *a, **kw):
+            if "summary" in url:
+                return json.dumps({"keyEvents": []}).encode(), {}
+            return json.dumps({"events": FAKE["ev"]}).encode(), {}
+        FAKE = {}
+        old = run.http_get
+        run.http_get = fake
+        try:
+            h = {"combos": [{"id": "c", "status": "en attente", "legs": [{"match_id": "m", "div": "CL", "home": "Lyon", "away": "Nice", "kickoff": k, "market": "1"}]}]}
+            FAKE["ev"] = ev("STATUS_FINAL_AET", "2", "1")      # gagne en prolongation : nul a la 90e
+            self.assertEqual(run.espn_scores(h), {"m": "nul90"})
+            h["combos"][0]["legs"][0]["div"] = "CDF"
+            FAKE["ev"] = ev("STATUS_FINAL_PEN", "1", "1")      # Coupe de France : tirs au but juste apres 90 min
+            self.assertEqual(run.espn_scores(h), {"m": (1, 1)})
+        finally:
+            run.http_get = old
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

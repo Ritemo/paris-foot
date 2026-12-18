@@ -40,6 +40,7 @@ LEAGUES = {  # cle The Odds API -> (code football-data, nom affiche)
     "soccer_germany_bundesliga": ("D1", "Bundesliga"),
     "soccer_uefa_champs_league": ("CL", "Ligue des champions"),  # pas d'historique football-data : probabilites du marche seules
     "soccer_uefa_europa_league": ("EL", "Ligue Europa"),
+    "soccer_france_coupe_de_france": ("CDF", "Coupe de France"),   # pas d'historique ni d'OddsPapi : marche seul, actualise par The Odds API
 }
 FD_DIVS = ("F1", "E0", "SP1", "I1", "D1")
 NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "combines-foot-ritemo-7k3q9x")
@@ -780,7 +781,7 @@ def folie_for_day(day, legs):
 
 
 # ---------------------------------------------------------------- resultats ESPN (gratuit, des la fin du match)
-ESPN_LEAGUE = {"F1": "fra.1", "E0": "eng.1", "SP1": "esp.1", "I1": "ita.1", "D1": "ger.1", "CL": "uefa.champions", "EL": "uefa.europa"}
+ESPN_LEAGUE = {"F1": "fra.1", "E0": "eng.1", "SP1": "esp.1", "I1": "ita.1", "D1": "ger.1", "CL": "uefa.champions", "EL": "uefa.europa", "CDF": "fra.coupe_de_france"}
 
 
 def _norm_team(s):
@@ -964,8 +965,33 @@ def espn_scores(history):
             if sc > best_s:
                 best, best_s = (e, H, A), sc
         if best and best[0].get("status", {}).get("type", {}).get("state") == "post":
-            out[l["match_id"]] = (int(best[1]["score"]), int(best[2]["score"]))
+            fin = (int(best[1]["score"]), int(best[2]["score"]))
+            st = best[0]["status"]["type"].get("name", "")
+            if any(x in st for x in ("AET", "PEN", "EXTRA")):
+                # Unibet regle le 1N2 et les buts a la fin du temps reglementaire (90 min), pas apres prolongation
+                reg = espn_reg_score(lg, best[0].get("id"), best[1]["team"].get("id"), best[2]["team"].get("id"))
+                if reg:
+                    fin = reg
+                elif not (l.get("div") == "CDF" and "PEN" in st):   # Coupe de France : tirs au but directement apres 90 min
+                    out[l["match_id"]] = "nul90"   # prolongation = egalite a la 90e, score exact inconnu
+                    continue
+            out[l["match_id"]] = fin
     return out
+
+
+def espn_reg_score(lg, event_id, home_id, away_id):
+    """Score a la 90e minute d'un match de coupe allé en prolongation (buts des deux premieres periodes), ou None."""
+    try:
+        body, _h = http_get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg}/summary?event={event_id}")
+        ke = json.loads(body).get("keyEvents") or []
+    except Exception:
+        return None
+    goals = [k for k in ke if k.get("scoringPlay") and "shootout" not in str(k.get("type", {}).get("text", "")).lower()]
+    if not goals:
+        return None
+    h = sum(1 for k in goals if (k.get("period") or {}).get("number", 9) <= 2 and str((k.get("team") or {}).get("id")) == str(home_id))
+    a = sum(1 for k in goals if (k.get("period") or {}).get("number", 9) <= 2 and str((k.get("team") or {}).get("id")) == str(away_id))
+    return (h, a)
 
 
 # ---------------------------------------------------------------- notifications (ntfy.sh, gratuit)
@@ -1633,6 +1659,11 @@ def settle(history, fd, api_scores, espn=None):
             sc = espn.get(l["match_id"] + ("|reg" if l["market"].startswith("HR") else ""))  # ESPN : uniquement des matchs termines
             if not sc and l["kickoff"] <= (NOW - timedelta(hours=2, minutes=15)).isoformat():
                 sc = api_scores.get(l["match_id"]) or find_score_fd(fd, l)
+            if sc == "nul90":   # prolongation : nul a la 90e, score exact inconnu
+                if l["market"] in ("1", "N", "2", "1N", "N2", "12"):
+                    l["score"], l["won"] = "nul à 90 min", bool(leg_result(l, 0, 0))
+                    continue
+                sc = None   # buts : score a la 90e inconnu, on attend (annule au bout de 72 h si rien)
             if sc:
                 l["score"] = f"{sc[0]}-{sc[1]}"
                 l["won"] = bool(leg_result(l, *sc))

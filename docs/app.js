@@ -48,7 +48,7 @@ function dayTitle(day) {
 const SRC = { unibet: "Unibet", pmu: "PMU, à vérifier", netbet: "NetBet, à vérifier", betclic: "Betclic, à vérifier",
   winamax: "Winamax, à vérifier", estimee: "estimée" };
 const LEAGUE_COLOR = { "Ligue 1": "#1a3a8f", "Premier League": "#3d195b", "Liga": "#e0301e", "Serie A": "#008fd7", "Bundesliga": "#d20515",
-  "Ligue des champions": "#0b1f6b", "Ligue Europa": "#f26722", NBA: "#c9082a", ATP: "#1d6fb8", WTA: "#7b2d8e" };
+  "Ligue des champions": "#0b1f6b", "Ligue Europa": "#f26722", "Coupe de France": "#1e3a8a", NBA: "#c9082a", ATP: "#1d6fb8", WTA: "#7b2d8e" };
 const SPORT_ICON = { basket: "🏀 ", hockey: "🏒 ", tennis: "🎾 " };
 // nom court pour les boutons (« 76ers », « Sinner ») : le dernier mot
 const short = (n) => { const w = String(n).trim().split(/\s+/); return w.length > 1 ? w[w.length - 1] : n; };

@@ -1,6 +1,6 @@
 /* Suivi en direct des tickets joués : scores ESPN (gratuit, sans clé), actualisés chaque minute pendant les matchs. */
 const ESPN_LEAGUE = { "Ligue 1": "fra.1", "Premier League": "eng.1", "Liga": "esp.1", "Serie A": "ita.1", "Bundesliga": "ger.1",
-  "Ligue des champions": "uefa.champions", "Ligue Europa": "uefa.europa" };
+  "Ligue des champions": "uefa.champions", "Ligue Europa": "uefa.europa", "Coupe de France": "fra.coupe_de_france" };
 // NBA et tennis : tableaux ESPN par sport
 const ESPN_OTHER = { NBA: "basketball/nba", NHL: "hockey/nhl", ATP: "tennis/atp", WTA: "tennis/wta" };
 const sportOf = (l) => l.sport || (l.div === "NBA" ? "basket" : l.div === "NHL" ? "hockey" : l.div === "ATP" || l.div === "WTA" ? "tennis" : "foot");

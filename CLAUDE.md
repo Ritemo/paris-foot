@@ -1,6 +1,6 @@
 # Combinés Foot
 
-Appli PWA (GitHub Pages) qui propose chaque jour les meilleurs combinés (foot des 5 grands championnats et coupes d'Europe, NBA, hockey NHL, tennis ATP/WTA) avec chance estimée, note d'intérêt, mise conseillée et suivi juste/faux. Robot Python sur GitHub Actions (passage complet à 7h30, actualisations à 16h30 et 19h30 avec la NBA du soir, résultats toutes les 15 min via cron-job.org). Détails dans le README.
+Appli PWA (GitHub Pages) qui propose chaque jour les meilleurs combinés (foot des 5 grands championnats, coupes d'Europe et Coupe de France, NBA, hockey NHL, tennis ATP/WTA) avec chance estimée, note d'intérêt, mise conseillée et suivi juste/faux. Robot Python sur GitHub Actions (passage complet à 7h30, actualisations à 16h30 et 19h30 avec la NBA du soir, résultats toutes les 15 min via cron-job.org). Détails dans le README.
 
 ## Qui je suis et comment je travaille
 

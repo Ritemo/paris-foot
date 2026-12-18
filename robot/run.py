@@ -1967,7 +1967,10 @@ def main():
         light = False
         meta["pm_day"] = today.isoformat()
         print("releve complet de l'apres-midi (cotes de buts actualisees)")
-    events = fetch_odds([] if light else needed, cache)
+    # en passage leger, une competition qu'OddsPapi ne couvre pas (Coupe de France) et pas encore en cache est relevee
+    # quand meme par The Odds API (environ 2 credits), sinon ses matchs n'apparaitraient qu'au releve du lendemain
+    extra = [s for s in needed if s not in OP_TOURN and not any(e.get("sport") == s for e in cache.values())]
+    events = fetch_odds(extra if light else needed, cache)
     if light:
         try:
             print("OddsPapi :", apply_op(events, op_unibet(meta, needed)), "matchs actualises")

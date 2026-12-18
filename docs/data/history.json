@@ -234,7 +234,94 @@
    "stars": 0,
    "stake": 1,
    "status": "en attente",
-   "proposed_at": "2026-12-18T06:31:02.521943+00:00"
+   "proposed_at": "2026-12-18T06:31:02.521943+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-19|49b6a52e56428849ae93399bf72cae75:1|592b678b0f51776333175cc4990ca4fd:2|609b2e14389497dc5d19d823b8afba64:2|b857ec611e5bcede079ed808e01ddc22:1",
+   "day": "2026-12-19",
+   "kind": "folie",
+   "legs": [
+    {
+     "match_id": "609b2e14389497dc5d19d823b8afba64",
+     "league": "Serie A",
+     "kickoff": "2026-12-19T19:45:00Z",
+     "home": "AS Roma",
+     "away": "Juventus",
+     "fd_home": "Roma",
+     "fd_away": "Juventus",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404616/as-rome-vs-juventus-turin",
+     "market": "2",
+     "label": "Victoire Juventus",
+     "odds": 3.6,
+     "src": "unibet",
+     "p": 0.2594,
+     "ev": -0.0662
+    },
+    {
+     "match_id": "592b678b0f51776333175cc4990ca4fd",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "FSV Mainz 05",
+     "away": "1. FC Köln",
+     "fd_home": "Mainz",
+     "fd_away": "FC Koln",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397735/mayence-vs-cologne",
+     "market": "2",
+     "label": "Victoire 1. FC Köln",
+     "odds": 3.3,
+     "src": "unibet",
+     "p": 0.2804,
+     "ev": -0.0747
+    },
+    {
+     "match_id": "49b6a52e56428849ae93399bf72cae75",
+     "league": "Bundesliga",
+     "kickoff": "2026-12-19T14:30:00Z",
+     "home": "Elversberg",
+     "away": "Hamburger SV",
+     "fd_home": "Elversberg",
+     "fd_away": "Hamburg",
+     "div": "D1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/allemagne/bundesliga-1/3397970/sv-elversberg-vs-hambourg",
+     "market": "1",
+     "label": "Victoire Elversberg",
+     "odds": 1.66,
+     "src": "unibet",
+     "p": 0.5473,
+     "ev": -0.0915
+    },
+    {
+     "match_id": "b857ec611e5bcede079ed808e01ddc22",
+     "league": "Serie A",
+     "kickoff": "2026-12-19T14:00:00Z",
+     "home": "Sassuolo",
+     "away": "Parma",
+     "fd_home": "Sassuolo",
+     "fd_away": "Parma",
+     "div": "I1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/italie/serie-a/3404614/sassuolo-vs-parme",
+     "market": "1",
+     "label": "Victoire Sassuolo",
+     "odds": 1.83,
+     "src": "unibet",
+     "p": 0.4954,
+     "ev": -0.0934
+    }
+   ],
+   "odds": 36.09,
+   "p": 0.0197,
+   "cost": 0.2883,
+   "stars": 0,
+   "stake": 1,
+   "status": "en attente",
+   "proposed_at": "2026-12-18T15:31:07.176481+00:00"
   },
   {
    "id": "2026-12-18|026080c40e97796947786400a5843ec9:+3.5|2d1953b6e59e78fc4fa48b33501f0ed4:2|a59c135ff20f24b122d68dc19653f8b5:+2.5",
@@ -22756,5 +22843,5 @@
   "bilan_mise_suggeree": -90.73,
   "mise_suggeree_totale": 417
  },
- "updated": "2026-12-18T06:31:02.521943+00:00"
+ "updated": "2026-12-18T15:31:07.176481+00:00"
 }

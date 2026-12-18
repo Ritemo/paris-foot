@@ -2566,7 +2566,8 @@
    "home": "Indiana Pacers",
    "away": "Portland Trail Blazers",
    "p": 0.4684,
-   "odds": 1.98
+   "odds": 1.98,
+   "won": false
   },
   "nba-401910131": {
    "sport": "basket",
@@ -2603,7 +2604,8 @@
    "home": "Boston Bruins",
    "away": "St Louis Blues",
    "p": 0.5406,
-   "odds": 2.15
+   "odds": 2.15,
+   "won": false
   },
   "nhl-f36d84cfb242735cb3fb2b8cdf3befea": {
    "sport": "hockey",
@@ -2612,7 +2614,8 @@
    "home": "Columbus Blue Jackets",
    "away": "Seattle Kraken",
    "p": 0.6132,
-   "odds": 1.88
+   "odds": 1.88,
+   "won": true
   },
   "nhl-1ff4f5e390985f6c07a0829fa5ff616e": {
    "sport": "hockey",
@@ -2621,7 +2624,8 @@
    "home": "Washington Capitals",
    "away": "Detroit Red Wings",
    "p": 0.6421,
-   "odds": 1.79
+   "odds": 1.79,
+   "won": false
   },
   "nhl-9f389d3b654443ab556f79e892f6ae37": {
    "sport": "hockey",
@@ -2662,9 +2666,9 @@
  },
  "summary": {
   "basket": {
-   "n": 217,
-   "brier": 0.2251,
-   "fav": 0.645,
+   "n": 218,
+   "brier": 0.225,
+   "fav": 0.647,
    "bins": [
     {
      "p": 0.159,
@@ -2677,9 +2681,9 @@
      "n": 51
     },
     {
-     "p": 0.508,
-     "f": 0.462,
-     "n": 78
+     "p": 0.507,
+     "f": 0.456,
+     "n": 79
     },
     {
      "p": 0.706,
@@ -2694,9 +2698,9 @@
    ]
   },
   "hockey": {
-   "n": 20,
-   "brier": 0.2567,
-   "fav": 0.5,
+   "n": 23,
+   "brier": 0.2603,
+   "fav": 0.478,
    "bins": [
     {
      "p": 0.303,
@@ -2704,14 +2708,14 @@
      "n": 1
     },
     {
-     "p": 0.527,
-     "f": 0.636,
-     "n": 11
+     "p": 0.528,
+     "f": 0.583,
+     "n": 12
     },
     {
-     "p": 0.669,
+     "p": 0.661,
      "f": 0.5,
-     "n": 8
+     "n": 10
     }
    ]
   },
@@ -2743,5 +2747,5 @@
    ]
   }
  },
- "updated": "2026-12-18T02:31:04.477387+00:00"
+ "updated": "2026-12-18T02:45:46.148211+00:00"
 }

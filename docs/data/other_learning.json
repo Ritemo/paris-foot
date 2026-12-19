@@ -2716,7 +2716,8 @@
    "home": "Brooklyn Nets",
    "away": "Orlando Magic",
    "p": 0.4347,
-   "odds": 2.15
+   "odds": 2.15,
+   "won": false
   },
   "nba-401910138": {
    "sport": "basket",
@@ -2725,7 +2726,8 @@
    "home": "Detroit Pistons",
    "away": "Cleveland Cavaliers",
    "p": 0.5132,
-   "odds": 1.79
+   "odds": 1.79,
+   "won": true
   },
   "nba-401910134": {
    "sport": "basket",
@@ -2860,9 +2862,9 @@
  },
  "summary": {
   "basket": {
-   "n": 223,
-   "brier": 0.2268,
-   "fav": 0.641,
+   "n": 225,
+   "brier": 0.2267,
+   "fav": 0.644,
    "bins": [
     {
      "p": 0.159,
@@ -2877,7 +2879,7 @@
     {
      "p": 0.507,
      "f": 0.463,
-     "n": 80
+     "n": 82
     },
     {
      "p": 0.705,
@@ -2941,5 +2943,5 @@
    ]
   }
  },
- "updated": "2026-12-19T03:01:18.193118+00:00"
+ "updated": "2026-12-19T03:15:48.759834+00:00"
 }

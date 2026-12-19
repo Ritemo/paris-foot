@@ -2796,7 +2796,8 @@
    "home": "Philadelphia Flyers",
    "away": "Detroit Red Wings",
    "p": 0.6074,
-   "odds": 1.92
+   "odds": 1.92,
+   "won": true
   },
   "nhl-19b2372529b3641ca0262710d1c9c7e0": {
    "sport": "hockey",
@@ -2805,7 +2806,8 @@
    "home": "New York Rangers",
    "away": "Nashville Predators",
    "p": 0.4977,
-   "odds": 2.35
+   "odds": 2.35,
+   "won": false
   },
   "nhl-2e9eff2d6cc2822eb69babaccee844b7": {
    "sport": "hockey",
@@ -2814,7 +2816,8 @@
    "home": "Pittsburgh Penguins",
    "away": "Seattle Kraken",
    "p": 0.6304,
-   "odds": 1.84
+   "odds": 1.84,
+   "won": true
   },
   "nhl-b289a84fdbc16580d286c13f654abbbe": {
    "sport": "hockey",
@@ -2887,9 +2890,9 @@
    ]
   },
   "hockey": {
-   "n": 29,
-   "brier": 0.2664,
-   "fav": 0.448,
+   "n": 32,
+   "brier": 0.2583,
+   "fav": 0.5,
    "bins": [
     {
      "p": 0.331,
@@ -2897,14 +2900,14 @@
      "n": 2
     },
     {
-     "p": 0.526,
-     "f": 0.571,
-     "n": 14
+     "p": 0.524,
+     "f": 0.533,
+     "n": 15
     },
     {
-     "p": 0.672,
-     "f": 0.538,
-     "n": 13
+     "p": 0.665,
+     "f": 0.6,
+     "n": 15
     }
    ]
   },
@@ -2936,5 +2939,5 @@
    ]
   }
  },
- "updated": "2026-12-19T02:31:05.865964+00:00"
+ "updated": "2026-12-19T02:45:51.428344+00:00"
 }

@@ -773,7 +773,9 @@
      "odds": 3.7,
      "src": "unibet",
      "p": 0.252,
-     "ev": -0.0676
+     "ev": -0.0676,
+     "score": "0-3",
+     "won": true
     },
     {
      "match_id": "592b678b0f51776333175cc4990ca4fd",
@@ -867,7 +869,9 @@
      "odds": 3.6,
      "src": "unibet",
      "p": 0.2594,
-     "ev": -0.0662
+     "ev": -0.0662,
+     "score": "0-3",
+     "won": true
     },
     {
      "match_id": "592b678b0f51776333175cc4990ca4fd",
@@ -961,7 +965,9 @@
      "odds": 3.6,
      "src": "unibet",
      "p": 0.2594,
-     "ev": -0.0662
+     "ev": -0.0662,
+     "score": "0-3",
+     "won": true
     },
     {
      "match_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -1055,7 +1061,9 @@
      "odds": 3.6,
      "src": "unibet",
      "p": 0.2594,
-     "ev": -0.0662
+     "ev": -0.0662,
+     "score": "0-3",
+     "won": true
     },
     {
      "match_id": "6a21bda9a4928a268d1cf1c325cc4c2e",
@@ -23760,5 +23768,5 @@
   "bilan_mise_suggeree": -90.02,
   "mise_suggeree_totale": 437
  },
- "updated": "2026-12-19T20:45:50.086571+00:00"
+ "updated": "2026-12-19T21:45:52.645362+00:00"
 }

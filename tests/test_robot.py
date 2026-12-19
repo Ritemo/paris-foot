@@ -728,6 +728,9 @@ class TestNHL(unittest.TestCase):
         data = [{"id": "a1", "home_team": "Boston Bruins", "away_team": "Toronto Maple Leafs", "commence_time": k, "bookmakers": [
                     {"key": "betclic_fr", "markets": [{"outcomes": [{"name": "Boston Bruins", "price": 1.80}, {"name": "Toronto Maple Leafs", "price": 1.95}]}]},
                     {"key": "unibet_fr", "link": "https://u", "markets": [{"outcomes": [{"name": "Boston Bruins", "price": 1.78}, {"name": "Toronto Maple Leafs", "price": 1.93}]}]}]},
+                {"id": "a3", "home_team": "Washington Capitals", "away_team": "St Louis Blues", "commence_time": k, "bookmakers": [
+                    {"key": "betclic_fr", "markets": [{"outcomes": [{"name": "Washington Capitals", "price": 1.55}, {"name": "St Louis Blues", "price": 2.40}]}]},
+                    {"key": "unibet_fr", "markets": [{"outcomes": [{"name": "Washington Capitals", "price": 1.91}, {"name": "Draw", "price": 4.0}, {"name": "St Louis Blues", "price": 2.95}]}]}]},
                 {"id": "a2", "home_team": "New York Rangers", "away_team": "Ottawa Senators", "commence_time": k, "bookmakers": [
                     {"key": "winamax_fr", "markets": [{"outcomes": [{"name": "New York Rangers", "price": 1.60}, {"name": "Ottawa Senators", "price": 2.30}]}]}]}]
         old = (run.odds_api, dict(run.credits))
@@ -737,11 +740,14 @@ class TestNHL(unittest.TestCase):
             ms = run.nhl_matches(run.NOW + timedelta(days=2))
         finally:
             run.odds_api = old[0]; run.credits.clear(); run.credits.update(old[1])
-        self.assertEqual([m["id"] for m in ms], ["nhl-a1", "nhl-a2"])
+        self.assertEqual([m["id"] for m in ms], ["nhl-a1", "nhl-a3", "nhl-a2"])
+        w = {x["market"]: x for x in ms[1]["sel"]}
+        self.assertEqual(w["1"]["src"], "estimee")      # le 1N2 temps reglementaire d'Unibet n'est pas le Face a face
+        self.assertLess(w["1"]["odds"], 1.6)
         s = {x["market"]: x for x in ms[0]["sel"]}
         self.assertEqual((s["1"]["odds"], s["1"]["src"]), (1.78, "unibet"))
         self.assertIn("prolongation", s["1"]["label"])
-        self.assertEqual(ms[1]["sel"][0]["src"], "estimee")
+        self.assertEqual(ms[2]["sel"][0]["src"], "estimee")
         self.assertEqual(ms[0]["sport"], "hockey")
         self.assertEqual(run.ESPN_OTHER["NHL"], "hockey/nhl")
 

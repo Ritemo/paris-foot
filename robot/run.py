@@ -300,7 +300,7 @@ def extract(e):
 # Cote Unibet : la vraie quand The Odds API la donne (vainqueur), sinon estimee avec la marge habituelle d'unibet.fr,
 # repartie comme le fait le bookmaker (davantage sur l'outsider : methode « puissance »).
 OTHER_SPORTS = ("basket", "hockey", "tennis")
-FR_OVERROUND = {"basket": 1.139, "tennis": 1.144, "hockey": 1.133}   # marges Unibet mesurees : NBA 12,2 %, tennis 12,6 % (12/11), NHL 13,3 % (13/12)
+FR_OVERROUND = {"basket": 1.139, "tennis": 1.144, "hockey": 1.111}   # marges Unibet mesurees : NBA 12,2 %, tennis 12,6 % (12/11), NHL 11,1 % sur le Face a face (19/12)
 OTHER_MAX_TOURNAMENTS = 2                           # tennis : 1 credit par tournoi et par releve
 
 
@@ -425,10 +425,14 @@ def nhl_matches(horizon):
         prs, ub, link = [], None, None
         for b in e.get("bookmakers", []):
             o = {y["name"]: y["price"] for y in b["markets"][0]["outcomes"]}
+            if b["key"] == "unibet_fr":
+                link = b.get("link")
+            if "Draw" in o:
+                continue   # 1N2 en temps reglementaire (Unibet le donne ainsi) : ce n'est pas le vainqueur prolongation comprise
             if h in o and a in o:
                 prs.append(fair([o[h], o[a]]))
                 if b["key"] == "unibet_fr":
-                    ub, link = (o[h], o[a]), b.get("link")
+                    ub = (o[h], o[a])
         if not prs:
             continue
         pf = [sum(q[0] for q in prs) / len(prs), sum(q[1] for q in prs) / len(prs)]
@@ -536,6 +540,12 @@ def other_sports(prev_matches, horizon, paid):
     """NBA et tennis. paid=False : on reprend les matchs du releve precedent (aucun credit)."""
     if not paid or (credits["remaining"] or 0) < CREDIT_FLOOR_TOTALS:
         keep = [m for m in prev_matches if m.get("sport") in OTHER_SPORTS and m["kickoff"] > NOW.isoformat()]
+        for m in keep:   # reparation : cotes NHL relevees avant le 19/12 sur le 1N2 temps reglementaire (somme des inverses < 1)
+            s = {x["market"]: x for x in m["sel"]}
+            if m.get("div") == "NHL" and "1" in s and "2" in s and 1 / s["1"]["odds"] + 1 / s["2"]["odds"] < 1:
+                est = fr_estimate([s["1"]["p"], s["2"]["p"]], FR_OVERROUND["hockey"])
+                for k_, e_ in (("1", est[0]), ("2", est[1])):
+                    s[k_].update(odds=round(e_, 2), src="estimee", ev=round(s[k_]["p"] * e_ - 1, 4))
         if NOW.astimezone(PARIS).hour < NBA_EVENING_HOUR or not any(m.get("div") == "NBA" for m in keep):
             return keep
         # le soir : cotes NBA reactualisees gratuitement (ESPN). Les cotes Unibet du vainqueur relevees le matin sont gardees,

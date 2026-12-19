@@ -718,3 +718,8 @@ body { overscroll-behavior-y: contain; font-variant-numeric: tabular-nums; }
 .match .picks3, .match .picks2 { margin-top: 6px; }
 .more { margin-top: 6px; padding-top: 6px; }
 .team span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* le pari à jouer ne doit jamais être tronqué */
+.pick b { white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
+.pick .lab-note { display: block; font-size: 11.5px; font-weight: 600; color: var(--jaune); margin-top: 1px; line-height: 1.25; }
+.pick .vs { flex-wrap: wrap; row-gap: 2px; }
+.vt { max-width: none; } .vt > span { white-space: normal; overflow: visible; }

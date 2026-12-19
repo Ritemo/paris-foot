@@ -60,6 +60,11 @@ function crestFail(img) {
   if (!img.dataset.f) { img.dataset.f = "1"; img.src = img.dataset.raw; return; }
   img.parentNode.classList.remove("has-logo"); img.remove();
 }
+/* libellé du pari en entier (jamais coupé) ; la précision entre parenthèses passe en petit dessous */
+function labelHtml(label) {
+  const m = String(label || "").match(/^(.*?)\s*\(([^)]*)\)\s*$/);
+  return m ? `<b>${esc(m[1])}</b><small class="lab-note">${esc(m[2])}</small>` : `<b>${esc(label)}</b>`;
+}
 function crest(name, cls) {
   const lg = LOGOS[name];
   const words = String(name).replace(/\b(FC|AS|RC|SC|TSG|VfB|VfL|FSV|CA|CF|AC|BC|1\.)\b/g, "").replace(/[0-9.]/g, "").trim().split(/\s+/).filter(Boolean);
@@ -318,7 +323,7 @@ function legHtml(c, l, i) {
   const res = l.void ? `<span class="tag">match annulé, cote 1</span>` : l.won === true ? `<span class="tag win">✓ ${esc(l.score)}</span>` : l.won === false ? `<span class="tag loss">✗ ${esc(l.score)}</span>` : "";
   const sameDay = isoDay(new Date(l.kickoff)) === c.day;   // la date est déjà dans le titre du jour : l'heure suffit
   return `<div class="leg">
-    <div class="pick"><b>${esc(l.label)}</b><span class="vs"><span class="vt">${crest(l.home, "mini")}<span>${esc(l.home)}</span></span><i>-</i><span class="vt">${crest(l.away, "mini")}<span>${esc(l.away)}</span></span></span>
+    <div class="pick">${labelHtml(l.label)}<span class="vs"><span class="vt">${crest(l.home, "mini")}<span>${esc(l.home)}</span></span><i>-</i><span class="vt">${crest(l.away, "mini")}<span>${esc(l.away)}</span></span></span>
       <div class="meta"><span>${esc(l.league)}</span><span>${sameDay ? hour(l.kickoff) : when(l.kickoff)}</span><span>${pct(l.p)}</span>${res}${unibetLink(l, c)}</div>${bets()[c.id] && l.won === undefined ? liveLegHtml(l) : ""}</div>
     <button class="odd ${esc(l.src)} ${ov ? "edited" : ""}" data-combo="${esc(c.id)}" data-leg="${i}" aria-label="Corriger la cote">
       ${fmt(ov || l.odds)}<small>${ov ? "ta cote" : esc(SRC[l.src] || l.src) + (l.adj ? " ajustée" : "")}</small></button>

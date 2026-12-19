@@ -364,8 +364,8 @@ def nba_matches(horizon, unibet):
             hs, as_ = H.get("shortDisplayName") or h, A.get("shortDisplayName") or a
             ub = unibet.get((h, a))
             est = fr_estimate(pf, FR_OVERROUND["basket"])
-            sel = [_sel("1", f"Victoire {h}", ub[0] if ub else est[0], "unibet" if ub else "estimee", pf[0]),
-                   _sel("2", f"Victoire {a}", ub[1] if ub else est[1], "unibet" if ub else "estimee", pf[1])]
+            sel = [_sel("1", f"Victoire {h} (Face à face - Match)", ub[0] if ub else est[0], "unibet" if ub else "estimee", pf[0]),
+                   _sel("2", f"Victoire {a} (Face à face - Match)", ub[1] if ub else est[1], "unibet" if ub else "estimee", pf[1])]
             try:  # handicap principal
                 sp = o["pointSpread"]
                 lh, la = float(sp["home"]["close"]["line"]), float(sp["away"]["close"]["line"])
@@ -437,7 +437,7 @@ def nhl_matches(horizon):
             continue
         pf = [sum(q[0] for q in prs) / len(prs), sum(q[1] for q in prs) / len(prs)]
         est = fr_estimate(pf, FR_OVERROUND["hockey"])
-        lab = " (prolongation et tirs au but compris)"
+        lab = " (Face à face - Match : prolongation et tirs au but compris)"
         sel = [_sel("1", f"Victoire {h}{lab}", ub[0] if ub else est[0], "unibet" if ub else "estimee", pf[0]),
                _sel("2", f"Victoire {a}{lab}", ub[1] if ub else est[1], "unibet" if ub else "estimee", pf[1])]
         sel = [s_ for s_ in sel if 0.03 < s_["p"] < 0.97 and s_["odds"] >= 1.04]
@@ -534,6 +534,31 @@ def other_journal(matches=None):
     j["summary"], j["updated"] = summ, NOW.isoformat()
     save("other_learning.json", j)
     return summ
+
+
+def repair_nhl_history(history):
+    """Tickets deja figes avant le 19/12 : le vainqueur NHL portait la cote du 1N2 temps reglementaire d'Unibet.
+    Pour les matchs pas encore joues, on remet la cote estimee du Face a face et on recalcule le ticket."""
+    changed = False
+    for c in history.get("combos", []):
+        if c.get("status") != "en attente":
+            continue
+        fixed = False
+        for l in c["legs"]:
+            if l.get("div") == "NHL" and l.get("src") == "unibet" and "won" not in l and l["market"] in ("1", "2"):
+                p = float(l["p"])
+                est = fr_estimate([p, 1 - p], FR_OVERROUND["hockey"])[0]
+                l.update(odds=round(est, 2), src="estimee", ev=round(p * est - 1, 4))
+                if "prolongation" in l.get("label", "") and "Face" not in l["label"]:
+                    l["label"] = l["label"].replace("(prolongation", "(Face à face - Match : prolongation")
+                fixed = True
+        if fixed:
+            o, pr = 1.0, 1.0
+            for l in c["legs"]:
+                o *= l["odds"]; pr *= l["p"]
+            c["odds"], c["p"], c["cost"] = round(o, 2), pr, round(1 - pr * o, 4)
+            changed = True
+    return changed
 
 
 def other_sports(prev_matches, horizon, paid):
@@ -1924,6 +1949,8 @@ def results_only(meta, history):
 def main():
     meta = load_meta()
     history = load("history.json", {"combos": []})
+    if repair_nhl_history(history):
+        save("history.json", history)
     if not odds_due(meta):
         return results_only(meta, history)
     if not KEY:

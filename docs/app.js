@@ -61,7 +61,10 @@ function crestFail(img) {
   img.parentNode.classList.remove("has-logo"); img.remove();
 }
 /* libellé du pari en entier (jamais coupé) ; la précision entre parenthèses passe en petit dessous */
-function labelHtml(label) {
+function labelHtml(label, l = {}) {
+  // vainqueur NBA ou NHL : le nom du pari chez Unibet est « Face à face - Match »
+  if ((l.div === "NBA" || l.div === "NHL") && (l.market === "1" || l.market === "2") && !/Face à face/.test(label))
+    label = String(label).replace(/\s*\(.*\)\s*$/, "") + (l.div === "NHL" ? " (Face à face - Match : prolongation et tirs au but compris)" : " (Face à face - Match)");
   const m = String(label || "").match(/^(.*?)\s*\(([^)]*)\)\s*$/);
   return m ? `<b>${esc(m[1])}</b><small class="lab-note">${esc(m[2])}</small>` : `<b>${esc(label)}</b>`;
 }
@@ -323,7 +326,7 @@ function legHtml(c, l, i) {
   const res = l.void ? `<span class="tag">match annulé, cote 1</span>` : l.won === true ? `<span class="tag win">✓ ${esc(l.score)}</span>` : l.won === false ? `<span class="tag loss">✗ ${esc(l.score)}</span>` : "";
   const sameDay = isoDay(new Date(l.kickoff)) === c.day;   // la date est déjà dans le titre du jour : l'heure suffit
   return `<div class="leg">
-    <div class="pick">${labelHtml(l.label)}<span class="vs"><span class="vt">${crest(l.home, "mini")}<span>${esc(l.home)}</span></span><i>-</i><span class="vt">${crest(l.away, "mini")}<span>${esc(l.away)}</span></span></span>
+    <div class="pick">${labelHtml(l.label, l)}<span class="vs"><span class="vt">${crest(l.home, "mini")}<span>${esc(l.home)}</span></span><i>-</i><span class="vt">${crest(l.away, "mini")}<span>${esc(l.away)}</span></span></span>
       <div class="meta"><span>${esc(l.league)}</span><span>${sameDay ? hour(l.kickoff) : when(l.kickoff)}</span><span>${pct(l.p)}</span>${res}${unibetLink(l, c)}</div>${bets()[c.id] && l.won === undefined ? liveLegHtml(l) : ""}</div>
     <button class="odd ${esc(l.src)} ${ov ? "edited" : ""}" data-combo="${esc(c.id)}" data-leg="${i}" aria-label="Corriger la cote">
       ${fmt(ov || l.odds)}<small>${ov ? "ta cote" : esc(SRC[l.src] || l.src) + (l.adj ? " ajustée" : "")}</small></button>

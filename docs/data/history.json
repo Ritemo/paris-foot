@@ -201,7 +201,58 @@
    "stars": 3,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-19T15:31:09.110826+00:00"
+   "proposed_at": "2026-12-19T15:31:09.110826+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-20|28bfbdee12aebdbb2d7447d3b355f1ef:1|62a071dd8ec7c330800083b0cec9f74c:1",
+   "day": "2026-12-20",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "62a071dd8ec7c330800083b0cec9f74c",
+     "league": "Premier League",
+     "kickoff": "2026-12-20T16:30:00Z",
+     "home": "Arsenal",
+     "away": "Manchester United",
+     "fd_home": "Arsenal",
+     "fd_away": "Man United",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405516/arsenal-vs-man.-united",
+     "market": "1",
+     "label": "Victoire Arsenal",
+     "odds": 1.35,
+     "src": "unibet",
+     "p": 0.6792,
+     "ev": -0.0831
+    },
+    {
+     "match_id": "28bfbdee12aebdbb2d7447d3b355f1ef",
+     "league": "Liga",
+     "kickoff": "2026-12-20T13:00:00Z",
+     "home": "Rayo Vallecano",
+     "away": "Málaga",
+     "fd_home": "Vallecano",
+     "fd_away": "Malaga",
+     "div": "SP1",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/espagne/laliga/3384242/rayo-vallecano-vs-malaga",
+     "market": "1",
+     "label": "Victoire Rayo Vallecano",
+     "odds": 1.52,
+     "src": "unibet",
+     "p": 0.5953,
+     "ev": -0.0951
+    }
+   ],
+   "odds": 2.05,
+   "p": 0.4043,
+   "cost": 0.1703,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-19T18:31:00.104370+00:00"
   },
   {
    "id": "2026-12-19|nba-401910137:2|nba-401910141:2",
@@ -23694,5 +23745,5 @@
   "bilan_mise_suggeree": -95.78,
   "mise_suggeree_totale": 434
  },
- "updated": "2026-12-19T17:01:19.100552+00:00"
+ "updated": "2026-12-19T18:31:00.104370+00:00"
 }

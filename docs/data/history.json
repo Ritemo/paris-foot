@@ -150,7 +150,58 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-19T06:31:07.393355+00:00"
+   "proposed_at": "2026-12-19T06:31:07.393355+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-20|26db0f34cd9185b4ee432fa46b96cbcb:2|e659a79df5633ddadf312a6330fbc67b:1",
+   "day": "2026-12-20",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "26db0f34cd9185b4ee432fa46b96cbcb",
+     "league": "Liga",
+     "kickoff": "2026-12-20T15:15:00Z",
+     "home": "Celta Vigo",
+     "away": "Atlético Madrid",
+     "fd_home": "Celta",
+     "fd_away": "Ath Madrid",
+     "div": "SP1",
+     "sport": "foot",
+     "link": null,
+     "market": "2",
+     "label": "Victoire Atlético Madrid",
+     "odds": 2.03,
+     "src": "betclic",
+     "p": 0.4541,
+     "ev": -0.0782
+    },
+    {
+     "match_id": "e659a79df5633ddadf312a6330fbc67b",
+     "league": "Premier League",
+     "kickoff": "2026-12-20T14:00:00Z",
+     "home": "Brighton and Hove Albion",
+     "away": "Ipswich Town",
+     "fd_home": "Brighton",
+     "fd_away": "Ipswich",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3404981/brighton-hove-vs-ipswich",
+     "market": "1",
+     "label": "Victoire Brighton and Hove Albion",
+     "odds": 1.26,
+     "src": "unibet",
+     "p": 0.7129,
+     "ev": -0.1017
+    }
+   ],
+   "odds": 2.56,
+   "p": 0.3237,
+   "cost": 0.1719,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-19T15:31:09.110826+00:00"
   },
   {
    "id": "2026-12-19|nba-401910137:2|nba-401910141:2",
@@ -23609,5 +23660,5 @@
   "bilan_mise_suggeree": -90.78,
   "mise_suggeree_totale": 429
  },
- "updated": "2026-12-19T14:31:09.075082+00:00"
+ "updated": "2026-12-19T15:31:09.110826+00:00"
 }

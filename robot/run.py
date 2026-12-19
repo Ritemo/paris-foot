@@ -538,14 +538,12 @@ def other_journal(matches=None):
 
 def repair_nhl_history(history):
     """Tickets deja figes avant le 19/12 : le vainqueur NHL portait la cote du 1N2 temps reglementaire d'Unibet.
-    Pour les matchs pas encore joues, on remet la cote estimee du Face a face et on recalcule le ticket."""
+    On remet la cote estimee du Face a face et on recalcule le ticket (cote, chance, cout)."""
     changed = False
     for c in history.get("combos", []):
-        if c.get("status") != "en attente":
-            continue
         fixed = False
-        for l in c["legs"]:
-            if l.get("div") == "NHL" and l.get("src") == "unibet" and "won" not in l and l["market"] in ("1", "2"):
+        for l in c["legs"]:   # aussi les tickets deja regles : le bilan doit compter la vraie cote
+            if l.get("div") == "NHL" and l.get("src") == "unibet" and l["market"] in ("1", "2"):
                 p = float(l["p"])
                 est = fr_estimate([p, 1 - p], FR_OVERROUND["hockey"])[0]
                 l.update(odds=round(est, 2), src="estimee", ev=round(p * est - 1, 4))

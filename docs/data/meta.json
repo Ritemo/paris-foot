@@ -1,7 +1,7 @@
 {
  "credits_remaining": 300,
  "credits_used_last_run": 0,
- "last_run": "2026-12-19T21:49:12.215035+00:00",
+ "last_run": "2026-12-19T21:55:50.526679+00:00",
  "frozen_days": [
   "2026-12-12",
   "2026-12-13",
@@ -20,7 +20,7 @@
   "Coupe de France"
  ],
  "last_results_run": "2026-12-19T21:45:52.645362+00:00",
- "last_odds_run": "2026-12-19T21:49:12.215035+00:00",
+ "last_odds_run": "2026-12-19T21:55:50.526679+00:00",
  "played": {
   "perso|2026-12-10|53e8fe5cddc0274fa5b093aa1c31b239:1|6c9201a6b009c1ef18018ccbaf9c8e58:2": {
    "mise": 2,
@@ -319,7 +319,7 @@
  "closing_backfill": "2026-12-19",
  "oddspapi": {
   "month": "2026-12",
-  "used": 34
+  "used": 35
  },
  "names_checked": "2026-12-19",
  "pm_day": "2026-12-19",

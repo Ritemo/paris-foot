@@ -243,7 +243,9 @@
      "odds": 1.67,
      "src": "unibet",
      "p": 0.6879,
-     "ev": 0.1487
+     "ev": 0.1487,
+     "score": "4-1",
+     "won": true
     },
     {
      "match_id": "nhl-36f0ad5c84d6bfd5e5d882cdab878c43",
@@ -271,8 +273,9 @@
    "cost": -0.3146,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-19T06:31:07.393355+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-19T06:31:07.393355+00:00",
+   "settled_at": "2026-12-19T20:45:50.086571+00:00"
   },
   {
    "id": "2026-12-19|3add2b0849d274730c90f9efa0dbbfcb:1|6a21bda9a4928a268d1cf1c325cc4c2e:1|981c806c81bee58c0b0f6ee7fa041e1a:N|fc73f0c76cc7c7d2a4c371486578dddd:1",

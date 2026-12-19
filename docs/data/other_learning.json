@@ -2736,7 +2736,8 @@
    "home": "Miami Heat",
    "away": "LA Clippers",
    "p": 0.7812,
-   "odds": 1.21
+   "odds": 1.21,
+   "won": true
   },
   "nba-401910140": {
    "sport": "basket",
@@ -2765,7 +2766,8 @@
    "home": "Minnesota Timberwolves",
    "away": "Los Angeles Lakers",
    "p": 0.5427,
-   "odds": 1.67
+   "odds": 1.67,
+   "won": false
   },
   "nba-401910143": {
    "sport": "basket",
@@ -2784,7 +2786,8 @@
    "home": "San Antonio Spurs",
    "away": "Chicago Bulls",
    "p": 0.8234,
-   "odds": 1.13
+   "odds": 1.13,
+   "won": false
   },
   "nhl-13b9f369bd9bb3474c7e82785b930ab7": {
    "sport": "hockey",
@@ -2843,7 +2846,8 @@
    "home": "Minnesota Wild",
    "away": "Anaheim Ducks",
    "p": 0.6338,
-   "odds": 1.8
+   "odds": 1.8,
+   "won": true
   },
   "nhl-2f982585216f41d72d1cdb65bc842f25": {
    "sport": "hockey",
@@ -2866,9 +2870,9 @@
  },
  "summary": {
   "basket": {
-   "n": 228,
-   "brier": 0.2272,
-   "fav": 0.645,
+   "n": 231,
+   "brier": 0.2287,
+   "fav": 0.641,
    "bins": [
     {
      "p": 0.159,
@@ -2882,25 +2886,25 @@
     },
     {
      "p": 0.507,
-     "f": 0.463,
-     "n": 82
+     "f": 0.458,
+     "n": 83
     },
     {
-     "p": 0.705,
-     "f": 0.594,
-     "n": 64
+     "p": 0.706,
+     "f": 0.6,
+     "n": 65
     },
     {
-     "p": 0.847,
-     "f": 0.909,
-     "n": 22
+     "p": 0.846,
+     "f": 0.87,
+     "n": 23
     }
    ]
   },
   "hockey": {
-   "n": 33,
-   "brier": 0.2587,
-   "fav": 0.485,
+   "n": 34,
+   "brier": 0.2551,
+   "fav": 0.5,
    "bins": [
     {
      "p": 0.331,
@@ -2913,9 +2917,9 @@
      "n": 16
     },
     {
-     "p": 0.665,
-     "f": 0.6,
-     "n": 15
+     "p": 0.663,
+     "f": 0.625,
+     "n": 16
     }
    ]
   },
@@ -2947,5 +2951,5 @@
    ]
   }
  },
- "updated": "2026-12-19T03:31:04.931919+00:00"
+ "updated": "2026-12-19T03:45:53.416824+00:00"
 }

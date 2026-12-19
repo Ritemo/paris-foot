@@ -252,7 +252,58 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-19T18:31:00.104370+00:00"
+   "proposed_at": "2026-12-19T18:31:00.104370+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-20|nhl-8cd25497e7db938f5eb7557c5a4bcb10:1|nhl-f804559f7a84c9dfcf69df29367704eb:2",
+   "day": "2026-12-20",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nhl-8cd25497e7db938f5eb7557c5a4bcb10",
+     "league": "NHL",
+     "kickoff": "2026-12-20T00:10:00Z",
+     "home": "Washington Capitals",
+     "away": "St Louis Blues",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NHL",
+     "sport": "hockey",
+     "link": "https://www.unibet.fr/paris-hockey-sur-glace/etats-unis/nhl/3402172/was-capitals-vs-stl-blues",
+     "market": "1",
+     "label": "Victoire Washington Capitals (prolongation et tirs au but compris)",
+     "odds": 1.53,
+     "src": "estimee",
+     "p": 0.6062,
+     "ev": -0.0725
+    },
+    {
+     "match_id": "nhl-f804559f7a84c9dfcf69df29367704eb",
+     "league": "NHL",
+     "kickoff": "2026-12-20T03:10:00Z",
+     "home": "Vancouver Canucks",
+     "away": "San Jose Sharks",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NHL",
+     "sport": "hockey",
+     "link": "https://www.unibet.fr/paris-hockey-sur-glace/etats-unis/nhl/3402162/van-canucks-vs-sj-sharks",
+     "market": "2",
+     "label": "Victoire San Jose Sharks (prolongation et tirs au but compris)",
+     "odds": 1.54,
+     "src": "estimee",
+     "p": 0.5999,
+     "ev": -0.0762
+    }
+   ],
+   "odds": 2.36,
+   "p": 0.3637,
+   "cost": 0.1432,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-19T21:49:12.215035+00:00"
   },
   {
    "id": "2026-12-19|nba-401910137:2|nba-401910141:2",
@@ -23768,5 +23819,5 @@
   "bilan_mise_suggeree": -90.02,
   "mise_suggeree_totale": 437
  },
- "updated": "2026-12-19T21:45:52.645362+00:00"
+ "updated": "2026-12-19T21:49:12.215035+00:00"
 }

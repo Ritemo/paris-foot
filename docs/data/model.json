@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T18:31:00.104370+00:00",
+ "updated": "2026-12-19T21:49:12.215035+00:00",
  "params": {
   "w_model": 0.025,
   "w_prior": 0.2,
   "w_opt": 0.0,
-  "n_w": 2131,
+  "n_w": 2140,
   "offsets": {
    "dom": 0.0,
    "nul": 0.0,
@@ -15,10 +15,10 @@
   }
  },
  "counts": {
-  "settled": 2292,
-  "last_year": 1829,
-  "live": 366,
-  "pending": 86,
+  "settled": 2301,
+  "last_year": 1838,
+  "live": 375,
+  "pending": 77,
   "backtest": 1926,
   "since": "2025-09-30",
   "live_since": "2026-11-05"
@@ -26,30 +26,30 @@
  "min_verdict": 300,
  "tickets": {
   "tickets": {
-   "n": 168,
-   "annonce": 0.354,
-   "reel": 0.339,
-   "attendus": 59.5,
-   "observes": 57,
-   "z": -0.41,
-   "marge": 12.3
+   "n": 169,
+   "annonce": 0.355,
+   "reel": 0.343,
+   "attendus": 60.0,
+   "observes": 58,
+   "z": -0.32,
+   "marge": 12.4
   },
   "selections": {
-   "n": 354,
+   "n": 357,
    "annonce": 0.615,
-   "reel": 0.602,
-   "attendus": 217.7,
-   "observes": 213,
-   "z": -0.52,
-   "marge": 18.1
+   "reel": 0.605,
+   "attendus": 219.6,
+   "observes": 216,
+   "z": -0.39,
+   "marge": 18.2
   },
   "familles": {
    "dom": {
     "nom": "Victoire à domicile",
-    "n": 59,
-    "attendus": 35.9,
-    "observes": 31,
-    "z": -1.33,
+    "n": 60,
+    "attendus": 36.4,
+    "observes": 32,
+    "z": -1.19,
     "offset": 0.0
    },
    "ext": {
@@ -789,141 +789,141 @@
   }
  ],
  "scores": {
-  "n": 1829,
+  "n": 1838,
   "robot": {
-   "brier": 0.5869,
-   "logloss": 0.9853,
-   "acc": 0.525
-  },
-  "marche": {
-   "brier": 0.5869,
-   "logloss": 0.9852,
+   "brier": 0.5863,
+   "logloss": 0.9844,
    "acc": 0.526
   },
+  "marche": {
+   "brier": 0.5862,
+   "logloss": 0.9842,
+   "acc": 0.527
+  },
   "modele": {
-   "brier": 0.5925,
-   "logloss": 0.9937,
+   "brier": 0.5923,
+   "logloss": 0.9935,
    "acc": 0.519
   },
-  "n_modele": 1677,
+  "n_modele": 1681,
   "marche_sur_modele": {
-   "brier": 0.5843,
-   "logloss": 0.9816,
+   "brier": 0.5841,
+   "logloss": 0.9813,
    "acc": 0.529
   },
   "gain_vs_marche": -0.0001,
-  "z_vs_marche": -0.76,
-  "z_modele_vs_marche": -3.35
+  "z_vs_marche": -0.77,
+  "z_modele_vs_marche": -3.37
  },
  "calibration": [
   {
    "lo": 0.0,
    "p": 0.076,
-   "f": 0.052,
-   "n": 153
+   "f": 0.057,
+   "n": 159
   },
   {
    "lo": 0.1,
    "p": 0.159,
    "f": 0.153,
-   "n": 763
+   "n": 765
   },
   {
    "lo": 0.2,
    "p": 0.253,
-   "f": 0.265,
-   "n": 2199
+   "f": 0.264,
+   "n": 2208
   },
   {
    "lo": 0.3,
-   "p": 0.347,
-   "f": 0.332,
-   "n": 889
+   "p": 0.348,
+   "f": 0.331,
+   "n": 891
   },
   {
    "lo": 0.4,
    "p": 0.452,
-   "f": 0.459,
-   "n": 1165
+   "f": 0.46,
+   "n": 1166
   },
   {
    "lo": 0.5,
    "p": 0.548,
-   "f": 0.548,
-   "n": 1141
+   "f": 0.549,
+   "n": 1147
   },
   {
    "lo": 0.6,
    "p": 0.644,
-   "f": 0.646,
-   "n": 680
+   "f": 0.645,
+   "n": 682
   },
   {
    "lo": 0.7,
    "p": 0.74,
-   "f": 0.738,
-   "n": 260
+   "f": 0.737,
+   "n": 262
   },
   {
    "lo": 0.8,
-   "p": 0.83,
-   "f": 0.875,
-   "n": 64
+   "p": 0.831,
+   "f": 0.841,
+   "n": 69
   }
  ],
  "families": [
   {
    "key": "dom",
    "name": "Victoire à domicile",
-   "n": 1829,
-   "annonce": 0.439,
-   "reel": 0.43,
+   "n": 1838,
+   "annonce": 0.438,
+   "reel": 0.429,
    "z": -0.85,
    "offset": 0.0
   },
   {
    "key": "nul",
    "name": "Match nul",
-   "n": 1829,
+   "n": 1838,
    "annonce": 0.24,
    "reel": 0.255,
-   "z": 1.51,
+   "z": 1.53,
    "offset": 0.0
   },
   {
    "key": "ext",
    "name": "Victoire à l'extérieur",
-   "n": 1829,
-   "annonce": 0.321,
-   "reel": 0.315,
-   "z": -0.57,
+   "n": 1838,
+   "annonce": 0.322,
+   "reel": 0.316,
+   "z": -0.58,
    "offset": 0.0
   },
   {
    "key": "buts",
    "name": "Nombre de buts",
-   "n": 1829,
-   "annonce": 0.556,
-   "reel": 0.56,
-   "z": 0.32,
+   "n": 1838,
+   "annonce": 0.557,
+   "reel": 0.559,
+   "z": 0.22,
    "offset": 0.0
   },
   {
    "key": "btts",
    "name": "Les deux équipes marquent",
-   "n": 1829,
-   "annonce": 0.546,
-   "reel": 0.565,
-   "z": 1.6,
+   "n": 1838,
+   "annonce": 0.547,
+   "reel": 0.564,
+   "z": 1.52,
    "offset": 0.0
   },
   {
    "key": "hcp",
    "name": "Victoire par 2 buts ou +",
-   "n": 1829,
-   "annonce": 0.198,
+   "n": 1838,
+   "annonce": 0.199,
    "reel": 0.184,
-   "z": -1.69,
+   "z": -1.71,
    "offset": 0.0
   }
  ],
@@ -990,35 +990,35 @@
   },
   {
    "m": "2026-12",
-   "n": 169,
-   "robot": 0.6245,
-   "marche": 0.6247
+   "n": 178,
+   "robot": 0.6157,
+   "marche": 0.6159
   }
  ],
  "leagues": [
   {
    "name": "Serie A",
-   "n": 383,
-   "robot": 0.5578,
-   "marche": 0.5576
+   "n": 384,
+   "robot": 0.5584,
+   "marche": 0.5582
   },
   {
    "name": "Liga",
-   "n": 382,
-   "robot": 0.5711,
-   "marche": 0.5709
+   "n": 383,
+   "robot": 0.5708,
+   "marche": 0.5706
   },
   {
    "name": "Premier League",
-   "n": 374,
-   "robot": 0.6339,
-   "marche": 0.6342
+   "n": 375,
+   "robot": 0.6331,
+   "marche": 0.6335
   },
   {
    "name": "Bundesliga",
-   "n": 302,
-   "robot": 0.5762,
-   "marche": 0.576
+   "n": 303,
+   "robot": 0.5755,
+   "marche": 0.5753
   },
   {
    "name": "Ligue 1",
@@ -1044,6 +1044,6 @@
   "Seul, le modèle maison prévoit nettement moins bien que les bookmakers sur ces matchs.",
   "Le poids du modèle maison est passé de 20 % à 2 % du mélange, car il apporte moins que prévu sur les matchs récents.",
   "Aucun type de pari n'est durablement mal estimé : pas de correction appliquée.",
-  "Tickets proposés : 57 gagnés sur 168 pour 59,5 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
+  "Tickets proposés : 58 gagnés sur 169 pour 60,0 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
  ]
 }

@@ -465,7 +465,9 @@
      "odds": 1.36,
      "src": "unibet",
      "p": 0.6735,
-     "ev": -0.0841
+     "ev": -0.0841,
+     "score": "128-107",
+     "won": true
     }
    ],
    "odds": 2.05,
@@ -473,8 +475,9 @@
    "cost": 0.1481,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-19T06:31:07.393355+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-19T06:31:07.393355+00:00",
+   "settled_at": "2026-12-20T03:30:59.004161+00:00"
   },
   {
    "id": "2026-12-20|nhl-8cd25497e7db938f5eb7557c5a4bcb10:1|nhl-f804559f7a84c9dfcf69df29367704eb:2",

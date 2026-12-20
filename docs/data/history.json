@@ -71,7 +71,9 @@
      "odds": 1.51,
      "src": "unibet",
      "p": 0.616,
-     "ev": -0.0699
+     "ev": -0.0699,
+     "score": "108-119",
+     "won": true
     },
     {
      "match_id": "nba-401910147",
@@ -23801,7 +23803,7 @@
    "n": 150,
    "gagnes": 55,
    "reussite_annoncee": 0.36,
-   "bilan": -63.22
+   "bilan": -68.98
   },
   "x3": {
    "n": 19,
@@ -23817,10 +23819,10 @@
   },
   "reussite_reelle": 0.343,
   "reussite_annoncee": 0.355,
-  "bilan_2eur": -60.42,
+  "bilan_2eur": -63.78,
   "mise_2eur": 338,
-  "bilan_mise_suggeree": -90.02,
+  "bilan_mise_suggeree": -95.78,
   "mise_suggeree_totale": 437
  },
- "updated": "2026-12-19T21:55:50.526679+00:00"
+ "updated": "2026-12-20T01:45:48.322964+00:00"
 }

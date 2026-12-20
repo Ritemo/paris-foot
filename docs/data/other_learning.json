@@ -2944,7 +2944,8 @@
    "home": "Minnesota Wild",
    "away": "Montréal Canadiens",
    "p": 0.5777,
-   "odds": 2.05
+   "odds": 2.05,
+   "won": false
   },
   "nhl-8b5e0f0f038018d3a7fa55c2e4ec1227": {
    "sport": "hockey",
@@ -2962,7 +2963,8 @@
    "home": "Winnipeg Jets",
    "away": "Dallas Stars",
    "p": 0.43,
-   "odds": 2.75
+   "odds": 2.75,
+   "won": true
   },
   "nhl-8cd25497e7db938f5eb7557c5a4bcb10": {
    "sport": "hockey",
@@ -2981,7 +2983,8 @@
    "home": "Toronto Maple Leafs",
    "away": "Tampa Bay Lightning",
    "p": 0.4348,
-   "odds": 2.7
+   "odds": 2.7,
+   "won": false
   },
   "nhl-f804559f7a84c9dfcf69df29367704eb": {
    "sport": "hockey",
@@ -3027,9 +3030,9 @@
    ]
   },
   "hockey": {
-   "n": 40,
-   "brier": 0.2521,
-   "fav": 0.525,
+   "n": 43,
+   "brier": 0.2543,
+   "fav": 0.512,
    "bins": [
     {
      "p": 0.331,
@@ -3037,9 +3040,9 @@
      "n": 2
     },
     {
-     "p": 0.518,
-     "f": 0.556,
-     "n": 18
+     "p": 0.513,
+     "f": 0.524,
+     "n": 21
     },
     {
      "p": 0.659,
@@ -3076,5 +3079,5 @@
    ]
   }
  },
- "updated": "2026-12-20T02:45:47.299983+00:00"
+ "updated": "2026-12-20T03:01:11.144384+00:00"
 }

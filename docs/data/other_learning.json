@@ -3153,7 +3153,8 @@
    "home": "Edmonton Oilers",
    "away": "Anaheim Ducks",
    "p": 0.5602,
-   "odds": 1.63
+   "odds": 1.63,
+   "won": true
   },
   "nhl-124c32e5f826762c85287a696d138fc0": {
    "sport": "hockey",
@@ -3172,7 +3173,8 @@
    "home": "New York Islanders",
    "away": "New York Rangers",
    "p": 0.5326,
-   "odds": 1.71
+   "odds": 1.71,
+   "won": true
   },
   "nhl-7aa1b5aba0bb154f10d794755bfea518": {
    "sport": "hockey",
@@ -3218,9 +3220,9 @@
    ]
   },
   "hockey": {
-   "n": 51,
-   "brier": 0.2486,
-   "fav": 0.549,
+   "n": 53,
+   "brier": 0.247,
+   "fav": 0.566,
    "bins": [
     {
      "p": 0.319,
@@ -3228,9 +3230,9 @@
      "n": 3
     },
     {
-     "p": 0.51,
-     "f": 0.5,
-     "n": 28
+     "p": 0.512,
+     "f": 0.533,
+     "n": 30
     },
     {
      "p": 0.659,
@@ -3267,5 +3269,5 @@
    ]
   }
  },
- "updated": "2026-12-21T02:45:46.037663+00:00"
+ "updated": "2026-12-21T03:01:18.281542+00:00"
 }

@@ -1,13 +1,13 @@
 {
- "credits_remaining": 278,
- "credits_used_last_run": 0,
- "last_run": "2026-12-20T18:45:53.983784+00:00",
+ "credits_remaining": 272,
+ "credits_used_last_run": 6,
+ "last_run": "2026-12-21T06:31:03.929953+00:00",
  "frozen_days": [
-  "2026-12-13",
   "2026-12-14",
   "2026-12-18",
   "2026-12-19",
-  "2026-12-20"
+  "2026-12-20",
+  "2026-12-21"
  ],
  "leagues": [
   "Ligue 1",
@@ -20,7 +20,7 @@
   "Coupe de France"
  ],
  "last_results_run": "2026-12-21T05:45:54.495747+00:00",
- "last_odds_run": "2026-12-20T18:45:53.983784+00:00",
+ "last_odds_run": "2026-12-21T06:31:03.929953+00:00",
  "played": {
   "2026-12-13|5f1e91629baa58dae637cf7083427401:2|db66ca98c55cc867b1bec7b9522dd070:12|nba-401910098:2": {
    "mise": 2,
@@ -255,14 +255,14 @@
   "nba-401910103": "2026-12-14T02:01:12.925615+00:00"
  },
  "recap_week": "2026-W51",
- "other_day": "2026-12-20",
- "full_day": "2026-12-20",
+ "other_day": "2026-12-21",
+ "full_day": "2026-12-21",
  "closing_backfill": "2026-12-20",
  "oddspapi": {
   "month": "2026-12",
   "used": 36
  },
- "names_checked": "2026-12-20",
+ "names_checked": "2026-12-21",
  "pm_day": "2026-12-20",
  "clv_factors": {}
 }

@@ -3119,7 +3119,8 @@
    "home": "Winnipeg Jets",
    "away": "Dallas Stars",
    "p": 0.4618,
-   "odds": 1.93
+   "odds": 1.93,
+   "won": false
   },
   "nhl-8656fcbe77822d6ef8d0f33ed0424fda": {
    "sport": "hockey",
@@ -3128,7 +3129,8 @@
    "home": "Detroit Red Wings",
    "away": "Tampa Bay Lightning",
    "p": 0.4688,
-   "odds": 1.9
+   "odds": 1.9,
+   "won": true
   },
   "nhl-e96c4d5944e90114f3106aeea7eb74db": {
    "sport": "hockey",
@@ -3210,9 +3212,9 @@
    ]
   },
   "hockey": {
-   "n": 47,
-   "brier": 0.2484,
-   "fav": 0.553,
+   "n": 49,
+   "brier": 0.2483,
+   "fav": 0.551,
    "bins": [
     {
      "p": 0.319,
@@ -3220,9 +3222,9 @@
      "n": 3
     },
     {
-     "p": 0.507,
+     "p": 0.504,
      "f": 0.5,
-     "n": 24
+     "n": 26
     },
     {
      "p": 0.659,
@@ -3259,5 +3261,5 @@
    ]
   }
  },
- "updated": "2026-12-21T00:31:19.608623+00:00"
+ "updated": "2026-12-21T00:45:52.920167+00:00"
 }

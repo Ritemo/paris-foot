@@ -3196,7 +3196,8 @@
    "home": "Charlotte Hornets",
    "away": "Philadelphia 76ers",
    "p": 0.4675,
-   "odds": 1.98
+   "odds": 1.98,
+   "won": true
   },
   "nba-401910160": {
    "sport": "basket",
@@ -3205,7 +3206,8 @@
    "home": "Cleveland Cavaliers",
    "away": "New York Knicks",
    "p": 0.5427,
-   "odds": 1.69
+   "odds": 1.69,
+   "won": true
   },
   "nba-401910161": {
    "sport": "basket",
@@ -3214,7 +3216,8 @@
    "home": "Orlando Magic",
    "away": "Sacramento Kings",
    "p": 0.8067,
-   "odds": 1.16
+   "odds": 1.16,
+   "won": true
   },
   "nba-401910162": {
    "sport": "basket",
@@ -3328,8 +3331,8 @@
  },
  "summary": {
   "basket": {
-   "n": 245,
-   "brier": 0.2262,
+   "n": 248,
+   "brier": 0.2256,
    "fav": 0.649,
    "bins": [
     {
@@ -3344,8 +3347,8 @@
     },
     {
      "p": 0.507,
-     "f": 0.459,
-     "n": 85
+     "f": 0.471,
+     "n": 87
     },
     {
      "p": 0.702,
@@ -3353,9 +3356,9 @@
      "n": 71
     },
     {
-     "p": 0.845,
-     "f": 0.875,
-     "n": 24
+     "p": 0.844,
+     "f": 0.88,
+     "n": 25
     }
    ]
   },
@@ -3409,5 +3412,5 @@
    ]
   }
  },
- "updated": "2026-12-22T02:15:50.552319+00:00"
+ "updated": "2026-12-22T02:30:58.083230+00:00"
 }

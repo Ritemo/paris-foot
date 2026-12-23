@@ -21,66 +21,6 @@
  "last_results_run": "2026-12-23T06:15:55.029904+00:00",
  "last_odds_run": "2026-12-23T06:31:05.617964+00:00",
  "played": {
-  "2026-12-13|nba-401910099:1|nba-401910100:2": {
-   "mise": 2,
-   "odds": 2.76,
-   "t": 1797167833,
-   "snap": {
-    "id": "2026-12-13|nba-401910099:1|nba-401910100:2",
-    "day": "2026-12-13",
-    "kind": "x2",
-    "legs": [
-     {
-      "match_id": "nba-401910100",
-      "league": "NBA",
-      "kickoff": "2026-12-13T22:00:00Z",
-      "home": "Indiana Pacers",
-      "away": "Detroit Pistons",
-      "fd_home": null,
-      "fd_away": null,
-      "div": "NBA",
-      "sport": "basket",
-      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401910/ind-pacers-vs-det-pistons",
-      "market": "2",
-      "label": "Victoire Detroit Pistons",
-      "odds": 1.89,
-      "src": "unibet",
-      "p": 0.489,
-      "ev": -0.0758,
-      "score": "122-108",
-      "won": false
-     },
-     {
-      "match_id": "nba-401910099",
-      "league": "NBA",
-      "kickoff": "2026-12-13T20:30:00Z",
-      "home": "Oklahoma City Thunder",
-      "away": "Toronto Raptors",
-      "fd_home": null,
-      "fd_away": null,
-      "div": "NBA",
-      "sport": "basket",
-      "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401955/okc-thunder-vs-tor-raptors",
-      "market": "1",
-      "label": "Victoire Oklahoma City Thunder",
-      "odds": 1.48,
-      "src": "unibet",
-      "p": 0.622,
-      "ev": -0.0794,
-      "score": "116-110",
-      "won": true
-     }
-    ],
-    "odds": 2.8,
-    "p": 0.3042,
-    "cost": 0.1492,
-    "stars": 3,
-    "stake": 2,
-    "status": "perdu",
-    "alt": true,
-    "settled_at": "2026-12-14T00:45:48.542866+00:00"
-   }
-  },
   "2026-12-14|nba-401910101:HR1:+11|nba-401910102:1|nba-401910103:2": {
    "mise": 1,
    "odds": 3.38,

@@ -3346,7 +3346,8 @@
    "home": "Washington Wizards",
    "away": "Toronto Raptors",
    "p": 0.5077,
-   "odds": 1.8
+   "odds": 1.8,
+   "won": true
   },
   "nba-401910170": {
    "sport": "basket",
@@ -3373,7 +3374,8 @@
    "home": "New York Rangers",
    "away": "New Jersey Devils",
    "p": 0.4144,
-   "odds": 2.11
+   "odds": 2.11,
+   "won": true
   },
   "nhl-61b08628b7c2ab5ac507beb7b2991ff8": {
    "sport": "hockey",
@@ -3382,7 +3384,8 @@
    "home": "New York Islanders",
    "away": "Boston Bruins",
    "p": 0.4972,
-   "odds": 1.81
+   "odds": 1.81,
+   "won": true
   },
   "nhl-afc1846227e47a2697530a805bc28b0f": {
    "sport": "hockey",
@@ -3391,7 +3394,8 @@
    "home": "Pittsburgh Penguins",
    "away": "Buffalo Sabres",
    "p": 0.4816,
-   "odds": 1.86
+   "odds": 1.86,
+   "won": false
   },
   "nhl-9fb25b074fb99a8d35adca47db348e82": {
    "sport": "hockey",
@@ -3432,9 +3436,9 @@
  },
  "summary": {
   "basket": {
-   "n": 255,
-   "brier": 0.2249,
-   "fav": 0.651,
+   "n": 256,
+   "brier": 0.225,
+   "fav": 0.652,
    "bins": [
     {
      "p": 0.159,
@@ -3448,8 +3452,8 @@
     },
     {
      "p": 0.507,
-     "f": 0.471,
-     "n": 87
+     "f": 0.477,
+     "n": 88
     },
     {
      "p": 0.704,
@@ -3464,9 +3468,9 @@
    ]
   },
   "hockey": {
-   "n": 59,
-   "brier": 0.2516,
-   "fav": 0.559,
+   "n": 62,
+   "brier": 0.2528,
+   "fav": 0.548,
    "bins": [
     {
      "p": 0.313,
@@ -3474,9 +3478,9 @@
      "n": 4
     },
     {
-     "p": 0.506,
-     "f": 0.515,
-     "n": 33
+     "p": 0.502,
+     "f": 0.528,
+     "n": 36
     },
     {
      "p": 0.661,
@@ -3513,5 +3517,5 @@
    ]
   }
  },
- "updated": "2026-12-23T02:31:07.288434+00:00"
+ "updated": "2026-12-23T02:45:54.947590+00:00"
 }

@@ -209,7 +209,9 @@
      "odds": 1.37,
      "src": "unibet",
      "p": 0.6583,
-     "ev": -0.0982
+     "ev": -0.0982,
+     "score": "97-124",
+     "won": true
     }
    ],
    "odds": 2.22,
@@ -355,7 +357,9 @@
      "src": "unibet",
      "p": 0.6731,
      "ev": -0.125,
-     "p_before_clv": 0.6798
+     "p_before_clv": 0.6798,
+     "score": "114-127",
+     "won": false
     }
    ],
    "odds": 2.24,
@@ -363,8 +367,9 @@
    "cost": 0.1533,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-23T18:31:24.601723+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-23T18:31:24.601723+00:00",
+   "settled_at": "2026-12-24T03:15:53.689379+00:00"
   }
  ],
  "alts": [

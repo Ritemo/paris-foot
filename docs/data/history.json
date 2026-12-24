@@ -41,7 +41,9 @@
      "src": "unibet",
      "p": 0.7159,
      "ev": -0.0693,
-     "p_before_clv": 0.7231
+     "p_before_clv": 0.7231,
+     "score": "114-127",
+     "won": false
     },
     {
      "match_id": "nba-401910179",
@@ -59,7 +61,9 @@
      "odds": 1.37,
      "src": "unibet",
      "p": 0.6755,
-     "ev": -0.0746
+     "ev": -0.0746,
+     "score": "97-124",
+     "won": true
     }
    ],
    "odds": 2.17,
@@ -67,9 +71,10 @@
    "cost": 0.1954,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-23T06:31:05.617964+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-24T03:15:53.689379+00:00"
   },
   {
    "id": "2026-12-24|nba-401910174:2|nba-401910177:1|nba-401910180:1",
@@ -205,7 +210,9 @@
      "src": "unibet",
      "p": 0.6731,
      "ev": -0.125,
-     "p_before_clv": 0.6798
+     "p_before_clv": 0.6798,
+     "score": "114-127",
+     "won": false
     }
    ],
    "odds": 2.24,
@@ -213,8 +220,9 @@
    "cost": 0.1533,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-23T18:31:24.601723+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-23T18:31:24.601723+00:00",
+   "settled_at": "2026-12-24T03:15:53.689379+00:00"
   },
   {
    "id": "2026-12-24|nba-401910184:1|nba-401910185:2",
@@ -310,7 +318,9 @@
      "odds": 1.37,
      "src": "unibet",
      "p": 0.6583,
-     "ev": -0.0982
+     "ev": -0.0982,
+     "score": "97-124",
+     "won": true
     }
    ],
    "odds": 2.22,
@@ -25422,7 +25432,7 @@
   }
  ],
  "bilan": {
-  "n": 189,
+  "n": 190,
   "gagnes": 64,
   "x2": {
    "n": 166,
@@ -25431,10 +25441,10 @@
    "bilan": -95.9
   },
   "x3": {
-   "n": 23,
+   "n": 24,
    "gagnes": 6,
-   "reussite_annoncee": 0.323,
-   "bilan": -18.94
+   "reussite_annoncee": 0.326,
+   "bilan": -21.94
   },
   "folie": {
    "n": 20,
@@ -25442,12 +25452,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -20
   },
-  "reussite_reelle": 0.339,
+  "reussite_reelle": 0.337,
   "reussite_annoncee": 0.357,
-  "bilan_2eur": -77.82,
-  "mise_2eur": 378,
-  "bilan_mise_suggeree": -114.84,
-  "mise_suggeree_totale": 495
+  "bilan_2eur": -79.82,
+  "mise_2eur": 380,
+  "bilan_mise_suggeree": -117.84,
+  "mise_suggeree_totale": 498
  },
- "updated": "2026-12-24T03:01:33.124441+00:00"
+ "updated": "2026-12-24T03:15:53.689379+00:00"
 }

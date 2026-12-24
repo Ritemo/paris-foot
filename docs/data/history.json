@@ -22,7 +22,9 @@
      "src": "unibet",
      "p": 0.7657,
      "ev": -0.0658,
-     "p_before_clv": 0.7734
+     "p_before_clv": 0.7734,
+     "score": "107-104",
+     "won": true
     },
     {
      "match_id": "nba-401910178",
@@ -191,7 +193,9 @@
      "src": "unibet",
      "p": 0.7824,
      "ev": -0.0455,
-     "p_before_clv": 0.7902
+     "p_before_clv": 0.7902,
+     "score": "107-104",
+     "won": true
     },
     {
      "match_id": "nba-401910178",
@@ -25459,5 +25463,5 @@
   "bilan_mise_suggeree": -117.84,
   "mise_suggeree_totale": 498
  },
- "updated": "2026-12-24T03:15:53.689379+00:00"
+ "updated": "2026-12-24T03:31:10.567832+00:00"
 }

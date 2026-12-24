@@ -3588,6 +3588,33 @@
    "p": 0.3953,
    "odds": 2.12,
    "won": true
+  },
+  "nba-401909097": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-25T17:00:00Z",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "p": 0.3859,
+   "odds": 2.25
+  },
+  "nba-401909098": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-25T19:30:00Z",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "p": 0.6708,
+   "odds": 1.37
+  },
+  "nba-401909099": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-25T22:00:00Z",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "p": 0.5738,
+   "odds": 1.57
   }
  },
  "summary": {
@@ -3673,5 +3700,5 @@
    ]
   }
  },
- "updated": "2026-12-24T06:15:53.961009+00:00"
+ "updated": "2026-12-24T06:31:03.575533+00:00"
 }

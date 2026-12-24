@@ -100,7 +100,8 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-24T06:31:03.575533+00:00"
+   "proposed_at": "2026-12-24T06:31:03.575533+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-25|nba-401909097:+214.5|nba-401909099:-223.5",
@@ -154,7 +155,114 @@
    "stars": 2,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-24T06:31:03.575533+00:00"
+   "proposed_at": "2026-12-24T06:31:03.575533+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-25|nba-401909098:HR2:+7|nba-401909099:1",
+   "day": "2026-12-25",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401909099",
+     "league": "NBA",
+     "kickoff": "2026-12-25T22:00:00Z",
+     "home": "Los Angeles Lakers",
+     "away": "Philadelphia 76ers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": null,
+     "market": "1",
+     "label": "Victoire Los Angeles Lakers (Face à face - Match)",
+     "odds": 1.57,
+     "src": "estimee",
+     "p": 0.5738,
+     "ev": -0.0991
+    },
+    {
+     "match_id": "nba-401909098",
+     "league": "NBA",
+     "kickoff": "2026-12-25T19:30:00Z",
+     "home": "Boston Celtics",
+     "away": "Miami Heat",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3371118/bos-celtics-vs-mia-heat",
+     "market": "HR2:+7",
+     "label": "Heat handicap +7 (1N2 Handicap, temps réglementaire)",
+     "odds": 1.7,
+     "src": "estimee",
+     "p": 0.5133,
+     "ev": -0.1274,
+     "raw_odds": 1.71,
+     "adj": 0.995
+    }
+   ],
+   "odds": 2.67,
+   "p": 0.2945,
+   "cost": 0.2139,
+   "stars": 2,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-24T18:31:07.587066+00:00"
+  },
+  {
+   "id": "2026-12-25|nba-401909097:+213.5|nba-401909098:+226.5",
+   "day": "2026-12-25",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401909097",
+     "league": "NBA",
+     "kickoff": "2026-12-25T17:00:00Z",
+     "home": "New York Knicks",
+     "away": "San Antonio Spurs",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3371116/ny-knicks-vs-sa-spurs",
+     "market": "+213.5",
+     "label": "Plus de 213,5 points",
+     "odds": 1.67,
+     "src": "estimee",
+     "p": 0.5108,
+     "ev": -0.147,
+     "raw_odds": 1.73,
+     "adj": 0.966
+    },
+    {
+     "match_id": "nba-401909098",
+     "league": "NBA",
+     "kickoff": "2026-12-25T19:30:00Z",
+     "home": "Boston Celtics",
+     "away": "Miami Heat",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3371118/bos-celtics-vs-mia-heat",
+     "market": "+226.5",
+     "label": "Plus de 226,5 points",
+     "odds": 1.67,
+     "src": "estimee",
+     "p": 0.5097,
+     "ev": -0.1488,
+     "raw_odds": 1.73,
+     "adj": 0.966
+    }
+   ],
+   "odds": 2.79,
+   "p": 0.2604,
+   "cost": 0.2739,
+   "stars": 2,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-24T18:31:07.587066+00:00"
   },
   {
    "id": "2026-12-24|nba-401910175:1|nba-401910178:1|nba-401910179:2",
@@ -25628,5 +25736,5 @@
   "bilan_mise_suggeree": -117.84,
   "mise_suggeree_totale": 498
  },
- "updated": "2026-12-24T15:31:08.804988+00:00"
+ "updated": "2026-12-24T18:31:07.587066+00:00"
 }

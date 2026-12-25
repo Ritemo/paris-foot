@@ -421,7 +421,9 @@
      "odds": 1.37,
      "src": "unibet",
      "p": 0.6708,
-     "ev": -0.081
+     "ev": -0.081,
+     "score": "131-85",
+     "won": true
     }
    ],
    "odds": 2.06,
@@ -429,8 +431,9 @@
    "cost": 0.1535,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-24T06:31:03.575533+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-24T06:31:03.575533+00:00",
+   "settled_at": "2026-12-25T22:15:45.769731+00:00"
   },
   {
    "id": "2026-12-25|nba-401909097:HR1:+5|nba-401909099:1",
@@ -586,7 +589,9 @@
      "p": 0.5133,
      "ev": -0.1274,
      "raw_odds": 1.71,
-     "adj": 0.995
+     "adj": 0.995,
+     "score": "131-85",
+     "won": false
     }
    ],
    "odds": 2.67,
@@ -594,8 +599,9 @@
    "cost": 0.2139,
    "stars": 2,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2026-12-24T18:31:07.587066+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-24T18:31:07.587066+00:00",
+   "settled_at": "2026-12-25T22:15:45.769731+00:00"
   },
   {
    "id": "2026-12-25|nba-401909097:+213.5|nba-401909098:+226.5",
@@ -642,7 +648,9 @@
      "p": 0.5097,
      "ev": -0.1488,
      "raw_odds": 1.73,
-     "adj": 0.966
+     "adj": 0.966,
+     "score": "131-85",
+     "won": false
     }
    ],
    "odds": 2.79,
@@ -26154,13 +26162,13 @@
   }
  ],
  "bilan": {
-  "n": 190,
-  "gagnes": 64,
+  "n": 192,
+  "gagnes": 65,
   "x2": {
-   "n": 166,
-   "gagnes": 58,
+   "n": 168,
+   "gagnes": 59,
    "reussite_annoncee": 0.362,
-   "bilan": -95.9
+   "bilan": -94.72
   },
   "x3": {
    "n": 24,
@@ -26174,12 +26182,12 @@
    "reussite_annoncee": 0.033,
    "bilan": -20
   },
-  "reussite_reelle": 0.337,
+  "reussite_reelle": 0.339,
   "reussite_annoncee": 0.357,
-  "bilan_2eur": -79.82,
-  "mise_2eur": 380,
-  "bilan_mise_suggeree": -117.84,
-  "mise_suggeree_totale": 498
+  "bilan_2eur": -79.7,
+  "mise_2eur": 384,
+  "bilan_mise_suggeree": -116.66,
+  "mise_suggeree_totale": 503
  },
- "updated": "2026-12-25T20:01:10.612184+00:00"
+ "updated": "2026-12-25T22:15:45.769731+00:00"
 }

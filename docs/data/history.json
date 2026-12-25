@@ -152,7 +152,60 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-25T06:31:06.140390+00:00"
+   "proposed_at": "2026-12-25T06:31:06.140390+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-26|680ffa7384c1137e4ff2049506e55af2:-3.5|ea74062cacb8d0c5b9267b578f2c63db:2",
+   "day": "2026-12-26",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "ea74062cacb8d0c5b9267b578f2c63db",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T20:00:00Z",
+     "home": "Newcastle United",
+     "away": "Manchester City",
+     "fd_home": "Newcastle",
+     "fd_away": "Man City",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405243/newcastle-vs-man.-city",
+     "market": "2",
+     "label": "Victoire Manchester City",
+     "odds": 1.81,
+     "src": "unibet",
+     "p": 0.5121,
+     "ev": -0.0731
+    },
+    {
+     "match_id": "680ffa7384c1137e4ff2049506e55af2",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T17:30:00Z",
+     "home": "Hull City",
+     "away": "Liverpool",
+     "fd_home": "Hull",
+     "fd_away": "Liverpool",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405242/hull-city-vs-liverpool",
+     "market": "-3.5",
+     "label": "Moins de 3,5 buts",
+     "odds": 1.43,
+     "src": "estimee",
+     "p": 0.6335,
+     "ev": -0.0941,
+     "raw_odds": 1.46,
+     "adj": 0.977
+    }
+   ],
+   "odds": 2.59,
+   "p": 0.3244,
+   "cost": 0.1603,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-25T15:31:06.041160+00:00"
   },
   {
    "id": "2026-12-26|680ffa7384c1137e4ff2049506e55af2:2|9b2b8f1670af8c1e03edf1e9f5e2e2f7:2|e2a2fa09d2bd02cdc67c863c701b4d39:2|ea74062cacb8d0c5b9267b578f2c63db:2",
@@ -238,7 +291,94 @@
    "stars": 0,
    "stake": 1,
    "status": "en attente",
-   "proposed_at": "2026-12-25T06:31:06.140390+00:00"
+   "proposed_at": "2026-12-25T06:31:06.140390+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-26|680ffa7384c1137e4ff2049506e55af2:2|7064340b123ba9c9621fc6e531258efa:1|e2a2fa09d2bd02cdc67c863c701b4d39:2|ea74062cacb8d0c5b9267b578f2c63db:1",
+   "day": "2026-12-26",
+   "kind": "folie",
+   "legs": [
+    {
+     "match_id": "ea74062cacb8d0c5b9267b578f2c63db",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T20:00:00Z",
+     "home": "Newcastle United",
+     "away": "Manchester City",
+     "fd_home": "Newcastle",
+     "fd_away": "Man City",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405243/newcastle-vs-man.-city",
+     "market": "1",
+     "label": "Victoire Newcastle United",
+     "odds": 3.7,
+     "src": "unibet",
+     "p": 0.2525,
+     "ev": -0.0657
+    },
+    {
+     "match_id": "680ffa7384c1137e4ff2049506e55af2",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T17:30:00Z",
+     "home": "Hull City",
+     "away": "Liverpool",
+     "fd_home": "Hull",
+     "fd_away": "Liverpool",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405242/hull-city-vs-liverpool",
+     "market": "2",
+     "label": "Victoire Liverpool",
+     "odds": 1.47,
+     "src": "unibet",
+     "p": 0.6186,
+     "ev": -0.0907
+    },
+    {
+     "match_id": "7064340b123ba9c9621fc6e531258efa",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "home": "Everton",
+     "away": "Sunderland",
+     "fd_home": "Everton",
+     "fd_away": "Sunderland",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405251/everton-vs-sunderland",
+     "market": "1",
+     "label": "Victoire Everton",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.5045,
+     "ev": -0.0919
+    },
+    {
+     "match_id": "e2a2fa09d2bd02cdc67c863c701b4d39",
+     "league": "Premier League",
+     "kickoff": "2026-12-26T15:00:00Z",
+     "home": "Fulham",
+     "away": "Brighton and Hove Albion",
+     "fd_home": "Fulham",
+     "fd_away": "Brighton",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405252/fulham-vs-brighton-hove",
+     "market": "2",
+     "label": "Victoire Brighton and Hove Albion",
+     "odds": 1.8,
+     "src": "unibet",
+     "p": 0.5027,
+     "ev": -0.0951
+    }
+   ],
+   "odds": 17.62,
+   "p": 0.0396,
+   "cost": 0.3019,
+   "stars": 0,
+   "stake": 1,
+   "status": "en attente",
+   "proposed_at": "2026-12-25T15:31:06.041160+00:00"
   },
   {
    "id": "2026-12-25|nba-401909097:2|nba-401909098:1",
@@ -26029,5 +26169,5 @@
   "bilan_mise_suggeree": -117.84,
   "mise_suggeree_totale": 498
  },
- "updated": "2026-12-25T06:31:06.140390+00:00"
+ "updated": "2026-12-25T15:31:06.041160+00:00"
 }

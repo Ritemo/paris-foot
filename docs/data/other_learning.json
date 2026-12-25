@@ -3615,6 +3615,24 @@
    "away": "Philadelphia 76ers",
    "p": 0.5738,
    "odds": 1.57
+  },
+  "nba-401909100": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T01:00:00Z",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "p": 0.6534,
+   "odds": 1.45
+  },
+  "nba-401909101": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T03:30:00Z",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "p": 0.3695,
+   "odds": 2.35
   }
  },
  "summary": {
@@ -3700,5 +3718,5 @@
    ]
   }
  },
- "updated": "2026-12-25T06:15:51.048814+00:00"
+ "updated": "2026-12-25T06:31:06.140390+00:00"
 }

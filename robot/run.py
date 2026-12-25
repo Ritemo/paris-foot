@@ -1289,6 +1289,94 @@ def clv_factors(history, closing_p):
     return out
 
 
+# ---------------------------------------------------------------- controle de coherence des cotes
+# Chaque passage verifie les cotes avant de composer les tickets. Une selection est retiree (et signalee une fois par jour)
+# si sa cote est impossible pour le marche annonce : la somme des inverses d'un marche complet sous 1 (le bookmaker
+# perdrait a coup sur, comme le 1N2 NHL pris pour le vainqueur), ou un gain moyen de plus de 15 % sur le juste prix.
+COHERENCE_MAX_EV = 0.15
+
+
+def check_coherence(matches, meta):
+    removed = []
+    for m in matches:
+        s = {x["market"]: x for x in m["sel"]}
+        bad = set()
+        groups = [("1", "N", "2")] if m.get("sport", "foot") == "foot" else [("1", "2")]
+        groups += [(k, "-" + k[1:]) for k in s if k.startswith("+") and k[1:2].isdigit()]
+        for g in groups:
+            if all(k in s for k in g) and all(s[k]["src"] == s[g[0]]["src"] for k in g):
+                if sum(1 / s[k]["odds"] for k in g) < 0.995:
+                    bad.update(g)
+        for k, x in s.items():
+            if x.get("ev", 0) > COHERENCE_MAX_EV:
+                bad.add(k)
+        if bad:
+            for k in bad:
+                removed.append(f"{m['home']} - {m['away']} : {s[k]['label']} à {s[k]['odds']}")
+            m["sel"] = [x for x in m["sel"] if x["market"] not in bad]
+    day = NOW.date().isoformat()
+    if removed and meta.get("coherence_day") != day:
+        meta["coherence_day"] = day
+        notify("Cotes incohérentes écartées", "Le robot a retiré ces sélections, leur cote ne correspond pas au marché : "
+               + " ; ".join(removed[:5]) + (" ..." if len(removed) > 5 else "") + ". Demande à Claude de vérifier.", "warning", 3)
+    if removed:
+        print("coherence : retire", removed)
+    return removed
+
+
+# ---------------------------------------------------------------- recalibration NBA / NHL
+# Sur les matchs deja joues, on compare la chance annoncee pour l'equipe a domicile au resultat. Une petite regression
+# logistique (pente et decalage) corrige un biais regulier, par exemple les favoris ou les equipes a domicile surestimes.
+# Prudence : seulement a partir de 150 matchs, si l'amelioration est nette (test du rapport de vraisemblance), et
+# tiree vers « aucune correction » d'autant plus que les matchs sont peu nombreux (n / (n + 300)).
+CAL_SPORT_MIN, CAL_SPORT_N0 = 150, 300
+
+
+def sport_calibration(items, sport):
+    xs = [(math.log(min(.99, max(.01, v["p"])) / (1 - min(.99, max(.01, v["p"])))), 1.0 if v["won"] else 0.0)
+          for v in items.values() if v.get("sport") == sport and "won" in v]
+    n = len(xs)
+    if n < CAL_SPORT_MIN:
+        return None
+    sg = lambda z: 1 / (1 + math.exp(-z))
+    a, b = 1.0, 0.0
+    for _ in range(40):
+        ga = gb = haa = hab = hbb = 0.0
+        for x, y in xs:
+            q = sg(a * x + b); r = q - y; w = q * (1 - q)
+            ga += r * x; gb += r; haa += w * x * x; hab += w * x; hbb += w
+        det = haa * hbb - hab * hab
+        if abs(det) < 1e-12:
+            return None
+        a -= (hbb * ga - hab * gb) / det
+        b -= (-hab * ga + haa * gb) / det
+    ll = lambda a_, b_: sum(y * math.log(sg(a_ * x + b_)) + (1 - y) * math.log(1 - sg(a_ * x + b_)) for x, y in xs)
+    if 2 * (ll(a, b) - ll(1.0, 0.0)) < 6.0:   # ~95 % avec 2 degres de liberte : sinon, c'est du hasard
+        return None
+    s = n / (n + CAL_SPORT_N0)
+    return {"a": round(max(0.6, min(1.15, 1 + (a - 1) * s)), 3), "b": round(max(-0.4, min(0.4, b * s)), 3), "n": n}
+
+
+def apply_sport_calibration(matches, cal):
+    """Corrige la chance de victoire (marches 1 et 2) des matchs NBA / NHL avec la pente et le decalage appris."""
+    sg = lambda z: 1 / (1 + math.exp(-z))
+    for m in matches:
+        c = cal.get(m.get("sport"))
+        if not c:
+            continue
+        s = {x["market"]: x for x in m["sel"]}
+        p1 = s.get("1", {}).get("p") or (1 - s["2"]["p"] if "2" in s else None)
+        if not p1:
+            continue
+        p1 = min(.99, max(.01, p1))
+        q1 = sg(c["a"] * math.log(p1 / (1 - p1)) + c["b"])
+        for k_, q in (("1", q1), ("2", 1 - q1)):
+            if k_ in s:
+                s[k_]["p_before_cal"] = s[k_]["p"]
+                s[k_]["p"] = round(q, 4)
+                s[k_]["ev"] = round(q * s[k_]["odds"] - 1, 4)
+
+
 def apply_clv(matches, factors):
     for m in matches:
         for x in m["sel"]:
@@ -2029,6 +2117,19 @@ def main():
         apply_adjust(matches, sync_corrections())
     except Exception as e:
         print("corrections", e, file=sys.stderr)
+    try:
+        check_coherence(matches, meta)
+    except Exception as e:
+        print("coherence", e, file=sys.stderr)
+    try:
+        items = load("other_learning.json", {"items": {}})["items"]
+        cal = {sp: c for sp in ("basket", "hockey") if (c := sport_calibration(items, sp))}
+        apply_sport_calibration(matches, cal)
+        meta["sport_calibration"] = cal
+        if cal:
+            print("recalibration", cal)
+    except Exception as e:
+        print("recalibration", e, file=sys.stderr)
     try:
         fx = clv_factors(history, load("closing.json", {"p": {}})["p"])
         apply_clv(matches, fx)

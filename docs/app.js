@@ -109,6 +109,7 @@ function combo(c) {
 function comboCalc(c) {
   let odds = 1, ev = 1;
   c.legs.forEach((l, i) => { const o = legOdds(c, i); odds *= o; ev *= l.p * o; });
+  if (c.boost > 1) { odds = c.boost; ev = c.legs.reduce((x, l) => x * (l.void ? 1 : l.p), 1) * c.boost; }   // cote boostée par Unibet
   const cost = 1 - ev;
   // étoiles : intérêt du ticket = son prix et sa ressemblance avec ton style de jeu (même formule que le robot)
   const it = interest(c.p, cost, c.legs.length);
@@ -364,7 +365,7 @@ function ticketHtml(c) {
   const rk = folie ? null : dayRank(c);
   const head = folie
     ? `<span class="kind">Folie de la semaine, ${c.legs.length} matchs</span><span class="fun">pour le fun</span>`
-    : `<div class="b-top"><span class="kind">${c.kind === "perso" ? `Mon combiné de ${c.legs.length}` : `Combiné ${c.kind === "x3" ? "de 3" : "de 2"}${c.mix ? " multisport" : ""}`}</span>${rk ? rankHtml(rk) : ""}</div>`;
+    : `<div class="b-top"><span class="kind">${c.kind === "perso" ? `Mon combiné de ${c.legs.length}${c.boost ? " (cote boostée)" : ""}` : `Combiné ${c.kind === "x3" ? "de 3" : "de 2"}${c.mix ? " multisport" : ""}`}</span>${rk ? rankHtml(rk) : ""}</div>`;
   const nVerif = !b && c.status === "en attente" ? c.legs.filter((l, i) => l.src !== "unibet" && !legOverride(c, i)).length : 0;
   const isBest = BEST_PRICE.has(c.id) && !b && c.status === "en attente";
   const priceTag = isBest ? `<span class="why best">Meilleur prix du jour</span>` : `<span class="why ${k.cheap ? "ok" : ""}">${k.cheap ? "Bon prix" : "Prix moyen"}</span>`;

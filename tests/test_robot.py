@@ -780,5 +780,42 @@ class TestCoupe(unittest.TestCase):
             run.http_get = old
 
 
+class TestCoherence(unittest.TestCase):
+    def test_retire_les_cotes_impossibles(self):
+        ms = [{"id": "h", "sport": "hockey", "home": "Washington Capitals", "away": "St Louis Blues", "sel": [
+                  {"market": "1", "label": "Victoire Washington", "odds": 1.91, "src": "unibet", "p": 0.6, "ev": 0.15},
+                  {"market": "2", "label": "Victoire St Louis", "odds": 2.95, "src": "unibet", "p": 0.4, "ev": 0.18}]},
+              {"id": "f", "sport": "foot", "home": "Lyon", "away": "Nice", "sel": [
+                  {"market": "1", "label": "Victoire Lyon", "odds": 1.9, "src": "unibet", "p": 0.5, "ev": -0.05},
+                  {"market": "N", "label": "Nul", "odds": 3.6, "src": "unibet", "p": 0.26, "ev": -0.06},
+                  {"market": "2", "label": "Victoire Nice", "odds": 4.2, "src": "unibet", "p": 0.24, "ev": 0.0}]}]
+        sent = []
+        old = run.notify
+        run.notify = lambda *a, **kw: sent.append(a)
+        try:
+            meta = {}
+            out = run.check_coherence(ms, meta)
+            run.check_coherence(ms, meta)
+        finally:
+            run.notify = old
+        self.assertEqual(len(out), 2)
+        self.assertEqual(ms[0]["sel"], [])
+        self.assertEqual(len(ms[1]["sel"]), 3)       # 1N2 coherent : rien ne bouge
+        self.assertEqual(len(sent), 1)               # une seule alerte par jour
+
+    def test_recalibration_inactive_si_hasard(self):
+        items = {str(i): {"sport": "basket", "p": 0.6, "won": i % 5 < 3} for i in range(200)}
+        self.assertIsNone(run.sport_calibration(items, "basket"))
+
+    def test_recalibration_si_biais_net(self):
+        items = {str(i): {"sport": "basket", "p": 0.6 if i % 4 < 2 else 0.8, "won": i % 2 == 0} for i in range(400)}   # annonce 70 % en moyenne, arrive 50 %
+        c = run.sport_calibration(items, "basket")
+        self.assertIsNotNone(c)
+        m = [{"sport": "basket", "sel": [{"market": "1", "p": 0.7, "odds": 1.4}, {"market": "2", "p": 0.3, "odds": 3.0}]}]
+        run.apply_sport_calibration(m, {"basket": c})
+        self.assertLess(m[0]["sel"][0]["p"], 0.7)
+        self.assertAlmostEqual(m[0]["sel"][0]["p"] + m[0]["sel"][1]["p"], 1, places=3)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

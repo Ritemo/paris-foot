@@ -41,14 +41,26 @@ function renderComposer() {
   const onMatchs = document.getElementById("tab-matchs").classList.contains("active");
   if (!c || !onMatchs) { if (bar) bar.remove(); return; }
   if (!bar) { bar = document.createElement("div"); bar.id = "composer"; document.body.appendChild(bar); }
-  const k = combo(c);
+  const k = combo(c), bo = boostFor(c);
+  const boostHtml = bo ? (() => {
+    const cost = 1 - c.p * bo, up = bo / k.odds - 1;
+    const verdict = cost <= -0.02 ? `<b class="pos">Bonne affaire</b> : en moyenne +${Math.round(-cost * 100)} % de gain sur ta mise. C'est rare, mais garde une petite mise.`
+      : cost <= 0.05 ? `<b>Presque le juste prix</b> : coût ${Math.max(0, Math.round(cost * 100))} %, bien mieux qu'un pari normal.`
+      : `<b class="neg">Boost trop faible</b> : coût ${Math.round(cost * 100)} %, à peine mieux qu'un pari normal.`;
+    return `<div class="comp-boost">Cote boostée <b>${fmt(bo)}</b> au lieu de ${fmt(k.odds)} (+${Math.round(up * 100)} %). ${verdict} <button class="comp-clear" data-compose="unboost">Retirer</button></div>`;
+  })() : "";
   bar.innerHTML = `<div class="comp-head"><b>Mon combiné</b><span>${c.legs.length} sélection${c.legs.length > 1 ? "s" : ""}</span>
       <span class="comp-notes">${starsHtml(k, true)}${(() => { const r = dayRank(c, true); return r ? rankHtml(r, "ferait ") : ""; })()}</span>
       <button class="comp-clear" data-sim="__draft">Simuler</button><button class="comp-clear" data-compose="clear">Vider</button></div>
     <div class="comp-stats"><div><b>${fmt(k.odds)}</b><small>cote</small></div><div><b>${c.p < 0.1 ? fmt(c.p * 100, 1) + " %" : pct(c.p)}</b><small>de chance</small></div>
       <div class="${k.cost <= 0.12 ? "cost-low" : k.cost > 0.18 ? "cost-high" : ""}"><b>${Math.round(k.cost * 100)} %</b><small>de coût</small></div>
-      <button class="btn" data-compose="play">Je le joue</button></div>`;
+      <button class="btn" data-compose="play">Je le joue</button></div>
+    ${boostHtml || `<button class="comp-boost-btn" data-compose="boost">Cote boostée par Unibet ? Vérifie si elle vaut le coup</button>`}`;
 }
+
+/* Cote boostée : Unibet augmente parfois la cote d'un pari ou d'un combiné. On la compare à la vraie chance du marché :
+   le coût devient 1 - chance x cote boostée. En dessous de 0, le pari rapporte en moyenne (c'est le seul cas). */
+const boostFor = (c) => { const b = LS.get("pf_boost", null); return b && b.id === c.id && b.odds > 1 ? b.odds : null; };
 
 document.addEventListener("click", async (e) => {
   const pb = e.target.closest("[data-pick]");
@@ -63,18 +75,27 @@ document.addEventListener("click", async (e) => {
   }
   const cb = e.target.closest("[data-compose]");
   if (!cb) return;
-  if (cb.dataset.compose === "clear") { LS.set("pf_draft", {}); renderMatchs(); renderComposer(); return; }
+  if (cb.dataset.compose === "clear") { LS.set("pf_draft", {}); LS.set("pf_boost", null); renderMatchs(); renderComposer(); return; }
   const c = draftCombo();
   if (!c) return;
+  if (cb.dataset.compose === "unboost") { LS.set("pf_boost", null); renderComposer(); return; }
+  if (cb.dataset.compose === "boost") {
+    const v = await ask("Cote boostée Unibet", `Choisis sur Unibet exactement les mêmes sélections, puis tape la cote boostée affichée. Cote normale : ${fmt(combo(c).odds)}.`, "");
+    if (!v || isNaN(v) || v <= 1) return;
+    LS.set("pf_boost", { id: c.id, odds: +v.toFixed(2) });
+    renderComposer(); return;
+  }
+  const bo = boostFor(c);
+  if (bo) { c.odds = bo; c.cost = 1 - c.p * bo; c.boost = bo; c.id = c.id.replace("perso|", "boost|"); }
   if (bets()[c.id]) { toast("Tu as déjà joué exactement ce combiné."); return; }
-  if (!(await checkOdds(c))) return;
-  const v = await ask("Combien tu mises ?", `Ton combiné à ${fmt(combo(c).odds)}, ${pct(c.p)} de chance. ${pocketNote()}`, c.stake, { steps: [1, 2, 3, 4, 5] });
+  if (!bo && !(await checkOdds(c))) return;
+  const v = await ask("Combien tu mises ?", `Ton combiné à ${fmt(bo || combo(c).odds)}, ${pct(c.p)} de chance. ${pocketNote()}`, c.stake, { steps: [1, 2, 3, 4, 5] });
   if (!v || isNaN(v) || v <= 0) return;
   if (overPocket(v) && !confirm("Cette mise est grosse pour ta bankroll (plus de 10 %) ou te ferait perdre tout ton apport. La garder quand même ?")) return;
   { const w = stakeWarning(v); if (w && !confirm(w + "\n\nGarder cette mise ?")) return; }
   const all = bets();
-  all[c.id] = { mise: v, odds: +combo(c).odds.toFixed(4), date: isoDay(new Date()), ts: Date.now(), snap: c };
-  LS.set("pf_bets", all); LS.set("pf_draft", {});
+  all[c.id] = { mise: v, odds: bo || +combo(c).odds.toFixed(4), date: isoDay(new Date()), ts: Date.now(), snap: c };
+  LS.set("pf_bets", all); LS.set("pf_draft", {}); LS.set("pf_boost", null);
   publishPlayed("add", c.id, all[c.id]);
   freshStamp = c.id;
   renderAll(); scheduleLive();

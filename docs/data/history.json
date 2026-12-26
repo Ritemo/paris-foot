@@ -300,7 +300,9 @@
      "p": 0.6182,
      "ev": -0.0912,
      "raw_odds": 1.5,
-     "adj": 0.977
+     "adj": 0.977,
+     "score": "1-2",
+     "won": true
     }
    ],
    "odds": 2.18,
@@ -333,7 +335,9 @@
      "odds": 1.82,
      "src": "unibet",
      "p": 0.5109,
-     "ev": -0.0702
+     "ev": -0.0702,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -363,9 +367,10 @@
    "cost": 0.1693,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "gagne",
    "proposed_at": "2026-12-25T06:31:06.140390+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-26T22:01:13.518757+00:00"
   },
   {
    "id": "2026-12-26|680ffa7384c1137e4ff2049506e55af2:-3.5|ea74062cacb8d0c5b9267b578f2c63db:2",
@@ -388,7 +393,9 @@
      "odds": 1.81,
      "src": "unibet",
      "p": 0.5121,
-     "ev": -0.0731
+     "ev": -0.0731,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "680ffa7384c1137e4ff2049506e55af2",
@@ -418,9 +425,10 @@
    "cost": 0.1603,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
+   "status": "gagne",
    "proposed_at": "2026-12-25T15:31:06.041160+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-26T22:01:13.518757+00:00"
   },
   {
    "id": "2026-12-26|nba-401910187:2|nba-401910188:1",
@@ -554,7 +562,9 @@
      "odds": 1.82,
      "src": "unibet",
      "p": 0.5109,
-     "ev": -0.0702
+     "ev": -0.0702,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "9b2b8f1670af8c1e03edf1e9f5e2e2f7",
@@ -648,7 +658,9 @@
      "odds": 3.7,
      "src": "unibet",
      "p": 0.2525,
-     "ev": -0.0657
+     "ev": -0.0657,
+     "score": "1-2",
+     "won": false
     },
     {
      "match_id": "680ffa7384c1137e4ff2049506e55af2",
@@ -742,7 +754,9 @@
      "odds": 1.87,
      "src": "unibet",
      "p": 0.4998,
-     "ev": -0.0654
+     "ev": -0.0654,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "0b8ecdf8f5e3a8d2aed9fb8c890c0f25",
@@ -26633,5 +26647,5 @@
   "bilan_mise_suggeree": -124.4,
   "mise_suggeree_totale": 517
  },
- "updated": "2026-12-26T20:45:59.791653+00:00"
+ "updated": "2026-12-26T22:01:13.518757+00:00"
 }

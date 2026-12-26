@@ -3638,6 +3638,177 @@
    "p": 0.3695,
    "odds": 2.35,
    "won": false
+  },
+  "nba-401910187": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T18:00:00Z",
+   "home": "Washington Wizards",
+   "away": "Portland Trail Blazers",
+   "p": 0.3359,
+   "odds": 2.65
+  },
+  "nba-401910188": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T20:30:00Z",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "p": 0.6444,
+   "odds": 1.47
+  },
+  "nba-401910189": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T22:00:00Z",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "p": 0.4193,
+   "odds": 2.15
+  },
+  "nba-401910190": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-26T23:00:00Z",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "p": 0.5427,
+   "odds": 1.69
+  },
+  "nba-401910191": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "p": 0.5934,
+   "odds": 1.57
+  },
+  "nba-401910192": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "home": "Chicago Bulls",
+   "away": "Detroit Pistons",
+   "p": 0.4088,
+   "odds": 2.2
+  },
+  "nba-401910193": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "home": "Dallas Mavericks",
+   "away": "Phoenix Suns",
+   "p": 0.5918,
+   "odds": 1.57
+  },
+  "nba-401910194": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2026-12-27T03:30:00Z",
+   "home": "LA Clippers",
+   "away": "Memphis Grizzlies",
+   "p": 0.2555,
+   "odds": 2.9
+  },
+  "nhl-a8e5bf71e712f21d9f3973c9c69023aa": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-26T23:00:00Z",
+   "home": "Florida Panthers",
+   "away": "Tampa Bay Lightning",
+   "p": 0.5313,
+   "odds": 1.71
+  },
+  "nhl-93c0f4b947b1a354841affcf8e99b8ae": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Boston Bruins",
+   "away": "New York Islanders",
+   "p": 0.5452,
+   "odds": 1.67
+  },
+  "nhl-70b95f3850ff4ba8618fb4864097e523": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Buffalo Sabres",
+   "away": "New Jersey Devils",
+   "p": 0.4398,
+   "odds": 2.0
+  },
+  "nhl-f691318dc906e602eb3d1a9e565f7923": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Carolina Hurricanes",
+   "away": "Pittsburgh Penguins",
+   "p": 0.7451,
+   "odds": 1.27
+  },
+  "nhl-62a4b244f1e462dd282a30f5a2bf255d": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Nashville Predators",
+   "away": "Detroit Red Wings",
+   "p": 0.5726,
+   "odds": 1.6
+  },
+  "nhl-7188f7b47ab2edcafc4395f30da31e56": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Minnesota Wild",
+   "away": "Winnipeg Jets",
+   "p": 0.6368,
+   "odds": 1.46
+  },
+  "nhl-9128196a21d38371bc9caae9e2b5c446": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T00:00:00Z",
+   "home": "Montréal Canadiens",
+   "away": "Toronto Maple Leafs",
+   "p": 0.6286,
+   "odds": 1.48
+  },
+  "nhl-4c52cf54dd18d7bfcf78e8a1dcab9f3f": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T01:00:00Z",
+   "home": "Washington Capitals",
+   "away": "Columbus Blue Jackets",
+   "p": 0.6352,
+   "odds": 1.46
+  },
+  "nhl-20565efdaf22f0c9642cd9ff2475a188": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "home": "Calgary Flames",
+   "away": "Vancouver Canucks",
+   "p": 0.6166,
+   "odds": 1.5
+  },
+  "nhl-cc30631327306a79d55eefb6e8533254": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "home": "Los Angeles Kings",
+   "away": "Utah Mammoth",
+   "p": 0.4759,
+   "odds": 1.88
+  },
+  "nhl-5f1cdbe314b89155d9de7d41a4d30e41": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2026-12-27T03:00:00Z",
+   "home": "San Jose Sharks",
+   "away": "Vegas Golden Knights",
+   "p": 0.4055,
+   "odds": 2.14
   }
  },
  "summary": {
@@ -3723,5 +3894,5 @@
    ]
   }
  },
- "updated": "2026-12-26T06:15:47.980009+00:00"
+ "updated": "2026-12-26T06:30:58.343587+00:00"
 }

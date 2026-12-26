@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:31:14.079928+00:00",
+ "updated": "2026-12-26T06:30:58.343587+00:00",
  "params": {
   "w_model": 0.024,
   "w_prior": 0.2,
@@ -26,22 +26,22 @@
  "min_verdict": 300,
  "tickets": {
   "tickets": {
-   "n": 190,
+   "n": 194,
    "annonce": 0.357,
-   "reel": 0.337,
-   "attendus": 67.8,
-   "observes": 64,
-   "z": -0.58,
-   "marge": 13.2
+   "reel": 0.34,
+   "attendus": 69.2,
+   "observes": 66,
+   "z": -0.49,
+   "marge": 13.3
   },
   "selections": {
-   "n": 404,
-   "annonce": 0.619,
+   "n": 412,
+   "annonce": 0.618,
    "reel": 0.609,
-   "attendus": 250.1,
-   "observes": 246,
-   "z": -0.42,
-   "marge": 19.3
+   "attendus": 254.8,
+   "observes": 251,
+   "z": -0.39,
+   "marge": 19.5
   },
   "familles": {
    "dom": {
@@ -858,6 +858,18 @@
     "btts": 0.0,
     "hcp": 0.0
    }
+  },
+  {
+   "d": "2026-12-26",
+   "w": 0.024,
+   "off": {
+    "dom": 0.0,
+    "nul": 0.0,
+    "ext": 0.0,
+    "buts": 0.0,
+    "btts": 0.0,
+    "hcp": 0.0
+   }
   }
  ],
  "scores": {
@@ -1122,6 +1134,6 @@
   "Seul, le modèle maison prévoit nettement moins bien que les bookmakers sur ces matchs.",
   "Le poids du modèle maison est passé de 20 % à 2 % du mélange, car il apporte moins que prévu sur les matchs récents.",
   "Aucun type de pari n'est durablement mal estimé : pas de correction appliquée.",
-  "Tickets proposés : 64 gagnés sur 190 pour 67,8 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
+  "Tickets proposés : 66 gagnés sur 194 pour 69,2 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
  ]
 }

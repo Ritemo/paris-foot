@@ -472,7 +472,9 @@
      "src": "unibet",
      "p": 0.6383,
      "ev": -0.0617,
-     "p_before_clv": 0.6444
+     "p_before_clv": 0.6444,
+     "score": "107-111",
+     "won": false
     }
    ],
    "odds": 2.09,
@@ -26647,5 +26649,5 @@
   "bilan_mise_suggeree": -124.4,
   "mise_suggeree_totale": 517
  },
- "updated": "2026-12-26T22:01:13.518757+00:00"
+ "updated": "2026-12-26T23:01:21.324595+00:00"
 }

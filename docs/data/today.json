@@ -156,7 +156,9 @@
      "src": "unibet",
      "p": 0.6383,
      "ev": -0.0617,
-     "p_before_clv": 0.6444
+     "p_before_clv": 0.6444,
+     "score": "107-111",
+     "won": false
     }
    ],
    "odds": 2.09,

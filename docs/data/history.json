@@ -92,7 +92,9 @@
      "odds": 1.26,
      "src": "estimee",
      "p": 0.7445,
-     "ev": -0.062
+     "ev": -0.062,
+     "score": "100-122",
+     "won": true
     }
    ],
    "odds": 2.13,
@@ -100,9 +102,10 @@
    "cost": 0.1478,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "gagne",
    "proposed_at": "2026-12-26T06:30:58.343587+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-27T06:01:07.518070+00:00"
   },
   {
    "id": "2026-12-27|nhl-a8e5bf71e712f21d9f3973c9c69023aa:1|nhl-f691318dc906e602eb3d1a9e565f7923:1",
@@ -26661,5 +26664,5 @@
   "bilan_mise_suggeree": -123.89,
   "mise_suggeree_totale": 523
  },
- "updated": "2026-12-27T03:01:20.864046+00:00"
+ "updated": "2026-12-27T06:01:07.518070+00:00"
 }

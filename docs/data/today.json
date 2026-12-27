@@ -448,7 +448,9 @@
      "odds": 1.48,
      "src": "estimee",
      "p": 0.6286,
-     "ev": -0.0696
+     "ev": -0.0696,
+     "score": "3-2",
+     "won": true
     },
     {
      "match_id": "nhl-7188f7b47ab2edcafc4395f30da31e56",
@@ -466,7 +468,9 @@
      "odds": 1.46,
      "src": "estimee",
      "p": 0.6368,
-     "ev": -0.0702
+     "ev": -0.0702,
+     "score": "2-3",
+     "won": false
     }
    ],
    "odds": 2.16,
@@ -474,8 +478,9 @@
    "cost": 0.1349,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-26T18:31:01.433914+00:00"
+   "status": "perdu",
+   "proposed_at": "2026-12-26T18:31:01.433914+00:00",
+   "settled_at": "2026-12-27T03:01:20.864046+00:00"
   }
  ],
  "alts": [

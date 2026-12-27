@@ -69,6 +69,74 @@
    "proposed_at": "2026-12-27T06:31:00.279618+00:00"
   },
   {
+   "id": "2026-12-28|nba-401910200:2|nba-401910203:1|nba-401910205:2",
+   "day": "2026-12-28",
+   "kind": "x3",
+   "legs": [
+    {
+     "match_id": "nba-401910203",
+     "league": "NBA",
+     "kickoff": "2026-12-28T01:00:00Z",
+     "home": "Denver Nuggets",
+     "away": "Indiana Pacers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401814/den-nuggets-vs-ind-pacers",
+     "market": "1",
+     "label": "Victoire Denver Nuggets (Face à face - Match)",
+     "odds": 1.21,
+     "src": "unibet",
+     "p": 0.7827,
+     "ev": -0.053
+    },
+    {
+     "match_id": "nba-401910200",
+     "league": "NBA",
+     "kickoff": "2026-12-27T23:00:00Z",
+     "home": "Sacramento Kings",
+     "away": "Utah Jazz",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401811/sac-kings-vs-uta-jazz",
+     "market": "2",
+     "label": "Victoire Utah Jazz (Face à face - Match)",
+     "odds": 1.65,
+     "src": "unibet",
+     "p": 0.5635,
+     "ev": -0.0702
+    },
+    {
+     "match_id": "nba-401910205",
+     "league": "NBA",
+     "kickoff": "2026-12-28T02:00:00Z",
+     "home": "LA Clippers",
+     "away": "Philadelphia 76ers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": null,
+     "market": "2",
+     "label": "Victoire Philadelphia 76ers (Face à face - Match)",
+     "odds": 1.23,
+     "src": "estimee",
+     "p": 0.7662,
+     "ev": -0.0575
+    }
+   ],
+   "odds": 2.46,
+   "p": 0.3379,
+   "cost": 0.1701,
+   "stars": 3,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-27T18:31:09.331203+00:00"
+  },
+  {
    "id": "2026-12-28|nba-401910204:2|nba-401910205:2",
    "day": "2026-12-28",
    "kind": "x2",
@@ -116,7 +184,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-27T06:31:00.279618+00:00"
+   "proposed_at": "2026-12-27T06:31:00.279618+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-28|nba-401910200:2|nba-401910201:1",
@@ -166,7 +235,58 @@
    "stars": 3,
    "stake": 2,
    "status": "en attente",
-   "proposed_at": "2026-12-27T06:31:00.279618+00:00"
+   "proposed_at": "2026-12-27T06:31:00.279618+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-28|nba-401910204:1|nba-401910206:1",
+   "day": "2026-12-28",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910204",
+     "league": "NBA",
+     "kickoff": "2026-12-28T01:30:00Z",
+     "home": "Golden State Warriors",
+     "away": "Minnesota Timberwolves",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401816/gs-warriors-vs-min-twolves",
+     "market": "1",
+     "label": "Victoire Golden State Warriors (Face à face - Match)",
+     "odds": 1.94,
+     "src": "unibet",
+     "p": 0.4868,
+     "ev": -0.0556
+    },
+    {
+     "match_id": "nba-401910206",
+     "league": "NBA",
+     "kickoff": "2026-12-28T02:00:00Z",
+     "home": "Los Angeles Lakers",
+     "away": "Memphis Grizzlies",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401819/la-lakers-vs-mem-grizzlies",
+     "market": "1",
+     "label": "Victoire Los Angeles Lakers (Face à face - Match)",
+     "odds": 1.66,
+     "src": "unibet",
+     "p": 0.5447,
+     "ev": -0.0957
+    }
+   ],
+   "odds": 3.22,
+   "p": 0.2652,
+   "cost": 0.146,
+   "stars": 2,
+   "stake": 2,
+   "status": "en attente",
+   "proposed_at": "2026-12-27T18:31:09.331203+00:00"
   },
   {
    "id": "2026-12-27|35e5fdddd98872b3c4efe4a58ce46563:2|66cb0f1b125af7ca4659af3183762b24:2",
@@ -408,7 +528,9 @@
      "odds": 1.98,
      "src": "unibet",
      "p": 0.464,
-     "ev": -0.0813
+     "ev": -0.0813,
+     "score": "2-0",
+     "won": true
     },
     {
      "match_id": "35e5fdddd98872b3c4efe4a58ce46563",
@@ -26939,5 +27061,5 @@
   "bilan_mise_suggeree": -125.89,
   "mise_suggeree_totale": 525
  },
- "updated": "2026-12-27T16:01:27.737189+00:00"
+ "updated": "2026-12-27T18:31:09.331203+00:00"
 }

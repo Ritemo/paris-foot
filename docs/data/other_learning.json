@@ -3733,7 +3733,8 @@
    "home": "Boston Bruins",
    "away": "New York Islanders",
    "p": 0.5452,
-   "odds": 1.67
+   "odds": 1.67,
+   "won": true
   },
   "nhl-70b95f3850ff4ba8618fb4864097e523": {
    "sport": "hockey",
@@ -3752,7 +3753,8 @@
    "home": "Carolina Hurricanes",
    "away": "Pittsburgh Penguins",
    "p": 0.7451,
-   "odds": 1.27
+   "odds": 1.27,
+   "won": true
   },
   "nhl-62a4b244f1e462dd282a30f5a2bf255d": {
    "sport": "hockey",
@@ -3761,7 +3763,8 @@
    "home": "Nashville Predators",
    "away": "Detroit Red Wings",
    "p": 0.5726,
-   "odds": 1.6
+   "odds": 1.6,
+   "won": true
   },
   "nhl-7188f7b47ab2edcafc4395f30da31e56": {
    "sport": "hockey",
@@ -3852,9 +3855,9 @@
    ]
   },
   "hockey": {
-   "n": 68,
-   "brier": 0.2539,
-   "fav": 0.544,
+   "n": 71,
+   "brier": 0.2495,
+   "fav": 0.563,
    "bins": [
     {
      "p": 0.313,
@@ -3862,14 +3865,14 @@
      "n": 4
     },
     {
-     "p": 0.503,
-     "f": 0.525,
-     "n": 40
+     "p": 0.505,
+     "f": 0.548,
+     "n": 42
     },
     {
-     "p": 0.66,
-     "f": 0.583,
-     "n": 24
+     "p": 0.664,
+     "f": 0.6,
+     "n": 25
     }
    ]
   },
@@ -3901,5 +3904,5 @@
    ]
   }
  },
- "updated": "2026-12-27T02:31:13.006771+00:00"
+ "updated": "2026-12-27T02:45:50.345460+00:00"
 }

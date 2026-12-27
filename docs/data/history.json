@@ -72,7 +72,9 @@
      "src": "unibet",
      "p": 0.5376,
      "ev": -0.0915,
-     "p_before_clv": 0.5427
+     "p_before_clv": 0.5427,
+     "score": "113-110",
+     "won": true
     },
     {
      "match_id": "nba-401910194",
@@ -141,7 +143,9 @@
      "odds": 1.71,
      "src": "estimee",
      "p": 0.5313,
-     "ev": -0.0916
+     "ev": -0.0916,
+     "score": "4-1",
+     "won": true
     }
    ],
    "odds": 2.17,
@@ -26649,5 +26653,5 @@
   "bilan_mise_suggeree": -124.4,
   "mise_suggeree_totale": 517
  },
- "updated": "2026-12-26T23:01:21.324595+00:00"
+ "updated": "2026-12-27T01:45:50.909277+00:00"
 }

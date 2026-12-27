@@ -3805,7 +3805,8 @@
    "home": "Calgary Flames",
    "away": "Vancouver Canucks",
    "p": 0.6166,
-   "odds": 1.5
+   "odds": 1.5,
+   "won": true
   },
   "nhl-cc30631327306a79d55eefb6e8533254": {
    "sport": "hockey",
@@ -3814,7 +3815,8 @@
    "home": "Los Angeles Kings",
    "away": "Utah Mammoth",
    "p": 0.4759,
-   "odds": 1.88
+   "odds": 1.88,
+   "won": true
   },
   "nhl-5f1cdbe314b89155d9de7d41a4d30e41": {
    "sport": "hockey",
@@ -3823,7 +3825,8 @@
    "home": "San Jose Sharks",
    "away": "Vegas Golden Knights",
    "p": 0.4055,
-   "odds": 2.14
+   "odds": 2.14,
+   "won": true
   }
  },
  "summary": {
@@ -3860,9 +3863,9 @@
    ]
   },
   "hockey": {
-   "n": 74,
-   "brier": 0.2486,
-   "fav": 0.568,
+   "n": 77,
+   "brier": 0.2489,
+   "fav": 0.558,
    "bins": [
     {
      "p": 0.313,
@@ -3870,14 +3873,14 @@
      "n": 4
     },
     {
-     "p": 0.505,
-     "f": 0.548,
-     "n": 42
+     "p": 0.502,
+     "f": 0.568,
+     "n": 44
     },
     {
-     "p": 0.66,
-     "f": 0.607,
-     "n": 28
+     "p": 0.659,
+     "f": 0.621,
+     "n": 29
     }
    ]
   },
@@ -3909,5 +3912,5 @@
    ]
   }
  },
- "updated": "2026-12-27T05:31:06.360121+00:00"
+ "updated": "2026-12-27T05:45:50.809051+00:00"
 }

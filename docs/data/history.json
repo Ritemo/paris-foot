@@ -66,7 +66,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-28T06:31:09.590366+00:00"
+   "proposed_at": "2026-12-28T06:31:09.590366+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-29|nhl-9bd3d6ead60b2da1986273290a6a5975:1|nhl-ddda2bd7af9441513bebe7d0814792ea:1",
@@ -220,6 +221,56 @@
    "stake": 3,
    "status": "en attente",
    "proposed_at": "2026-12-28T15:31:05.113687+00:00"
+  },
+  {
+   "id": "2026-12-29|nba-401910207:1|nba-401910210:1",
+   "day": "2026-12-29",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910210",
+     "league": "NBA",
+     "kickoff": "2026-12-29T03:30:00Z",
+     "home": "Denver Nuggets",
+     "away": "Minnesota Timberwolves",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401784/den-nuggets-vs-min-twolves",
+     "market": "1",
+     "label": "Victoire Denver Nuggets (Face à face - Match)",
+     "odds": 1.44,
+     "src": "unibet",
+     "p": 0.6568,
+     "ev": -0.0542
+    },
+    {
+     "match_id": "nba-401910207",
+     "league": "NBA",
+     "kickoff": "2026-12-29T00:30:00Z",
+     "home": "Toronto Raptors",
+     "away": "New Orleans Pelicans",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401781/tor-raptors-vs-no-pelicans",
+     "market": "1",
+     "label": "Victoire Toronto Raptors (Face à face - Match)",
+     "odds": 1.48,
+     "src": "unibet",
+     "p": 0.5986,
+     "ev": -0.114
+    }
+   ],
+   "odds": 2.13,
+   "p": 0.3932,
+   "cost": 0.162,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-28T18:31:20.884304+00:00"
   },
   {
    "id": "2026-12-28|nba-401910197:1|nba-401910199:1|nba-401910202:1",
@@ -27319,5 +27370,5 @@
   "bilan_mise_suggeree": -126.53,
   "mise_suggeree_totale": 537
  },
- "updated": "2026-12-28T15:31:05.113687+00:00"
+ "updated": "2026-12-28T18:31:20.884304+00:00"
 }

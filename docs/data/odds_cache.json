@@ -15,23 +15,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-29T06:30:15Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Brighton and Hove Albion",
-        "price": 2.2,
-        "link": null
-       },
-       {
         "name": "Tottenham Hotspur",
-        "price": 3.1,
-        "link": null
+        "price": 3.25
        },
        {
         "name": "Draw",
-        "price": 3.35,
-        "link": null
+        "price": 3.5
+       },
+       {
+        "name": "Brighton and Hove Albion",
+        "price": 2.15
        }
       ]
      }
@@ -197,7 +192,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-29T06:31:04.806135+00:00",
+  "fetched_at": "2026-12-29T13:51:05.699226+00:00",
   "full_at": "2026-12-29T06:31:04.806135+00:00"
  },
  "11f8dde7b5944d106be79aee8c88f4db": {
@@ -216,23 +211,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-29T06:30:15Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Hull City",
-        "price": 4.2,
-        "link": null
-       },
-       {
-        "name": "Leeds United",
-        "price": 1.77,
-        "link": null
+        "price": 4.1
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Leeds United",
+        "price": 1.8
        }
       ]
      }
@@ -398,7 +388,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-29T06:31:04.806135+00:00",
+  "fetched_at": "2026-12-29T13:51:05.699226+00:00",
   "full_at": "2026-12-29T06:31:04.806135+00:00"
  },
  "bcbe960e6a5b39536305f784e72be6c9": {
@@ -417,23 +407,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-29T06:30:15Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Everton",
-        "price": 5.0,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 1.58,
-        "link": null
+        "price": 5.2
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.4
+       },
+       {
+        "name": "Manchester City",
+        "price": 1.57
        }
       ]
      }
@@ -599,7 +584,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-29T06:31:04.806135+00:00",
+  "fetched_at": "2026-12-29T13:51:05.699226+00:00",
   "full_at": "2026-12-29T06:31:04.806135+00:00"
  },
  "dd26c58d8d16d61459d2f466db206ed5": {
@@ -618,23 +603,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-29T06:30:15Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Arsenal",
-        "price": 1.44,
-        "link": null
-       },
-       {
         "name": "Fulham",
-        "price": 5.8,
-        "link": null
+        "price": 6.0
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.4
+       },
+       {
+        "name": "Arsenal",
+        "price": 1.46
        }
       ]
      }
@@ -800,7 +780,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-29T06:31:04.806135+00:00",
+  "fetched_at": "2026-12-29T13:51:05.699226+00:00",
   "full_at": "2026-12-29T06:31:04.806135+00:00"
  },
  "614e16c3fea8e90c03ccb61f5f66eea7": {
@@ -1824,23 +1804,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-29T06:30:15Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Chelsea",
-        "price": 1.55,
-        "link": null
-       },
-       {
         "name": "Ipswich Town",
-        "price": 4.5,
-        "link": null
+        "price": 4.4
        },
        {
         "name": "Draw",
-        "price": 4.3,
-        "link": null
+        "price": 4.2
+       },
+       {
+        "name": "Chelsea",
+        "price": 1.57
        }
       ]
      }
@@ -2006,7 +1981,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-29T06:31:04.806135+00:00",
+  "fetched_at": "2026-12-29T13:51:05.699226+00:00",
   "full_at": "2026-12-29T06:31:04.806135+00:00"
  },
  "13207f9928ae7f8b9c7649a7cd22d9db": {

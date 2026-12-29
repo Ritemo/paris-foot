@@ -1,7 +1,7 @@
 {
  "credits_remaining": 234,
- "credits_used_last_run": 4,
- "last_run": "2026-12-29T06:31:04.806135+00:00",
+ "credits_used_last_run": 0,
+ "last_run": "2026-12-29T13:51:05.699226+00:00",
  "frozen_days": [
   "2026-12-25",
   "2026-12-26",
@@ -20,7 +20,7 @@
   "Coupe de France"
  ],
  "last_results_run": "2026-12-29T06:15:58.281280+00:00",
- "last_odds_run": "2026-12-29T06:31:04.806135+00:00",
+ "last_odds_run": "2026-12-29T13:51:05.699226+00:00",
  "played": {},
  "kick_sent": {
   "5f1e91629baa58dae637cf7083427401": "2026-12-13T16:31:01.718118+00:00",
@@ -36,7 +36,7 @@
  "closing_backfill": "2026-12-29",
  "oddspapi": {
   "month": "2026-12",
-  "used": 42
+  "used": 43
  },
  "names_checked": "2026-12-29",
  "pm_day": "2026-12-28",

@@ -98,7 +98,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-29T06:31:04.806135+00:00"
+   "proposed_at": "2026-12-29T06:31:04.806135+00:00",
+   "replaced": true
   },
   {
    "id": "2026-12-30|nhl-3082078e6a56568eb27e7a87b641c9da:1|nhl-9f1c73bed52bcba35c3f83212e78f3e5:2",
@@ -202,6 +203,56 @@
    "stake": 3,
    "status": "en attente",
    "proposed_at": "2026-12-29T15:31:19.436003+00:00"
+  },
+  {
+   "id": "2026-12-30|nba-401910214:2|nba-401910218:2",
+   "day": "2026-12-30",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910218",
+     "league": "NBA",
+     "kickoff": "2026-12-30T03:00:00Z",
+     "home": "Sacramento Kings",
+     "away": "Philadelphia 76ers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401793/sac-kings-vs-phi-76ers",
+     "market": "2",
+     "label": "Victoire Philadelphia 76ers (Face à face - Match)",
+     "odds": 1.25,
+     "src": "unibet",
+     "p": 0.7479,
+     "ev": -0.0651
+    },
+    {
+     "match_id": "nba-401910214",
+     "league": "NBA",
+     "kickoff": "2026-12-30T01:00:00Z",
+     "home": "Dallas Mavericks",
+     "away": "Miami Heat",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3401789/dal-mavericks-vs-mia-heat",
+     "market": "2",
+     "label": "Victoire Miami Heat (Face à face - Match)",
+     "odds": 1.74,
+     "src": "unibet",
+     "p": 0.5273,
+     "ev": -0.0825
+    }
+   ],
+   "odds": 2.18,
+   "p": 0.3944,
+   "cost": 0.1422,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-29T18:31:09.292690+00:00"
   },
   {
    "id": "2026-12-29|nba-401910207:1|nba-401910208:1|nba-401910209:1",
@@ -27699,5 +27750,5 @@
   "bilan_mise_suggeree": -126.05,
   "mise_suggeree_totale": 543
  },
- "updated": "2026-12-29T15:31:19.436003+00:00"
+ "updated": "2026-12-29T18:31:09.292690+00:00"
 }

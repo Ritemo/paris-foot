@@ -148,7 +148,60 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2026-12-29T06:31:04.806135+00:00"
+   "proposed_at": "2026-12-29T06:31:04.806135+00:00",
+   "replaced": true
+  },
+  {
+   "id": "2026-12-30|3a22512dccf13c475e6592e80fc898e3:1N|dd26c58d8d16d61459d2f466db206ed5:2",
+   "day": "2026-12-30",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "dd26c58d8d16d61459d2f466db206ed5",
+     "league": "Premier League",
+     "kickoff": "2026-12-30T19:30:00Z",
+     "home": "Fulham",
+     "away": "Arsenal",
+     "fd_home": "Fulham",
+     "fd_away": "Arsenal",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405262/fulham-vs-arsenal",
+     "market": "2",
+     "label": "Victoire Arsenal",
+     "odds": 1.46,
+     "src": "unibet",
+     "p": 0.6288,
+     "ev": -0.082
+    },
+    {
+     "match_id": "3a22512dccf13c475e6592e80fc898e3",
+     "league": "Premier League",
+     "kickoff": "2026-12-30T20:15:00Z",
+     "home": "Aston Villa",
+     "away": "Liverpool",
+     "fd_home": "Aston Villa",
+     "fd_away": "Liverpool",
+     "div": "E0",
+     "sport": "foot",
+     "link": "https://www.unibet.fr/paris-football/angleterre/premier-league/3405258/aston-villa-vs-liverpool",
+     "market": "1N",
+     "label": "Aston Villa ou nul",
+     "odds": 1.5,
+     "src": "estimee",
+     "p": 0.6104,
+     "ev": -0.0844,
+     "raw_odds": 1.52,
+     "adj": 0.984
+    }
+   ],
+   "odds": 2.19,
+   "p": 0.3838,
+   "cost": 0.1595,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2026-12-29T15:31:19.436003+00:00"
   },
   {
    "id": "2026-12-29|nba-401910207:1|nba-401910208:1|nba-401910209:1",
@@ -27646,5 +27699,5 @@
   "bilan_mise_suggeree": -126.05,
   "mise_suggeree_totale": 543
  },
- "updated": "2026-12-29T13:51:05.699226+00:00"
+ "updated": "2026-12-29T15:31:19.436003+00:00"
 }

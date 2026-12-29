@@ -152,7 +152,9 @@
      "odds": 1.38,
      "src": "estimee",
      "p": 0.6807,
-     "ev": -0.0606
+     "ev": -0.0606,
+     "score": "2-3",
+     "won": true
     },
     {
      "match_id": "nhl-ef02c612fcf65755e297bc367ff2f1d4",
@@ -27387,5 +27389,5 @@
   "bilan_mise_suggeree": -123.05,
   "mise_suggeree_totale": 540
  },
- "updated": "2026-12-29T04:31:09.550236+00:00"
+ "updated": "2026-12-29T05:15:54.151044+00:00"
 }

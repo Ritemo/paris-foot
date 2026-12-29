@@ -228,7 +228,9 @@
      "odds": 1.43,
      "src": "estimee",
      "p": 0.6538,
-     "ev": -0.065
+     "ev": -0.065,
+     "score": "6-2",
+     "won": true
     },
     {
      "match_id": "nhl-ddda2bd7af9441513bebe7d0814792ea",

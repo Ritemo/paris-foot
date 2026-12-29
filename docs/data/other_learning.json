@@ -4041,7 +4041,8 @@
    "home": "Carolina Hurricanes",
    "away": "Tampa Bay Lightning",
    "p": 0.6538,
-   "odds": 1.43
+   "odds": 1.43,
+   "won": true
   },
   "nhl-ddda2bd7af9441513bebe7d0814792ea": {
    "sport": "hockey",
@@ -4059,7 +4060,8 @@
    "home": "Winnipeg Jets",
    "away": "San Jose Sharks",
    "p": 0.5658,
-   "odds": 1.62
+   "odds": 1.62,
+   "won": false
   },
   "nhl-2351c7f3eb58e0c620551c74f201849a": {
    "sport": "hockey",
@@ -4105,9 +4107,9 @@
    ]
   },
   "hockey": {
-   "n": 81,
-   "brier": 0.2514,
-   "fav": 0.543,
+   "n": 83,
+   "brier": 0.2506,
+   "fav": 0.542,
    "bins": [
     {
      "p": 0.328,
@@ -4115,14 +4117,14 @@
      "n": 5
     },
     {
-     "p": 0.503,
-     "f": 0.574,
-     "n": 47
+     "p": 0.504,
+     "f": 0.562,
+     "n": 48
     },
     {
      "p": 0.659,
-     "f": 0.621,
-     "n": 29
+     "f": 0.633,
+     "n": 30
     }
    ]
   },
@@ -4154,5 +4156,5 @@
    ]
   }
  },
- "updated": "2026-12-29T02:31:16.875334+00:00"
+ "updated": "2026-12-29T02:45:53.028204+00:00"
 }

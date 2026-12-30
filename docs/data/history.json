@@ -76,7 +76,9 @@
      "odds": 1.68,
      "src": "unibet",
      "p": 0.5598,
-     "ev": -0.0595
+     "ev": -0.0595,
+     "score": "131-113",
+     "won": false
     },
     {
      "match_id": "nba-401910218",
@@ -104,9 +106,10 @@
    "cost": 0.1321,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "perdu",
    "proposed_at": "2026-12-29T06:31:04.806135+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-30T06:15:54.676834+00:00"
   },
   {
    "id": "2026-12-30|nhl-3082078e6a56568eb27e7a87b641c9da:1|nhl-9f1c73bed52bcba35c3f83212e78f3e5:2",
@@ -27782,5 +27785,5 @@
   "bilan_mise_suggeree": -133.48,
   "mise_suggeree_totale": 557
  },
- "updated": "2026-12-30T05:31:11.883444+00:00"
+ "updated": "2026-12-30T06:15:54.676834+00:00"
 }

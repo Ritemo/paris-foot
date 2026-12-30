@@ -356,7 +356,9 @@
      "odds": 1.46,
      "src": "unibet",
      "p": 0.6288,
-     "ev": -0.082
+     "ev": -0.082,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "3a22512dccf13c475e6592e80fc898e3",
@@ -463,7 +465,9 @@
      "odds": 1.54,
      "src": "unibet",
      "p": 0.5919,
-     "ev": -0.0885
+     "ev": -0.0885,
+     "score": "2-0",
+     "won": true
     },
     {
      "match_id": "3a22512dccf13c475e6592e80fc898e3",
@@ -515,7 +519,9 @@
      "odds": 1.69,
      "src": "unibet",
      "p": 0.5406,
-     "ev": -0.0864
+     "ev": -0.0864,
+     "score": "1-3",
+     "won": true
     },
     {
      "match_id": "dd26c58d8d16d61459d2f466db206ed5",
@@ -535,7 +541,9 @@
      "p": 0.7002,
      "ev": -0.0967,
      "raw_odds": 1.32,
-     "adj": 0.977
+     "adj": 0.977,
+     "score": "1-2",
+     "won": true
     }
    ],
    "odds": 2.18,
@@ -543,8 +551,9 @@
    "cost": 0.1747,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2026-12-30T06:31:07.912545+00:00"
+   "status": "gagne",
+   "proposed_at": "2026-12-30T06:31:07.912545+00:00",
+   "settled_at": "2026-12-30T21:31:09.706806+00:00"
   },
   {
    "id": "2026-12-29|nba-401910207:1|nba-401910208:1|nba-401910209:1",
@@ -28030,13 +28039,13 @@
   }
  ],
  "bilan": {
-  "n": 212,
-  "gagnes": 71,
+  "n": 213,
+  "gagnes": 72,
   "x2": {
-   "n": 186,
-   "gagnes": 64,
+   "n": 187,
+   "gagnes": 65,
    "reussite_annoncee": 0.362,
-   "bilan": -111.46
+   "bilan": -107.92
   },
   "x3": {
    "n": 26,
@@ -28050,12 +28059,12 @@
    "reussite_annoncee": 0.034,
    "bilan": -21
   },
-  "reussite_reelle": 0.335,
-  "reussite_annoncee": 0.357,
-  "bilan_2eur": -89.04,
-  "mise_2eur": 424,
-  "bilan_mise_suggeree": -133.48,
-  "mise_suggeree_totale": 557
+  "reussite_reelle": 0.338,
+  "reussite_annoncee": 0.358,
+  "bilan_2eur": -86.68,
+  "mise_2eur": 426,
+  "bilan_mise_suggeree": -129.94,
+  "mise_suggeree_totale": 560
  },
- "updated": "2026-12-30T18:31:04.891493+00:00"
+ "updated": "2026-12-30T21:31:09.706806+00:00"
 }

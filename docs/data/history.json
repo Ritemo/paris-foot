@@ -127,7 +127,9 @@
      "odds": 1.44,
      "src": "estimee",
      "p": 0.6477,
-     "ev": -0.0674
+     "ev": -0.0674,
+     "score": "5-3",
+     "won": true
     },
     {
      "match_id": "nhl-9f1c73bed52bcba35c3f83212e78f3e5",
@@ -155,9 +157,10 @@
    "cost": 0.1374,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
+   "status": "gagne",
    "proposed_at": "2026-12-29T06:31:04.806135+00:00",
-   "replaced": true
+   "replaced": true,
+   "settled_at": "2026-12-30T04:45:46.877854+00:00"
   },
   {
    "id": "2026-12-30|3a22512dccf13c475e6592e80fc898e3:1N|dd26c58d8d16d61459d2f466db206ed5:2",
@@ -27775,5 +27778,5 @@
   "bilan_mise_suggeree": -133.48,
   "mise_suggeree_totale": 557
  },
- "updated": "2026-12-30T04:01:14.151291+00:00"
+ "updated": "2026-12-30T04:45:46.877854+00:00"
 }

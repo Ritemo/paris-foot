@@ -4200,7 +4200,8 @@
    "home": "New York Rangers",
    "away": "Detroit Red Wings",
    "p": 0.5801,
-   "odds": 1.58
+   "odds": 1.58,
+   "won": true
   },
   "nhl-7403b7533f0b37572dcc9e58e54b7bff": {
    "sport": "hockey",
@@ -4209,7 +4210,8 @@
    "home": "Tampa Bay Lightning",
    "away": "Nashville Predators",
    "p": 0.5817,
-   "odds": 1.58
+   "odds": 1.58,
+   "won": false
   },
   "nhl-cf3589e758deb68e44f918cd909db615": {
    "sport": "hockey",
@@ -4300,9 +4302,9 @@
    ]
   },
   "hockey": {
-   "n": 89,
-   "brier": 0.2471,
-   "fav": 0.551,
+   "n": 91,
+   "brier": 0.2473,
+   "fav": 0.549,
    "bins": [
     {
      "p": 0.329,
@@ -4310,9 +4312,9 @@
      "n": 7
     },
     {
-     "p": 0.508,
-     "f": 0.549,
-     "n": 51
+     "p": 0.511,
+     "f": 0.547,
+     "n": 53
     },
     {
      "p": 0.657,
@@ -4349,5 +4351,5 @@
    ]
   }
  },
- "updated": "2026-12-30T02:45:55.556698+00:00"
+ "updated": "2026-12-30T03:01:17.543739+00:00"
 }

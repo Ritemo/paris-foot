@@ -59,7 +59,9 @@
      "odds": 1.3,
      "src": "unibet",
      "p": 0.7159,
-     "ev": -0.0693
+     "ev": -0.0693,
+     "score": "113-100",
+     "won": true
     }
    ],
    "odds": 2.13,
@@ -141,7 +143,9 @@
      "odds": 1.53,
      "src": "estimee",
      "p": 0.6049,
-     "ev": -0.0745
+     "ev": -0.0745,
+     "score": "4-3",
+     "won": true
     },
     {
      "match_id": "nhl-52c5f49ae1d74d56519ccc29c09e94ce",
@@ -28074,5 +28078,5 @@
   "bilan_mise_suggeree": -129.01,
   "mise_suggeree_totale": 566
  },
- "updated": "2026-12-31T02:45:52.411077+00:00"
+ "updated": "2026-12-31T03:15:56.932660+00:00"
 }

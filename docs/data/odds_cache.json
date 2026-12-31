@@ -45,23 +45,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Everton",
-        "price": 4.4,
-        "link": null
-       },
-       {
         "name": "Leeds United",
-        "price": 1.78,
-        "link": null
+        "price": 1.76
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Everton",
+        "price": 4.3
        }
       ]
      }
@@ -197,7 +192,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "463e4b62d1ce56e5db8c960ad4543782": {
@@ -246,23 +241,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Brighton and Hove Albion",
-        "price": 1.78,
-        "link": null
-       },
-       {
-        "name": "Manchester United",
-        "price": 3.8,
-        "link": null
+        "price": 1.77
        },
        {
         "name": "Draw",
-        "price": 3.9,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Manchester United",
+        "price": 3.8
        }
       ]
      }
@@ -398,7 +388,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "b8a1f873d3951ef7d81eac51e422e5e3": {
@@ -447,23 +437,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Arsenal",
-        "price": 1.14,
-        "link": null
-       },
-       {
-        "name": "Ipswich Town",
-        "price": 14.0,
-        "link": null
+        "price": 1.15
        },
        {
         "name": "Draw",
-        "price": 7.4,
-        "link": null
+        "price": 8.0
+       },
+       {
+        "name": "Ipswich Town",
+        "price": 14.0
        }
       ]
      }
@@ -599,7 +584,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "65fb374c9824e5fc73c075002d5bf2d9": {
@@ -648,23 +633,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Brentford",
-        "price": 1.57,
-        "link": null
-       },
-       {
-        "name": "Crystal Palace",
-        "price": 4.8,
-        "link": null
+        "price": 1.56
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.1
+       },
+       {
+        "name": "Crystal Palace",
+        "price": 4.8
        }
       ]
      }
@@ -800,7 +780,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "0adfaae378e6b3c226a470a9b771409e": {
@@ -849,23 +829,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Coventry City",
-        "price": 9.5,
-        "link": null
-       },
-       {
         "name": "Liverpool",
-        "price": 1.23,
-        "link": null
+        "price": 1.23
        },
        {
         "name": "Draw",
-        "price": 6.2,
-        "link": null
+        "price": 6.4
+       },
+       {
+        "name": "Coventry City",
+        "price": 9.5
        }
       ]
      }
@@ -1001,7 +976,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "cada5c8a52a62c6c13d3afe23ca1b4c5": {
@@ -1050,23 +1025,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Fulham",
-        "price": 3.9,
-        "link": null
-       },
-       {
         "name": "Nottingham Forest",
-        "price": 1.84,
-        "link": null
+        "price": 1.84
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Fulham",
+        "price": 3.9
        }
       ]
      }
@@ -1202,7 +1172,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "ffc65ae8ead9100f9beb4b2f1733b70f": {
@@ -1221,23 +1191,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Hull City",
-        "price": 3.7,
-        "link": null
-       },
-       {
         "name": "Sunderland",
-        "price": 1.96,
-        "link": null
+        "price": 1.95
        },
        {
         "name": "Draw",
-        "price": 3.2,
-        "link": null
+        "price": 3.2
+       },
+       {
+        "name": "Hull City",
+        "price": 3.8
        }
       ]
      }
@@ -1403,7 +1368,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "abc1f8407d11fdad443f46c5e26ae3ed": {
@@ -1452,23 +1417,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Aston Villa",
-        "price": 2.75,
-        "link": null
-       },
-       {
         "name": "Bournemouth",
-        "price": 2.2,
-        "link": null
+        "price": 2.25
        },
        {
         "name": "Draw",
-        "price": 3.5,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Aston Villa",
+        "price": 2.75
        }
       ]
      }
@@ -1604,7 +1564,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "6776264263d5e568f589adf3611aea7b": {
@@ -1653,23 +1613,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Chelsea",
-        "price": 1.69,
-        "link": null
-       },
-       {
-        "name": "Newcastle United",
-        "price": 4.0,
-        "link": null
+        "price": 1.69
        },
        {
         "name": "Draw",
-        "price": 3.9,
-        "link": null
+        "price": 3.9
+       },
+       {
+        "name": "Newcastle United",
+        "price": 4.0
        }
       ]
      }
@@ -1805,7 +1760,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "71ae98755d91051c7f0644ef3f811520": {
@@ -1854,23 +1809,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Manchester City",
-        "price": 1.64,
-        "link": null
-       },
-       {
-        "name": "Tottenham Hotspur",
-        "price": 4.5,
-        "link": null
+        "price": 1.64
        },
        {
         "name": "Draw",
-        "price": 4.0,
-        "link": null
+        "price": 4.0
+       },
+       {
+        "name": "Tottenham Hotspur",
+        "price": 4.6
        }
       ]
      }
@@ -2006,7 +1956,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "c2b760b9a197194db1ae104034a63e8f": {
@@ -2055,23 +2005,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Arsenal",
-        "price": 1.48,
-        "link": null
-       },
-       {
-        "name": "Brentford",
-        "price": 5.1,
-        "link": null
+        "price": 1.48
        },
        {
         "name": "Draw",
-        "price": 4.1,
-        "link": null
+        "price": 4.1
+       },
+       {
+        "name": "Brentford",
+        "price": 5.1
        }
       ]
      }
@@ -2158,7 +2103,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "288275191e73a3da4fd9b53a3f0275d8": {
@@ -2207,23 +2152,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Aston Villa",
-        "price": 2.25,
-        "link": null
-       },
-       {
         "name": "Everton",
-        "price": 2.7,
-        "link": null
+        "price": 2.7
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Aston Villa",
+        "price": 2.25
        }
       ]
      }
@@ -2310,7 +2250,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "5c4b83fbb411571b645096c98ebeffb2": {
@@ -2329,23 +2269,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Bournemouth",
-        "price": 4.3,
-        "link": null
-       },
-       {
         "name": "Brighton and Hove Albion",
-        "price": 1.63,
-        "link": null
+        "price": 1.63
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Bournemouth",
+        "price": 4.3
        }
       ]
      }
@@ -2462,7 +2397,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "75c97460d6ed0fafc38f640b2cee35ff": {
@@ -2481,23 +2416,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Hull City",
-        "price": 5.3,
-        "link": null
-       },
-       {
         "name": "Nottingham Forest",
-        "price": 1.51,
-        "link": null
+        "price": 1.51
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Hull City",
+        "price": 5.3
        }
       ]
      }
@@ -2614,7 +2544,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "33c6284a1177c7cbc60698777868259e": {
@@ -2663,23 +2593,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Liverpool",
-        "price": 1.61,
-        "link": null
-       },
-       {
         "name": "Sunderland",
-        "price": 4.5,
-        "link": null
+        "price": 4.6
        },
        {
         "name": "Draw",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
+       },
+       {
+        "name": "Liverpool",
+        "price": 1.59
        }
       ]
      }
@@ -2766,7 +2691,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "30d689f0caf857d602baf1e665ce1163": {
@@ -2815,23 +2740,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Chelsea",
-        "price": 1.7,
-        "link": null
-       },
-       {
         "name": "Crystal Palace",
-        "price": 3.8,
-        "link": null
+        "price": 3.8
        },
        {
         "name": "Draw",
-        "price": 3.7,
-        "link": null
+        "price": 3.7
+       },
+       {
+        "name": "Chelsea",
+        "price": 1.7
        }
       ]
      }
@@ -2918,7 +2838,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "b26692ad46335f7642e4b2f472207ab9": {
@@ -2967,23 +2887,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
-        "name": "Coventry City",
-        "price": 3.1,
-        "link": null
-       },
-       {
         "name": "Ipswich Town",
-        "price": 2.0,
-        "link": null
+        "price": 2.0
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Coventry City",
+        "price": 3.1
        }
       ]
      }
@@ -3070,7 +2985,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "5ea1a696daf105b2a55068a330054ce8": {
@@ -3119,23 +3034,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Fulham",
-        "price": 3.3,
-        "link": null
-       },
-       {
-        "name": "Tottenham Hotspur",
-        "price": 1.93,
-        "link": null
+        "price": 3.3
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Tottenham Hotspur",
+        "price": 1.94
        }
       ]
      }
@@ -3222,7 +3132,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "81ef702a63079e4c43f7d5946bc4efb7": {
@@ -3271,23 +3181,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Leeds United",
-        "price": 3.2,
-        "link": null
-       },
-       {
-        "name": "Manchester City",
-        "price": 1.95,
-        "link": null
+        "price": 3.3
        },
        {
         "name": "Draw",
-        "price": 3.4,
-        "link": null
+        "price": 3.4
+       },
+       {
+        "name": "Manchester City",
+        "price": 1.92
        }
       ]
      }
@@ -3374,7 +3279,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "78e49eb1ce1717190332ff4e7c3292dd": {
@@ -3393,23 +3298,18 @@
     "markets": [
      {
       "key": "h2h",
-      "last_update": "2026-12-31T15:31:19Z",
-      "link": null,
       "outcomes": [
        {
         "name": "Manchester United",
-        "price": 1.9,
-        "link": null
-       },
-       {
-        "name": "Newcastle United",
-        "price": 3.2,
-        "link": null
+        "price": 1.9
        },
        {
         "name": "Draw",
-        "price": 3.6,
-        "link": null
+        "price": 3.6
+       },
+       {
+        "name": "Newcastle United",
+        "price": 3.1
        }
       ]
      }
@@ -3526,7 +3426,7 @@
    }
   ],
   "sport": "soccer_epl",
-  "fetched_at": "2026-12-31T15:31:34.028213+00:00",
+  "fetched_at": "2026-12-31T18:31:05.129999+00:00",
   "full_at": "2026-12-31T15:31:34.028213+00:00"
  },
  "ff08e916069f446df13d7d0f27d89022": {

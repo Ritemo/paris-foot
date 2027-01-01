@@ -210,7 +210,9 @@
      "odds": 1.62,
      "src": "estimee",
      "p": 0.5658,
-     "ev": -0.0834
+     "ev": -0.0834,
+     "score": "3-1",
+     "won": false
     }
    ],
    "odds": 2.56,
@@ -263,7 +265,9 @@
      "odds": 1.78,
      "src": "estimee",
      "p": 0.5071,
-     "ev": -0.0973
+     "ev": -0.0973,
+     "score": "1-2",
+     "won": false
     }
    ],
    "odds": 3.04,
@@ -296,7 +300,9 @@
      "odds": 1.82,
      "src": "estimee",
      "p": 0.4929,
-     "ev": -0.103
+     "ev": -0.103,
+     "score": "1-2",
+     "won": true
     },
     {
      "match_id": "nhl-f40f7bd395573df6789eb2a286f9ea4f",
@@ -324,8 +330,9 @@
    "cost": 0.1992,
    "stars": 1,
    "stake": 1,
-   "status": "en attente",
-   "proposed_at": "2027-01-01T06:31:08.449503+00:00"
+   "status": "gagne",
+   "proposed_at": "2027-01-01T06:31:08.449503+00:00",
+   "settled_at": "2027-01-01T23:45:48.335673+00:00"
   },
   {
    "id": "2027-01-02|548e3a827dcbe0ca258fc8b87c6cf651:1|8f6ffa84b862696e58ac925c172d29dc:1",

@@ -4540,7 +4540,8 @@
    "home": "Anaheim Ducks",
    "away": "New Jersey Devils",
    "p": 0.4342,
-   "odds": 2.03
+   "odds": 2.03,
+   "won": true
   },
   "nhl-641e60c8f48f57a221fc315cb5330534": {
    "sport": "hockey",
@@ -4549,7 +4550,8 @@
    "home": "San Jose Sharks",
    "away": "Philadelphia Flyers",
    "p": 0.5071,
-   "odds": 1.78
+   "odds": 1.78,
+   "won": false
   },
   "nhl-ea45dd769f60f2e0e0770554f0f1d3fe": {
    "sport": "hockey",
@@ -4595,9 +4597,9 @@
    ]
   },
   "hockey": {
-   "n": 102,
-   "brier": 0.245,
-   "fav": 0.549,
+   "n": 104,
+   "brier": 0.2458,
+   "fav": 0.538,
    "bins": [
     {
      "p": 0.335,
@@ -4605,9 +4607,9 @@
      "n": 8
     },
     {
-     "p": 0.506,
-     "f": 0.557,
-     "n": 61
+     "p": 0.505,
+     "f": 0.556,
+     "n": 63
     },
     {
      "p": 0.655,
@@ -4644,5 +4646,5 @@
    ]
   }
  },
- "updated": "2027-01-01T23:30:59.163077+00:00"
+ "updated": "2027-01-01T23:45:48.335673+00:00"
 }

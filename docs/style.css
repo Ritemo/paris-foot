@@ -728,3 +728,11 @@ body { overscroll-behavior-y: contain; font-variant-numeric: tabular-nums; }
 .comp-boost-btn { display: block; width: 100%; margin-top: 8px; padding: 8px 10px; border-radius: 10px; border: 1px dashed rgba(245,197,66,.6); background: rgba(245,197,66,.08); color: var(--jaune); font: 700 12.5px var(--texte); }
 .comp-boost { margin-top: 8px; padding: 8px 10px; border-radius: 10px; background: rgba(245,197,66,.12); font-size: 12.5px; line-height: 1.35; }
 .comp-boost b.pos { color: #7ee2a0; } .comp-boost b.neg { color: #ff8a8a; }
+
+/* remplaçant proposé après une cote vérifiée */
+.repl { position: fixed; left: 12px; right: 12px; bottom: calc(86px + env(safe-area-inset-bottom)); z-index: 60; background: #14261c; color: #fff; border: 1px solid rgba(245,197,66,.5);
+  border-radius: 14px; padding: 12px 14px; box-shadow: 0 8px 30px rgba(0,0,0,.45); font-size: 13.5px; line-height: 1.4; animation: repl-in 220ms cubic-bezier(.23,1,.32,1); }
+.repl p { margin: 0 0 8px; } .repl .row { display: flex; gap: 8px; justify-content: flex-end; }
+@keyframes repl-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+article.ticket.flash { box-shadow: 0 0 0 3px var(--jaune); transition: box-shadow .3s; }
+@media (prefers-reduced-motion: reduce) { .repl { animation: none; } }

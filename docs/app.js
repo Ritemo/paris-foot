@@ -266,6 +266,8 @@ function dayPicks(day, n = 3) {
   // le meilleur prix du jour (marge la plus faible), quel que soit ton style : toujours montré
   const best = pool.slice().sort((a, b) => combo(a).perLeg - combo(b).perLeg || b.p - a.p)[0];
   if (best) { BEST_PRICE.add(best.id); if (!out.includes(best)) out.push(best); }
+  const extra = new Set(LS.get("pf_extra_picks", []));   // remplaçants que tu as demandé à voir
+  for (const c of pool) if (extra.has(c.id) && !out.includes(c)) out.push(c);
   return out.sort((a, b) => ticketScore(b) - ticketScore(a));
 }
 const BEST_PRICE = new Set();
@@ -283,10 +285,32 @@ function rankHtml(r, verb = "") {
 /* --------------------------------------------------------------- tickets */
 // page du match sur unibet.fr (adresse fournie par The Odds API) : s'ouvre dans l'appli Unibet si elle est installée
 const okLink = (u) => /^https:\/\/www\.unibet\.fr\//.test(u || "");
-function unibetLink(l, c) {
+function unibetLink(l, c, i) {
   if (!okLink(l.link) || l.won !== undefined || (c && c.status !== "en attente") || new Date(l.kickoff) <= new Date()) return "";
-  return `<a class="tag ub-link" href="${esc(l.link)}" target="_blank" rel="noopener">Unibet ↗</a>`;
+  const d = c && i !== undefined ? ` data-ub-combo="${esc(c.id)}" data-ub-leg="${i}"` : "";
+  return `<a class="tag ub-link" href="${esc(l.link)}" target="_blank" rel="noopener"${d}>Unibet ↗</a>`;
 }
+// « vue il y a 10 min » : quand tu as vérifié cette cote sur Unibet
+function verifAge(t) {
+  if (!t) return "";
+  const m = Math.round((Date.now() - new Date(t).getTime()) / 6e4);
+  return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : `à ${hour(new Date(t).toISOString())}`;
+}
+
+/* Retour d'Unibet : tu touches « Unibet ↗ », tu regardes la cote, tu reviens dans l'appli : elle te demande aussitôt
+   la cote vue, pour cette sélection précise. */
+let UB_PENDING = null;
+document.addEventListener("click", (e) => {
+  const a = e.target.closest(".ub-link[data-ub-combo]");
+  if (a) UB_PENDING = { combo: a.dataset.ubCombo, leg: +a.dataset.ubLeg, t: Date.now() };
+}, true);
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible" || !UB_PENDING) return;
+  const p = UB_PENDING; UB_PENDING = null;
+  const dt = Date.now() - p.t;
+  if (dt < 1500 || dt > 20 * 6e4 || !findCombo(p.combo)) return;
+  setTimeout(() => editOdds(p.combo, p.leg, true), 250);
+});
 // heure de relevé des cotes (le 1N2 peut être plus récent que les cotes de buts)
 function oddsAge(m) {
   if (!m?.odds_at) return "";
@@ -306,12 +330,57 @@ function oddsFamily(m) {
 }
 function reportCorrection(c, i, v) {
   const l = c.legs[i];
-  if (!l || l.src === "unibet" || !(l.odds > 1) || Math.abs(v - l.odds) > l.odds * 0.5) return;   // écart énorme : sans doute une faute de frappe
+  if (!l || !(l.odds > 1) || Math.abs(v - l.odds) > l.odds * 0.5) return;   // écart énorme : sans doute une faute de frappe
   const done = LS.get("pf_reported", {}), key = `${l.match_id}|${l.market}`;
   if (done[key] === v) return;
   done[key] = v; LS.set("pf_reported", done);
-  const msg = { sport: sportOf(l), k: oddsFamily(l.market), src: l.src, est: l.raw_odds || l.odds, real: v };
+  // mid + mk : le robot garde ta cote vue sur Unibet pour cette sélection (prioritaire quelques heures)
+  const msg = { sport: sportOf(l), k: oddsFamily(l.market), src: l.src, est: l.raw_odds || l.odds, real: v, mid: l.match_id, mk: l.market };
   fetch(`https://ntfy.sh/${NTFY_TOPIC}-cotes`, { method: "POST", body: JSON.stringify(msg) }).catch(() => {});
+}
+/* Corriger une cote (case de cote ou retour d'Unibet). Si le ticket perd nettement en intérêt,
+   l'appli propose aussitôt le meilleur remplaçant du même jour, en gardant si possible les autres sélections. */
+async function editOdds(cid, i, fromUnibet = false) {
+  const c = findCombo(cid);
+  if (!c || !c.legs[i]) return;
+  const l = c.legs[i], before = noteOf(combo(c));
+  const v = await ask(fromUnibet ? "Cote vue sur Unibet ?" : "Cote Unibet", `${l.label}, ${l.home} contre ${l.away}`, legOdds(c, i), { clear: true });
+  const ov = overrides();
+  if (v === "clear") { if (ov[c.id]) delete ov[c.id][i]; setSelOdds(l, null); }
+  else if (v && v > 1) { ov[c.id] = ov[c.id] || {}; ov[c.id][i] = v; setSelOdds(l, v); reportCorrection(c, i, v); }
+  else return;
+  LS.set("pf_overrides", ov); syncBetOdds(c.id); renderAll();
+  if (v === "clear" || bets()[c.id]) return;
+  const after = noteOf(combo(c));
+  if (after <= before - 2) suggestReplacement(c, i, before, after);
+}
+function suggestReplacement(c, i, before, after) {
+  const bad = `${c.legs[i].match_id}|${c.legs[i].market}`, keep = new Set(c.legs.filter((_, j) => j !== i).map((l) => `${l.match_id}|${l.market}`));
+  const now = new Date().toISOString(), seen = new Set([c.id]);
+  const pool = [...(today?.combos || []), ...(today?.alts || [])].filter((x) => {
+    if (seen.has(x.id) || x.kind === "folie" || x.day !== c.day || x.status !== "en attente" || !x.legs.every((l) => l.kickoff > now)) return false;
+    seen.add(x.id);
+    return !x.legs.some((l) => `${l.match_id}|${l.market}` === bad) && (mixOn() || !x.mix);
+  });
+  const rank = (x) => x.legs.filter((l) => keep.has(`${l.match_id}|${l.market}`)).length * 100 + noteOf(combo(x));
+  const best = pool.filter((x) => noteOf(combo(x)) > after).sort((a, b) => rank(b) - rank(a))[0];
+  const box = document.createElement("div");
+  box.className = "repl";
+  box.innerHTML = `<p>Avec ta cote, ce ticket passe de <b>${before}/10</b> à <b>${after}/10</b>.</p>` + (best
+    ? `<p>Meilleur remplaçant (${noteOf(combo(best))}/10, cote ${fmt(combo(best).odds)}) : ${best.legs.map((l) => esc(l.label.replace(/\s*\(.*\)$/, ""))).join(" + ")}</p>
+       <div class="row"><button class="btn ghost" data-repl="no">Garder le mien</button><button class="btn" data-repl="go">Voir le remplaçant</button></div>`
+    : `<p>Pas de meilleur ticket ce jour-là pour l'instant.</p><div class="row"><button class="btn" data-repl="no">OK</button></div>`);
+  document.body.appendChild(box);
+  box.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-repl]");
+    if (!b) return;
+    box.remove();
+    if (b.dataset.repl === "go" && best) {
+      if (!dayPicks(best.day).some((x) => x.id === best.id)) { const p = LS.get("pf_extra_picks", []); p.push(best.id); LS.set("pf_extra_picks", p.slice(-10)); renderAll(); }
+      const el = document.querySelector(`article.ticket[data-cid="${CSS.escape(best.id)}"]`);
+      if (el) { el.scrollIntoView({ behavior: "smooth", block: "center" }); el.classList.add("flash"); setTimeout(() => el.classList.remove("flash"), 1600); }
+    }
+  });
 }
 // mise qui grimpe juste après des pertes : un rappel, jamais un blocage
 function stakeWarning(v) {
@@ -328,9 +397,9 @@ function legHtml(c, l, i) {
   const sameDay = isoDay(new Date(l.kickoff)) === c.day;   // la date est déjà dans le titre du jour : l'heure suffit
   return `<div class="leg">
     <div class="pick">${labelHtml(l.label, l)}<span class="vs"><span class="vt">${crest(l.home, "mini")}<span>${esc(l.home)}</span></span><i>-</i><span class="vt">${crest(l.away, "mini")}<span>${esc(l.away)}</span></span></span>
-      <div class="meta"><span>${esc(l.league)}</span><span>${sameDay ? hour(l.kickoff) : when(l.kickoff)}</span><span>${pct(l.p)}</span>${res}${unibetLink(l, c)}</div>${bets()[c.id] && l.won === undefined ? liveLegHtml(l) : ""}</div>
+      <div class="meta"><span>${esc(l.league)}</span><span>${sameDay ? hour(l.kickoff) : when(l.kickoff)}</span><span>${pct(l.p)}</span>${res}${unibetLink(l, c, i)}</div>${bets()[c.id] && l.won === undefined ? liveLegHtml(l) : ""}</div>
     <button class="odd ${esc(l.src)} ${ov ? "edited" : ""}" data-combo="${esc(c.id)}" data-leg="${i}" aria-label="Corriger la cote">
-      ${fmt(ov || l.odds)}<small>${ov ? "ta cote" : esc(SRC[l.src] || l.src) + (l.adj ? " ajustée" : "")}</small></button>
+      ${fmt(ov || l.odds)}<small>${ov ? `✓ vue ${verifAge(selOdds()[selKey(l)]?.t)}` : l.verified_at ? `✓ vue ${verifAge(l.verified_at)}` : esc(SRC[l.src] || l.src) + (l.adj ? " ajustée" : "")}</small></button>
   </div>`;
 }
 
@@ -371,7 +440,7 @@ function ticketHtml(c) {
   const priceTag = isBest ? `<span class="why best">Meilleur prix du jour</span>` : `<span class="why ${k.cheap ? "ok" : ""}">${k.cheap ? "Bon prix" : "Prix moyen"}</span>`;
   const styleTag = c.alt ? `<span class="why ok alt-tag">Pour ton style</span>` : `<span class="why ${k.mine ? "ok" : ""}">${k.mine ? "Ton style" : "Loin de ton style"}</span>`;
   const tags = folie ? "" : `<div class="b-tags">${priceTag}${styleTag}${nVerif ? `<span class="verif" title="Cote PMU ou estimée : vérifie-la sur Unibet avant de jouer">${nVerif} cote${nVerif > 1 ? "s" : ""} à vérifier</span>` : ""}</div>`;
-  return `<article class="ticket ${c.status} ${folie ? "folie" : ""} ${c.kind === "perso" ? "perso" : ""} ${b ? "is-played" : ""} ${c.mix ? "mixed" : ""}">
+  return `<article data-cid="${esc(c.id)}" class="ticket ${c.status} ${folie ? "folie" : ""} ${c.kind === "perso" ? "perso" : ""} ${b ? "is-played" : ""} ${c.mix ? "mixed" : ""}">
     <div class="board">
       <div class="b-main">${head}
         <div class="score">
@@ -1042,14 +1111,7 @@ function toast(msg, ms = 3500) {
 
 document.addEventListener("click", async (e) => {
   const odd = e.target.closest(".odd");
-  if (odd) {
-    const c = findCombo(odd.dataset.combo), i = +odd.dataset.leg;
-    const v = await ask("Cote Unibet", `${c.legs[i].label}, ${c.legs[i].home} contre ${c.legs[i].away}`, legOdds(c, i), { clear: true });
-    const ov = overrides();
-    if (v === "clear") { if (ov[c.id]) delete ov[c.id][i]; setSelOdds(c.legs[i], null); }
-    else if (v && v > 1) { ov[c.id] = ov[c.id] || {}; ov[c.id][i] = v; setSelOdds(c.legs[i], v); reportCorrection(c, i, v); }
-    LS.set("pf_overrides", ov); syncBetOdds(c.id); renderAll(); return;
-  }
+  if (odd) { editOdds(odd.dataset.combo, +odd.dataset.leg); return; }
   const bt = e.target.closest("[data-bet]");
   if (bt) {
     const c = findCombo(bt.dataset.bet), all = bets();

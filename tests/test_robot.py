@@ -817,5 +817,26 @@ class TestCoherence(unittest.TestCase):
         self.assertAlmostEqual(m[0]["sel"][0]["p"] + m[0]["sel"][1]["p"], 1, places=3)
 
 
+class TestCotesVerifiees(unittest.TestCase):
+    def test_cote_vue_prioritaire(self):
+        import tempfile
+        old = run.DATA
+        run.DATA = tempfile.mkdtemp()
+        now = run.NOW.timestamp()
+        run.save("corrections.json", {"items": [], "adj": {}, "verified": {
+            "m1|1": {"v": 1.55, "t": now - 3600}, "m1|2": {"v": 2.9, "t": now - 20 * 3600}}})
+        ms = [{"id": "m1", "sel": [{"market": "1", "odds": 1.62, "src": "estimee", "p": 0.6, "ev": -0.03},
+                                   {"market": "2", "odds": 2.5, "src": "estimee", "p": 0.35, "ev": -0.12}]}]
+        try:
+            n = run.apply_verified(ms)
+        finally:
+            run.DATA = old
+        self.assertEqual(n, 1)
+        s = {x["market"]: x for x in ms[0]["sel"]}
+        self.assertEqual((s["1"]["odds"], s["1"]["src"]), (1.55, "unibet"))
+        self.assertIn("verified_at", s["1"])
+        self.assertEqual(s["2"]["odds"], 2.5)        # vue il y a 20 h : trop vieille
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=1)

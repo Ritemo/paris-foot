@@ -110,6 +110,11 @@ Note sur 10 (compteur, depuis le 26/11) : chaque ticket a un petit compteur à 1
 
 Coupe de France (depuis le 18/12) : 1N2 Unibet et buts PMU via The Odds API (environ 2 crédits par relevé, seulement les jours où il y a des matchs), direct et résultats via ESPN. Pas d'historique football-data ni d'OddsPapi : chances tirées du marché seul, comme pour les coupes d'Europe. Unibet règle le 1N2 et les buts à la 90e minute : pour un match de coupe allé en prolongation, le robot reprend le score à la 90e (détail des buts ESPN) ; s'il ne l'a pas, il sait seulement que c'était un nul à la 90e et règle le 1N2 avec. En Coupe de France, les tirs au but suivent directement les 90 minutes (sauf en finale).
 
+Boucle Unibet (depuis le 1er janvier) :
+- Retour automatique : quand tu touches « Unibet ↗ » sur une sélection puis reviens dans l'appli (dans les 20 minutes), elle te demande aussitôt « Cote vue sur Unibet ? » pour cette sélection.
+- Remplaçant : si la cote vue fait perdre au moins 2 points de note au ticket, l'appli propose le meilleur ticket du même jour, en gardant autant que possible les autres sélections ; « Voir le remplaçant » l'affiche et le met en évidence.
+- Cotes vérifiées : chaque cote vue part au robot (ntfy, sujet -cotes, avec le match et le marché). Pendant 8 heures, elle remplace la cote du robot pour cette sélection, y compris aux actualisations de 16h30 et 19h30 (docs/data/corrections.json, rubrique verified). La case de cote affiche « ✓ vue il y a 10 min ».
+
 Améliorations du 25/12 :
 - Cote boostée : dans l'onglet Matchs, compose le même pari que le boost d'Unibet, puis touche « Cote boostée par Unibet ? » et tape la cote. L'appli compare avec la vraie chance du marché (coût = 1 - chance x cote boostée) : « Bonne affaire » si le pari rapporte en moyenne, « Presque le juste prix » jusqu'à 5 % de coût, sinon « Boost trop faible ». Le ticket joué garde la cote boostée.
 - Contrôle de cohérence : avant de composer les tickets, le robot retire toute sélection dont la cote est impossible pour le marché annoncé (somme des inverses d'un marché complet sous 1, ou plus de 15 % de gain moyen sur le juste prix) et envoie une notification « Cotes incohérentes écartées » (une fois par jour).

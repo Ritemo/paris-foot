@@ -1221,13 +1221,20 @@ def sync_corrections():
             if ev.get("event") != "message" or ev["id"] in seen:
                 continue
             d = json.loads(ev["message"])
+            if d.get("mid") and d.get("mk") and 1.01 < float(d["real"]) < 50:   # cote vue sur Unibet pour une selection precise
+                store.setdefault("verified", {})[f"{d['mid']}|{d['mk']}"] = {"v": float(d["real"]), "t": ev.get("time", 0)}
             est, real = float(d["est"]), float(d["real"])
+            if d.get("src") == "unibet":
+                new += 1
+                continue   # deja une cote Unibet : rien a apprendre sur l'estimation
             if not (1.01 < est < 50 and 1.01 < real < 50 and abs(real / est - 1) < 0.5):
                 continue
             store["items"].append({"id": ev["id"], "t": ev.get("time", 0), "key": f"{d['sport']}|{d['k']}|{d['src']}"[:40], "est": est, "real": real})
             new += 1
         except Exception:
             continue
+    lim = NOW.timestamp() - 2 * 86400
+    store["verified"] = {k: v for k, v in store.get("verified", {}).items() if v["t"] > lim}
     if not new:
         return store["adj"]
     store["items"] = sorted(store["items"], key=lambda x: x["t"])[-600:]
@@ -1238,6 +1245,22 @@ def sync_corrections():
     store["counts"] = {k: len(v) for k, v in groups.items()}
     save("corrections.json", store)
     return store["adj"]
+
+
+def apply_verified(matches, hours=None):
+    """Cote que tu as vue toi-meme sur Unibet il y a moins de quelques heures : elle remplace celle du robot
+    (marquee verifiee), tant que le match n'a pas commence. Les actualisations ne l'ecrasent donc plus."""
+    ver = load("corrections.json", {}).get("verified", {})
+    lim = NOW.timestamp() - (hours or VERIFIED_HOURS) * 3600
+    n = 0
+    for m in matches:
+        for x in m["sel"]:
+            v = ver.get(f"{m['id']}|{x['market']}")
+            if v and v["t"] > lim and abs(v["v"] / x["odds"] - 1) < 0.5:
+                x.update(odds=round(v["v"], 2), src="unibet", verified_at=datetime.fromtimestamp(v["t"], timezone.utc).isoformat(),
+                         ev=round(x["p"] * v["v"] - 1, 4))
+                n += 1
+    return n
 
 
 def apply_adjust(matches, adj):
@@ -1293,6 +1316,7 @@ def clv_factors(history, closing_p):
 # Chaque passage verifie les cotes avant de composer les tickets. Une selection est retiree (et signalee une fois par jour)
 # si sa cote est impossible pour le marche annonce : la somme des inverses d'un marche complet sous 1 (le bookmaker
 # perdrait a coup sur, comme le 1N2 NHL pris pour le vainqueur), ou un gain moyen de plus de 15 % sur le juste prix.
+VERIFIED_HOURS = 8   # une cote vue sur Unibet reste prioritaire 8 h
 COHERENCE_MAX_EV = 0.15
 
 
@@ -2117,6 +2141,12 @@ def main():
         apply_adjust(matches, sync_corrections())
     except Exception as e:
         print("corrections", e, file=sys.stderr)
+    try:
+        nv = apply_verified(matches)
+        if nv:
+            print("cotes verifiees par toi reprises :", nv)
+    except Exception as e:
+        print("cotes verifiees", e, file=sys.stderr)
     try:
         check_coherence(matches, meta)
     except Exception as e:

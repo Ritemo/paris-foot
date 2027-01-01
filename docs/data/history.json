@@ -865,7 +865,9 @@
      "odds": 1.58,
      "src": "estimee",
      "p": 0.5801,
-     "ev": -0.0834
+     "ev": -0.0834,
+     "score": "3-2",
+     "won": false
     },
     {
      "match_id": "nhl-5ee4c90ae3b0e36645afdfc5b4e6ce29",
@@ -891,8 +893,9 @@
    "cost": 0.1598,
    "stars": 3,
    "stake": 2,
-   "status": "en attente",
-   "proposed_at": "2027-01-01T06:31:08.449503+00:00"
+   "status": "perdu",
+   "proposed_at": "2027-01-01T06:31:08.449503+00:00",
+   "settled_at": "2027-01-01T22:45:48.064212+00:00"
   },
   {
    "id": "2027-01-01|nhl-641e60c8f48f57a221fc315cb5330534:1|nhl-f40f7bd395573df6789eb2a286f9ea4f:2",
@@ -29248,13 +29251,13 @@
   }
  ],
  "bilan": {
-  "n": 225,
+  "n": 226,
   "gagnes": 77,
   "x2": {
-   "n": 197,
+   "n": 198,
    "gagnes": 70,
    "reussite_annoncee": 0.359,
-   "bilan": -101.26
+   "bilan": -103.26
   },
   "x3": {
    "n": 28,
@@ -29268,12 +29271,12 @@
    "reussite_annoncee": 0.034,
    "bilan": -21
   },
-  "reussite_reelle": 0.342,
+  "reussite_reelle": 0.341,
   "reussite_annoncee": 0.355,
-  "bilan_2eur": -82.52,
-  "mise_2eur": 450,
-  "bilan_mise_suggeree": -128.28,
-  "mise_suggeree_totale": 584
+  "bilan_2eur": -84.52,
+  "mise_2eur": 452,
+  "bilan_mise_suggeree": -130.28,
+  "mise_suggeree_totale": 586
  },
- "updated": "2027-01-01T22:15:45.712944+00:00"
+ "updated": "2027-01-01T22:45:48.064212+00:00"
 }

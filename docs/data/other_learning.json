@@ -4458,6 +4458,105 @@
    "p": 0.4544,
    "odds": 2.05,
    "won": true
+  },
+  "nba-401910235": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-01T22:00:00Z",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "p": 0.1543,
+   "odds": 5.6
+  },
+  "nba-401910236": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-02T00:30:00Z",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "p": 0.694,
+   "odds": 1.36
+  },
+  "nba-401910237": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-02T00:30:00Z",
+   "home": "Toronto Raptors",
+   "away": "LA Clippers",
+   "p": 0.7348,
+   "odds": 1.27
+  },
+  "nba-401910238": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-02T01:00:00Z",
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers",
+   "p": 0.1757,
+   "odds": 4.6
+  },
+  "nba-401910239": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-02T01:30:00Z",
+   "home": "Houston Rockets",
+   "away": "Dallas Mavericks",
+   "p": 0.8597,
+   "odds": 1.08
+  },
+  "nba-401910240": {
+   "sport": "basket",
+   "div": "NBA",
+   "kickoff": "2027-01-02T02:30:00Z",
+   "home": "Utah Jazz",
+   "away": "Boston Celtics",
+   "p": 0.2751,
+   "odds": 3.1
+  },
+  "nhl-f40f7bd395573df6789eb2a286f9ea4f": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2027-01-01T19:10:00Z",
+   "home": "Nashville Predators",
+   "away": "Florida Panthers",
+   "p": 0.4674,
+   "odds": 1.91
+  },
+  "nhl-b602c18b40d6e46d9e9b4f1dff9b4d03": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2027-01-01T20:10:00Z",
+   "home": "Chicago Blackhawks",
+   "away": "Boston Bruins",
+   "p": 0.4199,
+   "odds": 2.08
+  },
+  "nhl-5ee4c90ae3b0e36645afdfc5b4e6ce29": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2027-01-01T21:10:00Z",
+   "home": "Anaheim Ducks",
+   "away": "New Jersey Devils",
+   "p": 0.4342,
+   "odds": 2.03
+  },
+  "nhl-641e60c8f48f57a221fc315cb5330534": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2027-01-01T21:10:00Z",
+   "home": "San Jose Sharks",
+   "away": "Philadelphia Flyers",
+   "p": 0.5071,
+   "odds": 1.78
+  },
+  "nhl-ea45dd769f60f2e0e0770554f0f1d3fe": {
+   "sport": "hockey",
+   "div": "NHL",
+   "kickoff": "2027-01-01T23:10:00Z",
+   "home": "Pittsburgh Penguins",
+   "away": "Minnesota Wild",
+   "p": 0.3632,
+   "odds": 2.34
   }
  },
  "summary": {
@@ -4543,5 +4642,5 @@
    ]
   }
  },
- "updated": "2027-01-01T06:15:48.978723+00:00"
+ "updated": "2027-01-01T06:31:08.449503+00:00"
 }

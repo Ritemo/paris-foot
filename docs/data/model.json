@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:31:05.129999+00:00",
+ "updated": "2027-01-01T06:31:08.449503+00:00",
  "params": {
   "w_model": 0.024,
   "w_prior": 0.2,
@@ -18,7 +18,7 @@
   "settled": 2352,
   "last_year": 1828,
   "live": 426,
-  "pending": 68,
+  "pending": 87,
   "backtest": 1926,
   "since": "2025-09-30",
   "live_since": "2026-11-05"
@@ -26,22 +26,22 @@
  "min_verdict": 300,
  "tickets": {
   "tickets": {
-   "n": 218,
-   "annonce": 0.358,
+   "n": 224,
+   "annonce": 0.355,
    "reel": 0.344,
-   "attendus": 78.0,
-   "observes": 75,
-   "z": -0.43,
-   "marge": 14.1
+   "attendus": 79.6,
+   "observes": 77,
+   "z": -0.37,
+   "marge": 14.3
   },
   "selections": {
-   "n": 463,
-   "annonce": 0.619,
+   "n": 476,
+   "annonce": 0.617,
    "reel": 0.613,
-   "attendus": 286.7,
-   "observes": 284,
-   "z": -0.26,
-   "marge": 20.6
+   "attendus": 293.9,
+   "observes": 292,
+   "z": -0.18,
+   "marge": 20.9
   },
   "familles": {
    "ext": {
@@ -930,6 +930,18 @@
     "btts": 0.0,
     "hcp": 0.0
    }
+  },
+  {
+   "d": "2027-01-01",
+   "w": 0.024,
+   "off": {
+    "dom": 0.0,
+    "nul": 0.0,
+    "ext": 0.0,
+    "buts": 0.0,
+    "btts": 0.0,
+    "hcp": 0.0
+   }
   }
  ],
  "scores": {
@@ -1188,6 +1200,6 @@
   "Seul, le modèle maison prévoit nettement moins bien que les bookmakers sur ces matchs.",
   "Le poids du modèle maison est passé de 20 % à 2 % du mélange, car il apporte moins que prévu sur les matchs récents.",
   "Aucun type de pari n'est durablement mal estimé : pas de correction appliquée.",
-  "Tickets proposés : 75 gagnés sur 218 pour 78,0 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
+  "Tickets proposés : 77 gagnés sur 224 pour 79,6 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
  ]
 }

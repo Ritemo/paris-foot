@@ -36,7 +36,7 @@
  "recap_week": "2026-W52",
  "other_day": "2027-01-01",
  "full_day": "2027-01-01",
- "closing_backfill": "2026-12-31",
+ "closing_backfill": "2027-01-01",
  "oddspapi": {
   "month": "2026-12",
   "used": 46

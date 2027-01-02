@@ -48,7 +48,8 @@
    "stars": 3,
    "stake": 3,
    "status": "en attente",
-   "proposed_at": "2027-01-02T06:31:17.662674+00:00"
+   "proposed_at": "2027-01-02T06:31:17.662674+00:00",
+   "replaced": true
   },
   {
    "id": "2027-01-03|nba-401910248:1|nba-401910250:2",
@@ -149,6 +150,56 @@
    "stake": 3,
    "status": "en attente",
    "proposed_at": "2027-01-02T06:31:17.662674+00:00"
+  },
+  {
+   "id": "2027-01-03|nba-401910243:2|nba-401910246:2",
+   "day": "2027-01-03",
+   "kind": "x2",
+   "legs": [
+    {
+     "match_id": "nba-401910243",
+     "league": "NBA",
+     "kickoff": "2027-01-03T00:00:00Z",
+     "home": "Indiana Pacers",
+     "away": "Minnesota Timberwolves",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3409411/ind-pacers-vs-min-twolves",
+     "market": "2",
+     "label": "Victoire Minnesota Timberwolves (Face à face - Match)",
+     "odds": 1.63,
+     "src": "unibet",
+     "p": 0.5714,
+     "ev": -0.0686
+    },
+    {
+     "match_id": "nba-401910246",
+     "league": "NBA",
+     "kickoff": "2027-01-03T01:00:00Z",
+     "home": "Chicago Bulls",
+     "away": "Los Angeles Lakers",
+     "fd_home": null,
+     "fd_away": null,
+     "div": "NBA",
+     "sport": "basket",
+     "link": "https://www.unibet.fr/paris-basketball/usa/nba/3409245/chi-bulls-vs-la-lakers",
+     "market": "2",
+     "label": "Victoire Los Angeles Lakers (Face à face - Match)",
+     "odds": 1.31,
+     "src": "unibet",
+     "p": 0.7098,
+     "ev": -0.0702
+    }
+   ],
+   "odds": 2.14,
+   "p": 0.4056,
+   "cost": 0.134,
+   "stars": 3,
+   "stake": 3,
+   "status": "en attente",
+   "proposed_at": "2027-01-02T15:30:56.845472+00:00"
   },
   {
    "id": "2027-01-02|0adfaae378e6b3c226a470a9b771409e:1|4090dc4cb10ca182aaeceebaf1ec4eea:1|463e4b62d1ce56e5db8c960ad4543782:1N",
@@ -29638,5 +29689,5 @@
   "bilan_mise_suggeree": -124.17,
   "mise_suggeree_totale": 590
  },
- "updated": "2027-01-02T15:01:09.750229+00:00"
+ "updated": "2027-01-02T15:30:56.845472+00:00"
 }

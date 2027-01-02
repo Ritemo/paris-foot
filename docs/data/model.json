@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T18:31:03.611956+00:00",
+ "updated": "2027-01-02T06:31:17.662674+00:00",
  "params": {
   "w_model": 0.024,
   "w_prior": 0.2,
@@ -15,10 +15,10 @@
   }
  },
  "counts": {
-  "settled": 2352,
-  "last_year": 1828,
-  "live": 426,
-  "pending": 87,
+  "settled": 2353,
+  "last_year": 1825,
+  "live": 427,
+  "pending": 86,
   "backtest": 1926,
   "since": "2025-09-30",
   "live_since": "2026-11-05"
@@ -26,22 +26,22 @@
  "min_verdict": 300,
  "tickets": {
   "tickets": {
-   "n": 224,
+   "n": 228,
    "annonce": 0.355,
-   "reel": 0.344,
-   "attendus": 79.6,
-   "observes": 77,
-   "z": -0.37,
-   "marge": 14.3
+   "reel": 0.346,
+   "attendus": 80.8,
+   "observes": 79,
+   "z": -0.25,
+   "marge": 14.4
   },
   "selections": {
-   "n": 476,
+   "n": 485,
    "annonce": 0.617,
-   "reel": 0.613,
-   "attendus": 293.9,
-   "observes": 292,
-   "z": -0.18,
-   "marge": 20.9
+   "reel": 0.612,
+   "attendus": 299.2,
+   "observes": 297,
+   "z": -0.21,
+   "marge": 21.1
   },
   "familles": {
    "ext": {
@@ -942,34 +942,46 @@
     "btts": 0.0,
     "hcp": 0.0
    }
+  },
+  {
+   "d": "2027-01-02",
+   "w": 0.024,
+   "off": {
+    "dom": 0.0,
+    "nul": 0.0,
+    "ext": 0.0,
+    "buts": 0.0,
+    "btts": 0.0,
+    "hcp": 0.0
+   }
   }
  ],
  "scores": {
-  "n": 1828,
+  "n": 1825,
   "robot": {
-   "brier": 0.585,
-   "logloss": 0.9827,
-   "acc": 0.529
-  },
-  "marche": {
-   "brier": 0.585,
-   "logloss": 0.9826,
+   "brier": 0.5841,
+   "logloss": 0.9816,
    "acc": 0.53
   },
-  "modele": {
-   "brier": 0.5909,
-   "logloss": 0.9916,
-   "acc": 0.523
-  },
-  "n_modele": 1661,
-  "marche_sur_modele": {
-   "brier": 0.5829,
-   "logloss": 0.9799,
+  "marche": {
+   "brier": 0.5841,
+   "logloss": 0.9814,
    "acc": 0.532
   },
+  "modele": {
+   "brier": 0.5901,
+   "logloss": 0.9905,
+   "acc": 0.525
+  },
+  "n_modele": 1658,
+  "marche_sur_modele": {
+   "brier": 0.5819,
+   "logloss": 0.9786,
+   "acc": 0.534
+  },
   "gain_vs_marche": -0.0001,
-  "z_vs_marche": -0.52,
-  "z_modele_vs_marche": -3.2
+  "z_vs_marche": -0.67,
+  "z_modele_vs_marche": -3.29
  },
  "calibration": [
   {
@@ -981,14 +993,14 @@
   {
    "lo": 0.1,
    "p": 0.159,
-   "f": 0.154,
-   "n": 759
+   "f": 0.155,
+   "n": 757
   },
   {
    "lo": 0.2,
    "p": 0.252,
-   "f": 0.261,
-   "n": 2194
+   "f": 0.26,
+   "n": 2190
   },
   {
    "lo": 0.3,
@@ -999,20 +1011,20 @@
   {
    "lo": 0.4,
    "p": 0.453,
-   "f": 0.467,
-   "n": 1146
+   "f": 0.469,
+   "n": 1144
   },
   {
    "lo": 0.5,
    "p": 0.548,
-   "f": 0.55,
-   "n": 1149
+   "f": 0.552,
+   "n": 1147
   },
   {
    "lo": 0.6,
    "p": 0.644,
-   "f": 0.646,
-   "n": 684
+   "f": 0.648,
+   "n": 682
   },
   {
    "lo": 0.7,
@@ -1031,64 +1043,64 @@
   {
    "key": "dom",
    "name": "Victoire à domicile",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.437,
-   "reel": 0.429,
-   "z": -0.66,
+   "reel": 0.431,
+   "z": -0.55,
    "offset": 0.0
   },
   {
    "key": "nul",
    "name": "Match nul",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.239,
-   "reel": 0.251,
-   "z": 1.19,
+   "reel": 0.249,
+   "z": 1.01,
    "offset": 0.0
   },
   {
    "key": "ext",
    "name": "Victoire à l'extérieur",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.324,
-   "reel": 0.319,
-   "z": -0.45,
+   "reel": 0.32,
+   "z": -0.39,
    "offset": 0.0
   },
   {
    "key": "buts",
    "name": "Nombre de buts",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.559,
-   "reel": 0.564,
-   "z": 0.54,
+   "reel": 0.566,
+   "z": 0.66,
    "offset": 0.0
   },
   {
    "key": "btts",
    "name": "Les deux équipes marquent",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.548,
-   "reel": 0.566,
-   "z": 1.54,
+   "reel": 0.567,
+   "z": 1.61,
    "offset": 0.0
   },
   {
    "key": "hcp",
    "name": "Victoire par 2 buts ou +",
-   "n": 1828,
+   "n": 1825,
    "annonce": 0.199,
-   "reel": 0.186,
-   "z": -1.54,
+   "reel": 0.187,
+   "z": -1.47,
    "offset": 0.0
   }
  ],
  "months": [
   {
    "m": "2026-01",
-   "n": 223,
-   "robot": 0.5969,
-   "marche": 0.5965
+   "n": 219,
+   "robot": 0.5907,
+   "marche": 0.5902
   },
   {
    "m": "2026-02",
@@ -1153,16 +1165,16 @@
    "marche": 0.566
   },
   {
-   "name": "Premier League",
-   "n": 374,
-   "robot": 0.6311,
-   "marche": 0.6314
-  },
-  {
    "name": "Serie A",
    "n": 374,
    "robot": 0.5618,
    "marche": 0.5618
+  },
+  {
+   "name": "Premier League",
+   "n": 371,
+   "robot": 0.6271,
+   "marche": 0.6273
   },
   {
    "name": "Bundesliga",
@@ -1200,6 +1212,6 @@
   "Seul, le modèle maison prévoit nettement moins bien que les bookmakers sur ces matchs.",
   "Le poids du modèle maison est passé de 20 % à 2 % du mélange, car il apporte moins que prévu sur les matchs récents.",
   "Aucun type de pari n'est durablement mal estimé : pas de correction appliquée.",
-  "Tickets proposés : 77 gagnés sur 224 pour 79,6 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
+  "Tickets proposés : 79 gagnés sur 228 pour 80,8 attendus. Écart compatible avec le hasard, rien à corriger à ce stade."
  ]
 }

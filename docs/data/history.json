@@ -112,7 +112,9 @@
      "odds": 1.28,
      "src": "unibet",
      "p": 0.7249,
-     "ev": -0.0722
+     "ev": -0.0722,
+     "score": "107-121",
+     "won": true
     },
     {
      "match_id": "nba-401910237",
@@ -140,8 +142,9 @@
    "cost": 0.1828,
    "stars": 3,
    "stake": 3,
-   "status": "en attente",
-   "proposed_at": "2027-01-01T06:31:08.449503+00:00"
+   "status": "gagne",
+   "proposed_at": "2027-01-01T06:31:08.449503+00:00",
+   "settled_at": "2027-01-02T05:01:15.128460+00:00"
   },
   {
    "id": "2027-01-02|0adfaae378e6b3c226a470a9b771409e:1|21f498137d04d93d35bf418f2a99467a:1N|4090dc4cb10ca182aaeceebaf1ec4eea:1",
@@ -29262,8 +29265,8 @@
   }
  ],
  "bilan": {
-  "n": 227,
-  "gagnes": 78,
+  "n": 228,
+  "gagnes": 79,
   "x2": {
    "n": 199,
    "gagnes": 71,
@@ -29271,10 +29274,10 @@
    "bilan": -100.78
   },
   "x3": {
-   "n": 28,
-   "gagnes": 7,
-   "reussite_annoncee": 0.33,
-   "bilan": -27.02
+   "n": 29,
+   "gagnes": 8,
+   "reussite_annoncee": 0.331,
+   "bilan": -23.39
   },
   "folie": {
    "n": 21,
@@ -29282,12 +29285,12 @@
    "reussite_annoncee": 0.034,
    "bilan": -21
   },
-  "reussite_reelle": 0.344,
-  "reussite_annoncee": 0.354,
-  "bilan_2eur": -79.56,
-  "mise_2eur": 454,
-  "bilan_mise_suggeree": -127.8,
-  "mise_suggeree_totale": 587
+  "reussite_reelle": 0.346,
+  "reussite_annoncee": 0.355,
+  "bilan_2eur": -77.14,
+  "mise_2eur": 456,
+  "bilan_mise_suggeree": -124.17,
+  "mise_suggeree_totale": 590
  },
- "updated": "2027-01-02T03:15:51.043474+00:00"
+ "updated": "2027-01-02T05:01:15.128460+00:00"
 }
